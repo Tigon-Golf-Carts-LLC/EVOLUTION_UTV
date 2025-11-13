@@ -8,9 +8,9 @@ export default function ThankYou() {
   return (
     <>
       <SEOHead
-        title="Thank You - EVolution Personal Transportation Vehicles"
-        description="Thank you for your interest in EVolution Personal Transportation Vehicles. We'll be in touch soon with more information about our electric vehicles."
-        keywords="thank you, EVolution PTV, electric vehicles, personal transportation vehicles, contact confirmation"
+        title="Thank You - EVolution Utility Task Vehicles"
+        description="Thank you for your interest in EVolution Utility Task Vehicles. We'll be in touch soon with more information about our electric utility vehicles."
+        keywords="thank you, EVolution UTV, electric utility vehicles, utility task vehicles, contact confirmation"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-gray-100">
@@ -21,7 +21,7 @@ export default function ThankYou() {
               <CheckCircle className="w-20 h-20 text-ev-blue mx-auto mb-4" />
               <h1 className="text-4xl font-bold text-gray-900 mb-4">Thank You!</h1>
               <p className="text-xl text-gray-600">
-                We've received your message and appreciate your interest in EVolution Personal Transportation Vehicles.
+                We've received your message and appreciate your interest in EVolution Utility Task Vehicles.
               </p>
             </div>
 
@@ -107,8 +107,8 @@ export default function ThankYou() {
             {/* Footer Message */}
             <div className="mt-12 text-center">
               <p className="text-gray-500">
-                Thank you for choosing EVolution Neighborhood Electric Vehicles.<br />
-                We look forward to helping you find the perfect electric vehicle solution.
+                Thank you for choosing EVolution Utility Task Vehicles.<br />
+                We look forward to helping you find the perfect electric utility vehicle solution for your work needs.
               </p>
             </div>
           </div>

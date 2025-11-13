@@ -7,19 +7,19 @@ export default function PrivacyPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Privacy Policy - EVolution Electric Vehicles",
+    "name": "Privacy Policy - EVolution Utility Task Vehicles",
     "description": "EVolution's privacy policy outlines how we collect, use, and protect your personal information",
     "dateModified": "2024-01-01",
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Personal Transportation Vehicles"
+      "name": "EVolution Utility Task Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead
-        title="Privacy Policy | EVolution Electric Vehicles"
+        title="Privacy Policy | EVolution Utility Task Vehicles"
         description="Learn how EVolution protects your privacy and handles your personal information. Our comprehensive privacy policy outlines data collection, usage, and protection practices."
         keywords="privacy policy, data protection, personal information, EVolution privacy"
         structuredData={structuredData}
@@ -450,12 +450,12 @@ export default function PrivacyPolicy() {
               </p>
               <div className="bg-ev-light p-4 rounded-lg space-y-2">
                 <div><strong>EVolution Dealership Directory Website</strong></div>
-                <div>Privacy Officer Email: privacy@evolutionmsv.com</div>
+                <div>Privacy Officer Email: privacy@evolutionutv.com</div>
                 <div>General Contact: 1-844-844-6638</div>
                 <div>Mail: Privacy Department, EVolution Dealership Directory, United States</div>
                 <div className="text-sm text-gray-600 mt-3">
                   <em>Note: This contact information is for the dealership directory website privacy matters only, 
-                  not for EVOLUTION ELECTRIC VEHICLES the manufacturer.</em>
+                  not for EVOLUTION UTILITY TASK VEHICLES the manufacturer.</em>
                 </div>
               </div>
               <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mt-4">

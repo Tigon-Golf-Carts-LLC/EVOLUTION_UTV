@@ -24,12 +24,12 @@ export default function Home() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "AutoDealer",
-    "name": "EVolution Personal Transportation Vehicles",
-    "alternateName": "EVolution PTV",
-    "url": "https://evolutionptv.com",
-    "logo": "https://evolutionptv.com/attached_assets/EVOLUTIONMSV_1755000830377.png",
-    "description": "Premier dealership network specializing in personal transportation vehicles (PTV) and electric transportation solutions. Offering eco-friendly vehicles across all 50 US states.",
-    "slogan": "Premium Personal Transportation Vehicles for Sustainable Communities",
+    "name": "EVolution Utility Task Vehicles",
+    "alternateName": "EVolution UTV",
+    "url": "https://evolutionutv.com",
+    "logo": "https://evolutionutv.com/attached_assets/EVOLUTIONMSV_1755000830377.png",
+    "description": "Premier dealership network specializing in utility task vehicles (UTV) with box beds and flat beds for work applications. Offering eco-friendly electric utility vehicles across all 50 US states.",
+    "slogan": "Premium Utility Task Vehicles for Farm, Ranch, and Business Operations",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "United States"
@@ -47,14 +47,14 @@ export default function Home() {
       },
       {
         "@type": "ContactPoint",
-        "email": "sales@tigongolfcarts.com",
+        "email": "sales@evolutionutv.com",
         "contactType": "sales"
       }
     ],
     "sameAs": [
-      "https://evolutionptv.com",
-      "https://evolutionptv.com/dealerships",
-      "https://evolutionptv.com/inventory"
+      "https://evolutionutv.com",
+      "https://evolutionutv.com/dealerships",
+      "https://evolutionutv.com/inventory"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -66,7 +66,7 @@ export default function Home() {
           "@type": "Product",
           "name": vehicle.name,
           "description": vehicle.description,
-          "category": "Personal Transportation Vehicle"
+          "category": "Utility Task Vehicle"
         },
         "price": vehicle.price,
         "priceCurrency": "USD",
@@ -85,9 +85,9 @@ export default function Home() {
   return (
     <>
       <SEOHead
-        title="EVolution Personal Transportation Vehicles | Premium Electric Cars & PTVs"
-        description="Discover EVolution's premium line of personal transportation vehicles. Browse our inventory of eco-friendly electric cars perfect for urban commuting and residential areas across the USA."
-        keywords="electric vehicles, personal transportation vehicles, PTV, electric cars, eco-friendly transportation, EVolution vehicles"
+        title="EVolution Utility Task Vehicles | Premium Electric UTVs with Cargo Beds"
+        description="Discover EVolution's premium line of utility task vehicles with box beds and flat beds. Browse our inventory of eco-friendly electric UTVs perfect for farms, ranches, and business operations across the USA."
+        keywords="electric utility vehicles, utility task vehicles, UTV, electric work vehicles, cargo bed vehicles, box bed UTVs, farm vehicles, ranch vehicles, EVolution UTV"
         structuredData={structuredData}
         canonical="/"
       />
@@ -108,11 +108,11 @@ export default function Home() {
             <div className="mb-12 lg:mb-0">
               <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
                 EVolution<br/>
-                <span className="text-ev-blue">Personal Transportation</span><br/>
+                <span className="text-ev-blue">Utility Task</span><br/>
                 Vehicles
               </h1>
               <p className="text-xl lg:text-2xl mb-8 text-gray-200 leading-relaxed">
-                Discover premium personal transportation vehicles designed for sustainable urban living and eco-conscious communities across America.
+                Discover premium utility task vehicles with box beds and flat beds designed for farm operations, ranch work, and business utility needs across America.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button 
@@ -139,9 +139,9 @@ export default function Home() {
       <section className="py-16 bg-ev-light">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Featured Personal Transportation Vehicles</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Featured Utility Task Vehicles</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Explore our premium collection of EVolution personal transportation vehicles, perfect for eco-friendly urban transportation and community mobility.
+              Explore our premium collection of EVolution utility task vehicles with cargo beds, perfect for hauling equipment, materials, and utility work on your farm, ranch, or business.
             </p>
           </div>
 
@@ -181,9 +181,9 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Why Choose EVolution Personal Transportation Vehicles?</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Why Choose EVolution Utility Task Vehicles?</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Leading the personal transportation vehicle revolution with innovative design, sustainable technology, and nationwide support.
+              Leading the utility vehicle revolution with innovative cargo bed designs, powerful electric performance, sustainable technology, and nationwide support.
             </p>
           </div>
 
@@ -200,8 +200,8 @@ export default function Home() {
               <div className="bg-ev-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <DollarSign className="w-8 h-8" />
               </div>
-              <h3 className="text-xl font-bold text-ev-dark mb-2">Cost Effective</h3>
-              <p className="text-gray-600">Save thousands on fuel costs with efficient electric powertrains and low maintenance.</p>
+              <h3 className="text-xl font-bold text-ev-dark mb-2">Built for Work</h3>
+              <p className="text-gray-600">Box beds and flat beds designed for hauling cargo, equipment, and materials with powerful electric drive.</p>
             </div>
 
             <div className="text-center">
@@ -227,9 +227,9 @@ export default function Home() {
       <section className="py-16 bg-ev-light">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Nationwide Personal Transportation Vehicle Network</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Nationwide Utility Task Vehicle Network</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              EVolution personal transportation vehicles are available across all 50 states with authorized dealers and service centers.
+              EVolution utility task vehicles are available across all 50 states with authorized dealers and service centers.
             </p>
           </div>
 
@@ -278,9 +278,9 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Personal Transportation Vehicle FAQ</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Utility Task Vehicle FAQ</h2>
             <p className="text-xl text-gray-600">
-              Get answers to common questions about EVolution personal transportation vehicles and our services.
+              Get answers to common questions about EVolution utility task vehicles and our services.
             </p>
           </div>
 
@@ -300,9 +300,9 @@ export default function Home() {
       {/* CTA Section */}
       <section className="py-16 bg-ev-dark text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl lg:text-4xl font-bold mb-4">Ready to Go Electric?</h2>
+          <h2 className="text-3xl lg:text-4xl font-bold mb-4">Ready for Your Utility Vehicle?</h2>
           <p className="text-xl mb-8 text-gray-300">
-            Join thousands of satisfied customers who have made the switch to sustainable medium speed vehicle transportation.
+            Join thousands of satisfied farms, ranches, and businesses who have made the switch to sustainable electric utility vehicles for their work operations.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">

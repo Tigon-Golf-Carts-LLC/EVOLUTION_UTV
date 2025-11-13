@@ -4,25 +4,25 @@ export default function StaffingReport() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Staffing Report - EVolution PTV",
-    "description": "Staffing and organizational structure report for EVolution Personal Transportation Vehicles.",
+    "name": "Staffing Report - EVolution UTV",
+    "description": "Staffing and organizational structure report for EVolution Utility Task Vehicles.",
     "url": "/staffing-report",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution PTV",
-      "url": "https://evolutionptv.com"
+      "name": "EVolution UTV",
+      "url": "https://evolutionutv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Personal Transportation Vehicles"
+      "name": "EVolution Utility Task Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Staffing Report - EVolution PTV"
-        description="Staffing and organizational structure report for EVolution Personal Transportation Vehicles."
+        title="Staffing Report - EVolution UTV"
+        description="Staffing and organizational structure report for EVolution Utility Task Vehicles."
         canonical="/staffing-report"
         structuredData={structuredData}
       />
@@ -34,7 +34,7 @@ export default function StaffingReport() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution PTV maintains a lean, efficient organizational structure focused on customer service, dealer support, and sustainable transportation solutions across the United States.
+                EVolution UTV maintains a lean, efficient organizational structure focused on customer service, dealer support, and sustainable utility vehicle solutions across the United States.
               </p>
 
               <section className="mb-8">
@@ -83,7 +83,7 @@ export default function StaffingReport() {
                       <div>
                         <h4 className="font-semibold text-gray-700 mb-2">Technical Support (4)</h4>
                         <ul className="text-sm text-gray-600">
-                          <li>• PTV specialists</li>
+                          <li>• UTV specialists</li>
                           <li>• Troubleshooting experts</li>
                           <li>• Warranty coordinators</li>
                           <li>• Parts specialists</li>
@@ -212,7 +212,7 @@ export default function StaffingReport() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Workforce Diversity</h2>
                 <div className="bg-white border border-gray-200 p-6 rounded-lg">
                   <p className="text-gray-700 mb-4">
-                    EVolution PTV is committed to maintaining a diverse and inclusive workforce:
+                    EVolution UTV is committed to maintaining a diverse and inclusive workforce:
                   </p>
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
@@ -239,7 +239,7 @@ export default function StaffingReport() {
                 <h2 className="text-2xl font-semibold text-ev-dark mb-4">Professional Development</h2>
                 <ul className="space-y-3 text-gray-700">
                   <li>• <strong>Annual Training Hours:</strong> 40 hours per employee minimum</li>
-                  <li>• <strong>Certification Programs:</strong> NEV specialist, customer service, sales training</li>
+                  <li>• <strong>Certification Programs:</strong> UTV specialist, customer service, sales training</li>
                   <li>• <strong>Leadership Development:</strong> Management training and mentorship programs</li>
                   <li>• <strong>Tuition Assistance:</strong> Educational support for job-related courses</li>
                   <li>• <strong>Conference Attendance:</strong> Industry events and professional development</li>
@@ -270,8 +270,8 @@ export default function StaffingReport() {
                 </div>
                 <p className="text-gray-700 mt-4">
                   For career opportunities, visit our careers page or contact HR at{" "}
-                  <a href="mailto:careers@evolutionptv.com" className="text-ev-blue hover:text-ev-orange">
-                    careers@evolutionptv.com
+                  <a href="mailto:careers@evolutionutv.com" className="text-ev-blue hover:text-ev-orange">
+                    careers@evolutionutv.com
                   </a>.
                 </p>
               </section>

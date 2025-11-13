@@ -61,18 +61,15 @@ export default function AddDealership() {
 
   const addDealershipMutation = useMutation({
     mutationFn: async (data: AddDealershipForm) => {
-      return apiRequest('/api/dealerships', {
-        method: 'POST',
-        body: JSON.stringify({
-          name: data.name,
-          address: data.address,
-          city: data.city,
-          state: data.state,
-          zipCode: data.zipCode,
-          phone: data.phone,
-          email: data.email,
-          membershipId: data.membershipId || null
-        })
+      return apiRequest('/api/dealerships', 'POST', {
+        name: data.name,
+        address: data.address,
+        city: data.city,
+        state: data.state,
+        zipCode: data.zipCode,
+        phone: data.phone,
+        email: data.email,
+        membershipId: data.membershipId || null
       });
     },
     onSuccess: () => {
@@ -103,9 +100,9 @@ export default function AddDealership() {
   return (
     <>
       <SEOHead 
-        title="Add Your Dealership - EVolution Medium Speed Vehicles"
-        description="Join the EVolution dealership network. Submit your dealership information to become an authorized EVolution Medium Speed Vehicle dealer."
-        canonicalUrl="/add-dealership"
+        title="Add Your Dealership - EVolution Utility Task Vehicles"
+        description="Join the EVolution dealership network. Submit your dealership information to become an authorized EVolution Utility Task Vehicle dealer."
+        canonical="/add-dealership"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -129,7 +126,7 @@ export default function AddDealership() {
                 Join Our Dealership Network
               </h1>
               <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                Become an authorized EVolution dealer and bring neighborhood electric vehicles 
+                Become an authorized EVolution dealer and bring utility task vehicles with cargo beds 
                 to your community. Fill out the form below to get started.
               </p>
             </div>
@@ -326,7 +323,7 @@ export default function AddDealership() {
               <div className="grid-mobile-3 gap-4 sm:gap-6 mt-6">
                 <div>
                   <h3 className="font-semibold text-ev-blue mb-2">Quality Products</h3>
-                  <p className="text-gray-600">Premium neighborhood electric vehicles with advanced technology</p>
+                  <p className="text-gray-600">Premium utility task vehicles with cargo beds and advanced technology</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-ev-blue mb-2">Marketing Support</h3>

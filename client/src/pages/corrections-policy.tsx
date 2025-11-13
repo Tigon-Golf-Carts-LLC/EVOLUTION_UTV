@@ -4,25 +4,25 @@ export default function CorrectionsPolicy() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Corrections Policy - EVolution PTV",
-    "description": "Corrections policy for EVolution Personal Transportation Vehicles website content and information accuracy.",
+    "name": "Corrections Policy - EVolution UTV",
+    "description": "Corrections policy for EVolution Utility Task Vehicles website content and information accuracy.",
     "url": "/corrections-policy",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution PTV",
-      "url": "https://evolutionptv.com"
+      "name": "EVolution UTV",
+      "url": "https://evolutionutv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Personal Transportation Vehicles"
+      "name": "EVolution Utility Task Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead 
-        title="Corrections Policy - EVolution PTV"
-        description="Corrections policy for EVolution Personal Transportation Vehicles website content and information accuracy."
+        title="Corrections Policy - EVolution UTV"
+        description="Corrections policy for EVolution Utility Task Vehicles website content and information accuracy."
         canonical="/corrections-policy"
         structuredData={structuredData}
       />
@@ -34,7 +34,7 @@ export default function CorrectionsPolicy() {
             
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-gray-600 mb-8">
-                EVolution PTV is committed to maintaining accurate, up-to-date information across all our communications. When errors occur, we address them promptly and transparently.
+                EVolution UTV is committed to maintaining accurate, up-to-date information across all our communications. When errors occur, we address them promptly and transparently.
               </p>
 
               <section className="mb-8">
@@ -45,7 +45,7 @@ export default function CorrectionsPolicy() {
                     <li>• Pricing information is cross-referenced with authorized dealers</li>
                     <li>• Safety and regulatory information complies with current federal standards</li>
                     <li>• Dealer locations and contact details are verified monthly</li>
-                    <li>• Technical content is reviewed by certified PTV specialists</li>
+                    <li>• Technical content is reviewed by certified UTV specialists</li>
                   </ul>
                 </div>
               </section>
@@ -97,7 +97,7 @@ export default function CorrectionsPolicy() {
                   <div className="bg-ev-light p-6 rounded-lg">
                     <h3 className="text-lg font-semibold text-ev-dark mb-3">Contact Methods</h3>
                     <ul className="space-y-2 text-gray-700">
-                      <li>• <strong>Email:</strong> corrections@evolutionptv.com</li>
+                      <li>• <strong>Email:</strong> corrections@evolutionutv.com</li>
                       <li>• <strong>Phone:</strong> 1-844-844-6638</li>
                       <li>• <strong>Contact Form:</strong> Use our website contact form</li>
                     </ul>

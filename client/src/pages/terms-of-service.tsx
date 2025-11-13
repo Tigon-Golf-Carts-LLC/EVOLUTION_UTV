@@ -7,19 +7,19 @@ export default function TermsOfService() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Terms of Service - EVolution Electric Vehicles",
+    "name": "Terms of Service - EVolution Utility Task Vehicles",
     "description": "EVolution's terms of service outline the legal agreement for using our website and services",
     "dateModified": "2024-01-01",
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Personal Transportation Vehicles"
+      "name": "EVolution Utility Task Vehicles"
     }
   };
 
   return (
     <>
       <SEOHead
-        title="Terms of Service | EVolution Electric Vehicles"
+        title="Terms of Service | EVolution Utility Task Vehicles"
         description="Read EVolution's terms of service governing the use of our website, products, and services. Learn about user agreements, warranties, and legal obligations."
         keywords="terms of service, user agreement, legal terms, EVolution terms, website terms"
         structuredData={structuredData}
@@ -318,12 +318,12 @@ export default function TermsOfService() {
               </p>
               <div className="bg-ev-light p-4 rounded-lg space-y-2">
                 <div><strong>EVolution Dealership Directory Website</strong></div>
-                <div>Email: legal@evolutionmsv.com</div>
+                <div>Email: legal@evolutionutv.com</div>
                 <div>Phone: 1-844-844-6638</div>
                 <div>Mail: Legal Department, EVolution Dealership Directory, United States</div>
                 <div className="text-sm text-gray-600 mt-2">
                   <em>Note: This contact information is for the dealership directory website only, 
-                  not for EVOLUTION ELECTRIC VEHICLES the manufacturer.</em>
+                  not for EVOLUTION UTILITY TASK VEHICLES the manufacturer.</em>
                 </div>
               </div>
             </CardContent>

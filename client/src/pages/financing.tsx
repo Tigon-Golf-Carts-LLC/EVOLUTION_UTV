@@ -55,15 +55,15 @@ export default function Financing() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FinancialService",
-    "name": "EVolution Personal Transportation Vehicle Financing",
-    "description": "Comprehensive financing solutions for personal transportation vehicles with personalized recommendations and competitive rates",
-    "url": "https://evolutionptv.com/financing",
+    "name": "EVolution Utility Task Vehicle Financing",
+    "description": "Comprehensive financing solutions for utility task vehicles with personalized recommendations and competitive rates",
+    "url": "https://evolutionutv.com/financing",
     "provider": {
       "@type": "AutoDealer",
-      "name": "EVolution Personal Transportation Vehicles",
-      "url": "https://evolutionptv.com",
+      "name": "EVolution Utility Task Vehicles",
+      "url": "https://evolutionutv.com",
       "telephone": "+1-844-844-6638",
-      "email": "sales@tigongolfcarts.com"
+      "email": "sales@evolutionutv.com"
     },
     "serviceType": "Vehicle Financing",
     "areaServed": {
@@ -109,7 +109,7 @@ export default function Financing() {
         }
       ]
     },
-    "termsOfService": "https://evolutionmsv.com/terms-of-service",
+    "termsOfService": "https://evolutionutv.com/terms-of-service",
     "featureList": [
       "Personalized financing recommendations",
       "Competitive interest rates",
@@ -121,7 +121,7 @@ export default function Financing() {
     "financialProduct": {
       "@type": "LoanOrCredit",
       "name": "Electric Vehicle Financing",
-      "description": "Specialized financing for medium speed vehicles",
+      "description": "Specialized financing for utility task vehicles",
       "loanType": "Auto Loan",
       "currency": "USD",
       "amount": {
@@ -186,7 +186,7 @@ export default function Financing() {
           monthlyPayment: calculateMonthlyPayment(loanAmount, apr, profile.preferredTerm),
           totalCost: profile.vehiclePrice + (calculateMonthlyPayment(loanAmount, apr, profile.preferredTerm) * profile.preferredTerm - loanAmount),
           downPayment: profile.downPayment,
-          provider: 'MSV Financial Services',
+          provider: 'UTV Financial Services',
           features: ['Flexible terms', '24/7 customer support', 'Gap insurance available'],
           bestFor: ['Good credit', 'Flexible payments', 'Additional protection'],
           score: calculateScore(profile, apr, profile.preferredTerm, loanAmount)
@@ -212,7 +212,7 @@ export default function Financing() {
         });
       }
       
-      // MSV Business Lease - Always show as an option
+      // UTV Business Lease - Always show as an option
       const leasePayment = (profile.vehiclePrice * 0.6) / profile.preferredTerm + (profile.vehiclePrice * 0.025 / 12);
       let leaseScore = calculateScore(profile, 2.5, profile.preferredTerm, profile.vehiclePrice * 0.6);
       // Boost score if business use or tax benefits selected
@@ -221,7 +221,7 @@ export default function Financing() {
       }
       options.push({
         id: 'business-lease',
-        name: 'MSV Business Lease',
+        name: 'UTV Business Lease',
         type: 'lease',
         apr: 2.5,
         term: profile.preferredTerm,
@@ -308,11 +308,11 @@ export default function Financing() {
   return (
     <>
       <SEOHead
-        title="Medium Speed Vehicle Financing Calculator | EVolution MSV"
-        description="Get personalized financing recommendations for your medium speed vehicle purchase. Compare loans, leases, and payment options with our intelligent financing calculator."
-        keywords="medium speed vehicle financing, MSV loans, auto financing calculator, lease options, electric car payments"
+        title="Utility Task Vehicle Financing Calculator | EVolution UTV"
+        description="Get personalized financing recommendations for your utility task vehicle purchase. Compare loans, leases, and payment options with our intelligent financing calculator."
+        keywords="utility task vehicle financing, UTV loans, auto financing calculator, lease options, electric utility vehicle payments"
         structuredData={structuredData}
-        canonical="https://evolutionmsv.com/financing"
+        canonical="https://evolutionutv.com/financing"
       />
 
       <div className="min-h-screen bg-gray-50">
@@ -322,11 +322,11 @@ export default function Financing() {
             <div className="text-center">
               <h1 className="text-3xl font-bold text-ev-dark flex items-center justify-center">
                 <Calculator className="mr-3" />
-                Medium Speed Vehicle Financing Recommendation Engine
+                Utility Task Vehicle Financing Recommendation Engine
               </h1>
               <p className="text-gray-600 mt-2 max-w-2xl mx-auto">
                 Get personalized financing recommendations based on your financial profile and preferences. 
-                Find the best loan, lease, or payment option for your EVolution medium speed vehicle.
+                Find the best loan, lease, or payment option for your EVolution utility task vehicle.
               </p>
             </div>
           </div>
@@ -599,10 +599,10 @@ export default function Financing() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">
-                Apply For MSV Financing
+                Apply For UTV Financing
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Choose from our trusted financing partners to find the perfect solution for your Medium Speed Vehicle purchase. 
+                Choose from our trusted financing partners to find the perfect solution for your Utility Task Vehicle purchase. 
                 Quick applications with competitive rates and flexible terms.
               </p>
             </div>

@@ -62,9 +62,9 @@ export default function Dealerships() {
   return (
     <>
       <SEOHead
-        title="EVolution Personal Transportation Vehicle Dealerships | Find Authorized PTV Dealers"
-        description="Find authorized EVolution personal transportation vehicle dealerships near you. Get contact information, addresses, and directions to PTV dealers across the United States."
-        keywords="EVolution dealers, personal transportation vehicle dealerships, PTV dealers, authorized dealers, electric car dealers"
+        title="EVolution Utility Task Vehicle Dealerships | Find Authorized UTV Dealers"
+        description="Find authorized EVolution utility task vehicle dealerships near you. Get contact information, addresses, and directions to UTV dealers with cargo bed vehicles across the United States."
+        keywords="EVolution dealers, utility task vehicle dealerships, UTV dealers, authorized dealers, electric utility vehicle dealers, cargo bed vehicles"
         structuredData={structuredData}
         canonical="/dealerships"
       />
@@ -76,11 +76,11 @@ export default function Dealerships() {
             <div className="text-center">
               <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4 flex items-center justify-center">
                 <Building2 className="mr-3" />
-                Authorized Personal Transportation Vehicle Dealerships
+                Authorized Utility Task Vehicle Dealerships
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Find authorized EVolution personal transportation vehicle dealers across the United States. 
-                Get expert service, genuine parts, and professional support.
+                Find authorized EVolution utility task vehicle dealers across the United States. 
+                Get expert service for cargo bed vehicles, genuine parts, and professional support.
               </p>
             </div>
           </div>
@@ -241,7 +241,7 @@ export default function Dealerships() {
               Join Our Dealership Network
             </h2>
             <p className="text-xl text-blue-100 mb-6">
-              Become an authorized EVolution dealer and bring medium speed vehicles to your community
+              Become an authorized EVolution dealer and bring utility task vehicles to your community
             </p>
             <Link href="/add-dealership">
               <Button size="lg" className="bg-white text-ev-blue hover:bg-gray-100">
@@ -255,7 +255,7 @@ export default function Dealerships() {
           <div className="mt-8 bg-ev-dark rounded-xl p-8 text-center">
             <h2 className="text-2xl font-bold mb-4 text-white">Can't Find a Dealer Near You?</h2>
             <p className="text-lg mb-6 text-gray-300">
-              We're expanding our medium speed vehicle dealer network nationwide. Contact us to learn about upcoming locations in your area.
+              We're expanding our utility task vehicle dealer network nationwide. Contact us to learn about upcoming locations in your area.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

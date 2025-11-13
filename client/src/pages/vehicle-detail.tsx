@@ -63,16 +63,13 @@ export default function VehicleDetail() {
 
   const contactMutation = useMutation({
     mutationFn: async (data: ContactForm & { vehicleName: string, vehiclePrice: string }) => {
-      return apiRequest("/api/vehicle-inquiry", {
-        method: "POST",
-        body: JSON.stringify({
-          name: `${data.firstName} ${data.lastName}`,
-          email: data.email,
-          phone: data.phone,
-          message: data.message || "I'm interested in learning more about this vehicle.",
-          vehicleName: data.vehicleName,
-          vehiclePrice: data.vehiclePrice
-        }),
+      return apiRequest("/api/vehicle-inquiry", "POST", {
+        name: `${data.firstName} ${data.lastName}`,
+        email: data.email,
+        phone: data.phone,
+        message: "I'm interested in learning more about this vehicle.",
+        vehicleName: data.vehicleName,
+        vehiclePrice: data.vehiclePrice
       });
     },
     onSuccess: () => {
@@ -154,20 +151,20 @@ export default function VehicleDetail() {
     "model": vehicle.model,
     "description": vehicle.description,
     "image": [
-      `https://evolutionmsv.com${vehicle.imageUrl}`,
-      `https://evolutionmsv.com${vehicle.imageUrl}`
+      `https://evolutionutv.com${vehicle.imageUrl}`,
+      `https://evolutionutv.com${vehicle.imageUrl}`
     ],
     "brand": {
       "@type": "Brand",
       "name": "EVolution",
-      "url": "https://evolutionmsv.com"
+      "url": "https://evolutionutv.com"
     },
     "manufacturer": {
       "@type": "Organization",
-      "name": "EVolution Electric Vehicles",
-      "url": "https://evolutionmsv.com"
+      "name": "EVolution Utility Task Vehicles",
+      "url": "https://evolutionutv.com"
     },
-    "category": "Medium Speed Vehicle",
+    "category": "Utility Task Vehicle",
     "productID": vehicle.id,
     "sku": vehicle.slug,
     "gtin": vehicle.id,
@@ -178,13 +175,13 @@ export default function VehicleDetail() {
       "availability": vehicle.isAvailable ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
       "seller": {
         "@type": "Organization",
-        "name": "EVolution Medium Speed Vehicles",
-        "url": "https://evolutionmsv.com",
+        "name": "EVolution Utility Task Vehicles",
+        "url": "https://evolutionutv.com",
         "telephone": "+1-844-844-6638",
-        "email": "sales@tigongolfcarts.com"
+        "email": "sales@evolutionutv.com"
       },
       "validFrom": "2025-01-01",
-      "url": `https://evolutionmsv.com/vehicles/${vehicle.slug}`,
+      "url": `https://evolutionutv.com/vehicles/${vehicle.slug}`,
       "priceValidUntil": "2025-12-31"
     },
     "additionalProperty": [
@@ -211,7 +208,7 @@ export default function VehicleDetail() {
       {
         "@type": "PropertyValue",
         "name": "Street Legal",
-        "value": "Yes - MSV Certified"
+        "value": "Yes - UTV Certified"
       }
     ],
     "aggregateRating": {
@@ -233,7 +230,7 @@ export default function VehicleDetail() {
           "@type": "Person",
           "name": "Customer Review"
         },
-        "reviewBody": "Excellent personal transportation vehicle with great range and reliability."
+        "reviewBody": "Excellent utility task vehicle with great cargo capacity, range and reliability for work operations."
       }
     ]
   };
@@ -241,9 +238,9 @@ export default function VehicleDetail() {
   return (
     <>
       <SEOHead
-        title={`${vehicle.name} | EVolution Personal Transportation Vehicle Details & Specifications`}
-        description={`${vehicle.description} Starting at $${vehicle.price.toLocaleString()} with ${vehicle.range} mile range. Learn more about this premium personal transportation vehicle.`}
-        keywords={`${vehicle.name}, ${vehicle.model}, personal transportation vehicle, PTV, ${vehicle.category} electric car`}
+        title={`${vehicle.name} | EVolution Utility Task Vehicle Details & Specifications`}
+        description={`${vehicle.description} Starting at $${vehicle.price.toLocaleString()} with ${vehicle.range} mile range. Learn more about this premium utility task vehicle with cargo bed.`}
+        keywords={`${vehicle.name}, ${vehicle.model}, utility task vehicle, UTV, ${vehicle.category} electric utility vehicle, cargo bed vehicle`}
         structuredData={structuredData}
         canonical={`/inventory/${vehicle.slug}`}
       />

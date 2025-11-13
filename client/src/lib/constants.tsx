@@ -53,100 +53,100 @@ export const US_STATES = [
 
 export const FAQ_DATA = [
   {
-    question: "What is an EVolution Personal Transportation Vehicle (PTV)?",
-    answer: "An EVolution PTV is an eco-friendly electric vehicle designed for personal transportation. These vehicles are perfect for local roads and community use."
+    question: "What is an EVolution Utility Task Vehicle (UTV)?",
+    answer: "An EVolution UTV is a fully electric utility vehicle designed for work and utility applications. These vehicles feature box beds or flat beds for hauling cargo, equipment, and materials, perfect for farms, ranches, businesses, and property maintenance."
   },
   {
-    question: "How fast can EVolution PTVs go?",
-    answer: "These vehicles typically reach speeds up to 45mph, making them ideal for neighborhood and community road use."
+    question: "How fast can EVolution UTVs go?",
+    answer: "These vehicles typically reach speeds up to 45mph, making them ideal for property work, farm operations, and light utility transportation."
   },
   {
-    question: "Are EVolution PTVs street legal?",
-    answer: "EVolution PTVs are street legal on many local and community roads, providing safe and legal transportation for your daily needs."
+    question: "Are EVolution UTVs street legal?",
+    answer: "EVolution UTVs can be street legal on many local roads when properly equipped, providing versatile transportation for utility work on and off your property."
   },
   {
-    question: "What road types are PTVs allowed on?",
-    answer: "They may be operated on roads with posted speed limits of 45mph or less, perfect for residential areas and local communities."
+    question: "What road types are UTVs allowed on?",
+    answer: "They may be operated on roads with posted speed limits of 45mph or less, as well as private property, farms, ranches, and work sites."
   },
   {
-    question: "What makes PTVs different from Low Speed Vehicles (LSVs)?",
-    answer: "PTVs offer higher speeds and enhanced safety features compared to LSVs, providing better performance for personal transportation applications."
+    question: "What makes UTVs different from golf carts?",
+    answer: "UTVs offer higher speeds, cargo capacity with box or flat beds, enhanced durability, and are built specifically for utility and work applications rather than recreational use."
   },
   {
-    question: "What safety features do EVolution PTVs provide?",
-    answer: "Standard features include seat belts, hydraulic brakes, mirrors, LED lights, and other essential safety equipment for secure operation."
+    question: "What safety features do EVolution UTVs provide?",
+    answer: "Standard features include seat belts, hydraulic brakes, mirrors, LED lights, roll bars, and other essential safety equipment for secure work operations."
   },
   {
-    question: "Are PTVs electric or gas-powered?",
-    answer: "All EVolution PTVs are fully electric, providing zero-emission transportation with advanced electric powertrains."
+    question: "Are UTVs electric or gas-powered?",
+    answer: "All EVolution UTVs are fully electric, providing zero-emission utility transportation with powerful electric powertrains built for hauling and towing."
   },
   {
-    question: "How far can a PTV travel on a charge?",
-    answer: "Ranges vary by model—up to 60 miles per charge depending on terrain, load, and driving conditions."
+    question: "How far can a UTV travel on a charge?",
+    answer: "Ranges vary by model—up to 60 miles per charge depending on terrain, load, cargo weight, and driving conditions."
   },
   {
     question: "How long is the charging time?",
-    answer: "Charging generally takes 6–8 hours using a standard household outlet with included charging equipment."
+    answer: "Charging generally takes 6–8 hours using a standard household outlet with included charging equipment, perfect for overnight charging."
   },
   {
-    question: "Can I customize my EVolution PTV?",
-    answer: "Yes, customization options include paint colors, seating configurations, wheel options, and technology upgrades to suit your preferences."
+    question: "Can I customize my EVolution UTV?",
+    answer: "Yes, customization options include paint colors, bed configurations, wheel options, utility accessories, and work-specific upgrades to suit your needs."
   },
   {
-    question: "Are there different models of EVolution PTVs?",
-    answer: "Multiple models are available to suit various needs, from 2-seater to 8-seater configurations and utility vehicles."
+    question: "Are there different models of EVolution UTVs?",
+    answer: "Multiple models are available to suit various utility needs, with different bed sizes, passenger capacities, and cargo configurations for different work applications."
   },
   {
     question: "How do I find local dealerships?",
     answer: "Use our dealer locator to find authorized EVolution dealerships in your area for sales, service, and support."
   },
   {
-    question: "Is warranty available for PTVs?",
+    question: "Is warranty available for UTVs?",
     answer: "Multi-year warranties are provided on batteries and other components, ensuring peace of mind with your purchase."
   },
   {
-    question: "What seating options do PTVs offer?",
-    answer: "Seating ranges from two to eight passengers, with various configurations available to meet your transportation needs."
+    question: "What cargo capacity do UTVs offer?",
+    answer: "Cargo capacity varies by model, with bed options ranging from compact box beds to large flat beds capable of hauling equipment, materials, and supplies."
   },
   {
-    question: "Do PTVs support entertainment systems?",
-    answer: "Many models feature Bluetooth connectivity and speaker systems for entertainment during your travels."
+    question: "Do UTVs support technology features?",
+    answer: "Many models feature Bluetooth connectivity, digital displays, and modern technology for enhanced utility operations."
   },
   {
-    question: "Can I operate a PTV at night?",
-    answer: "Yes, all models come with standard LED headlights and taillights for safe night driving."
+    question: "Can I operate a UTV at night?",
+    answer: "Yes, all models come with standard LED headlights and work lights for safe night operations and utility tasks."
   },
   {
-    question: "Are PTVs suitable for campus and resort use?",
-    answer: "Perfect for short-range resort, campus, and community travel with quiet, eco-friendly operation."
+    question: "Are UTVs suitable for farm and ranch use?",
+    answer: "Perfect for farms, ranches, property maintenance, landscaping, and business operations with powerful hauling and quiet operation."
   },
   {
-    question: "Do PTVs require regular maintenance?",
-    answer: "Maintenance is minimal—focus on battery care, basic servicing, and regular cleaning for optimal performance."
+    question: "Do UTVs require regular maintenance?",
+    answer: "Maintenance is minimal compared to gas UTVs—focus on battery care, basic servicing, and regular cleaning for optimal performance."
   },
   {
     question: "Is financing available for purchase?",
-    answer: "Many authorized dealers offer financing plans to help make your EVolution PTV purchase more affordable."
+    answer: "Many authorized dealers offer financing plans to help make your EVolution UTV purchase more affordable."
   },
   {
-    question: "Are PTVs environmentally friendly?",
-    answer: "They produce zero emissions and are highly energy-efficient, making them an excellent eco-friendly transportation choice."
+    question: "Are UTVs environmentally friendly?",
+    answer: "They produce zero emissions and are highly energy-efficient, making them an excellent eco-friendly choice for utility work."
   },
   {
-    question: "How do I register my PTV?",
+    question: "How do I register my UTV?",
     answer: "Registration requirements vary by state. Contact your local DMV or dealer for specific registration information in your area."
   },
   {
-    question: "Can PTVs tow or haul cargo?",
-    answer: "Some models feature cargo beds and towing capabilities for utility work and cargo transportation needs."
+    question: "Can UTVs tow or haul cargo?",
+    answer: "All models feature cargo beds and most have towing capabilities designed specifically for utility work, hauling equipment, and cargo transportation."
   },
   {
-    question: "What are common accessories for PTVs?",
-    answer: "Popular accessories include storage solutions, technology upgrades, weather protection, and performance enhancements."
+    question: "What are common accessories for UTVs?",
+    answer: "Popular accessories include cargo racks, toolboxes, work lights, weather enclosures, towing hitches, and utility-specific upgrades."
   },
   {
-    question: "Are PTVs allowed on highways?",
-    answer: "Most states restrict PTVs to non-highway roads with appropriate speed limits. Check local regulations for specific requirements."
+    question: "Are UTVs allowed on highways?",
+    answer: "Most states restrict UTVs to non-highway roads with appropriate speed limits. Check local regulations for specific requirements."
   },
   {
     question: "How do I contact customer service?",

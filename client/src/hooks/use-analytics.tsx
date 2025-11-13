@@ -32,62 +32,62 @@ const getPageTitleFromPath = (path: string): string => {
   const pathSegments = path.split('/').filter(Boolean);
   
   if (pathSegments.length === 0) {
-    return 'EVolution MSV - Medium Speed Vehicles';
+    return 'EVolution UTV - Utility Task Vehicles';
   }
   
   // Handle specific routes
   switch (pathSegments[0]) {
     case 'inventory':
       if (pathSegments[1]) {
-        return `${pathSegments[1].replace('-', ' ')} Vehicles - EVolution MSV`;
+        return `${pathSegments[1].replace('-', ' ')} Vehicles - EVolution UTV`;
       }
-      return 'Vehicle Inventory - EVolution MSV';
+      return 'Vehicle Inventory - EVolution UTV';
     
     case 'vehicles':
       if (pathSegments[1]) {
-        return `${pathSegments[1].replace(/-/g, ' ')} - EVolution MSV`;
+        return `${pathSegments[1].replace(/-/g, ' ')} - EVolution UTV`;
       }
-      return 'Vehicles - EVolution MSV';
+      return 'Vehicles - EVolution UTV';
     
     case 'dealerships':
-      return 'Find Dealers - EVolution MSV';
+      return 'Find Dealers - EVolution UTV';
     
     case 'states':
       if (pathSegments[1]) {
-        return `${pathSegments[1].replace(/-/g, ' ')} Dealers - EVolution MSV`;
+        return `${pathSegments[1].replace(/-/g, ' ')} Dealers - EVolution UTV`;
       }
-      return 'State Dealers - EVolution MSV';
+      return 'State Dealers - EVolution UTV';
     
     case 'financing':
-      return 'Vehicle Financing - EVolution MSV';
+      return 'Vehicle Financing - EVolution UTV';
     
     case 'contact':
-      return 'Contact Us - EVolution MSV';
+      return 'Contact Us - EVolution UTV';
     
     case 'faq':
-      return 'Frequently Asked Questions - EVolution MSV';
+      return 'Frequently Asked Questions - EVolution UTV';
     
     case 'usa':
-      return 'USA Coverage - EVolution MSV';
+      return 'USA Coverage - EVolution UTV';
     
     case 'add-dealership':
-      return 'Become a Dealer - EVolution MSV';
+      return 'Become a Dealer - EVolution UTV';
     
     case 'thank-you':
-      return 'Thank You - EVolution MSV';
+      return 'Thank You - EVolution UTV';
     
     case 'privacy-policy':
-      return 'Privacy Policy - EVolution MSV';
+      return 'Privacy Policy - EVolution UTV';
     
     case 'terms-of-service':
-      return 'Terms of Service - EVolution MSV';
+      return 'Terms of Service - EVolution UTV';
     
     case 'ethics-policy':
-      return 'Ethics Policy - EVolution MSV';
+      return 'Ethics Policy - EVolution UTV';
     
     default:
       // Capitalize and format unknown paths
-      return `${pathSegments[0].replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase())} - EVolution MSV`;
+      return `${pathSegments[0].replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase())} - EVolution UTV`;
   }
 };
 

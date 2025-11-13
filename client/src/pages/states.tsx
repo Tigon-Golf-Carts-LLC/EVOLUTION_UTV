@@ -57,9 +57,9 @@ export default function States() {
   return (
     <>
       <SEOHead
-        title="EVolution Personal Transportation Vehicle Dealers by State | All 50 US States"
-        description="Find authorized EVolution personal transportation vehicle dealers in all 50 US states. Browse our nationwide network of certified PTV dealerships and service centers."
-        keywords="personal transportation vehicle dealers by state, PTV dealers USA, state electric car dealers, EVolution dealerships"
+        title="EVolution Utility Task Vehicle Dealers by State | All 50 US States"
+        description="Find authorized EVolution utility task vehicle dealers in all 50 US states. Browse our nationwide network of certified UTV dealerships and service centers."
+        keywords="utility task vehicle dealers by state, UTV dealers USA, state electric utility vehicles, EVolution dealerships"
         structuredData={structuredData}
         canonical="/states"
       />
@@ -71,10 +71,10 @@ export default function States() {
             <div className="text-center">
               <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4 flex items-center justify-center">
                 <Flag className="mr-3" />
-                Personal Transportation Vehicle Dealers by State
+                Utility Task Vehicle Dealers by State
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                EVolution neighborhood electric vehicles are available across all 50 states. Find authorized dealers 
+                EVolution utility task vehicles are available across all 50 states. Find authorized dealers 
                 and service centers in your state for sales, service, and support.
               </p>
             </div>
@@ -216,7 +216,7 @@ export default function States() {
           <div className="mt-16 bg-ev-dark rounded-xl p-8 text-center">
             <h2 className="text-2xl font-bold mb-4 text-white">Ready to Find Your Local Dealer?</h2>
             <p className="text-lg mb-6 text-gray-300">
-              Contact our authorized neighborhood electric vehicle dealers for expert service, genuine parts, and professional support.
+              Contact our authorized utility task vehicle dealers for expert service, genuine parts, and professional support.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/dealerships">

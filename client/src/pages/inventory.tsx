@@ -43,8 +43,8 @@ export default function Inventory() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "EVolution Electric Vehicle Inventory",
-    "description": "Complete inventory of EVolution personal transportation vehicles",
+    "name": "EVolution Electric Utility Vehicle Inventory",
+    "description": "Complete inventory of EVolution utility task vehicles with box beds and flat beds",
     "numberOfItems": filteredVehicles.length,
     "itemListElement": filteredVehicles.map((vehicle, index) => ({
       "@type": "ListItem",
@@ -65,9 +65,9 @@ export default function Inventory() {
   return (
     <>
       <SEOHead
-        title="Personal Transportation Vehicle Inventory | EVolution PTV - Browse All Models"
-        description="Browse our complete inventory of EVolution personal transportation vehicles. Find the perfect eco-friendly PTV for your needs with detailed specifications and pricing."
-        keywords="personal transportation vehicle inventory, PTV models, electric car catalog, personal transportation vehicles for sale"
+        title="Utility Task Vehicle Inventory | EVolution UTV - Browse All Models"
+        description="Browse our complete inventory of EVolution utility task vehicles with box beds and flat beds. Find the perfect electric UTV for your farm, ranch, or business with detailed specifications and pricing."
+        keywords="utility task vehicle inventory, UTV models, electric utility vehicle catalog, cargo bed vehicles for sale, box bed UTVs, farm utility vehicles"
         structuredData={structuredData}
         canonical="/inventory"
       />
@@ -80,10 +80,10 @@ export default function Inventory() {
               <div>
                 <h1 className="text-3xl font-bold text-ev-dark flex items-center">
                   <Car className="mr-3" />
-                  Personal Transportation Vehicle Inventory
+                  Utility Task Vehicle Inventory
                 </h1>
                 <p className="text-gray-600 mt-2">
-                  Discover our complete collection of premium EVolution personal transportation vehicles
+                  Discover our complete collection of premium EVolution utility task vehicles with cargo beds
                 </p>
               </div>
               <Badge variant="secondary" className="text-lg px-4 py-2">

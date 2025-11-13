@@ -95,13 +95,13 @@ export default function Contact() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "name": "Contact EVolution Electric Vehicles",
-    "description": "Get in touch with EVolution for personal transportation vehicle sales, service, and support",
+    "name": "Contact EVolution Utility Task Vehicles",
+    "description": "Get in touch with EVolution for utility task vehicle sales, service, and support",
     "url": "/contact",
     "mainEntity": {
       "@type": "AutoDealer",
-      "name": "EVolution Personal Transportation Vehicles",
-      "url": "https://evolutionptv.com",
+      "name": "EVolution Utility Task Vehicles",
+      "url": "https://evolutionutv.com",
       "contactPoint": [
         {
           "@type": "ContactPoint",
@@ -118,7 +118,7 @@ export default function Contact() {
         },
         {
           "@type": "ContactPoint",
-          "email": "sales@tigongolfcarts.com",
+          "email": "sales@evolutionutv.com",
           "contactType": "sales"
         },
         {
@@ -135,7 +135,7 @@ export default function Contact() {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Product",
-          "category": "Personal Transportation Vehicle"
+          "category": "Utility Task Vehicle"
         }
       }
     },
@@ -143,7 +143,7 @@ export default function Contact() {
       "@type": "CommunicateAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://evolutionmsv.com/contact",
+        "urlTemplate": "https://evolutionutv.com/contact",
         "inLanguage": "en"
       }
     }
@@ -152,11 +152,11 @@ export default function Contact() {
   return (
     <>
       <SEOHead
-        title="Contact EVolution Medium Speed Vehicles | Sales, Service & Support"
-        description="Contact EVolution for medium speed vehicle sales, service, and support. Get in touch with our team for quotes, dealer information, and customer service."
-        keywords="contact EVolution, medium speed vehicle support, MSV customer service, dealer contact, electric car sales"
+        title="Contact EVolution Utility Task Vehicles | Sales, Service & Support"
+        description="Contact EVolution for utility task vehicle sales, service, and support. Get in touch with our team for quotes, dealer information, and customer service for UTVs with cargo beds."
+        keywords="contact EVolution, utility task vehicle support, UTV customer service, dealer contact, electric utility vehicle sales"
         structuredData={structuredData}
-        canonical="https://evolutionmsv.com/contact"
+        canonical="https://evolutionutv.com/contact"
       />
 
       <div className="min-h-screen bg-gray-50">
@@ -164,10 +164,10 @@ export default function Contact() {
         <div className="bg-white shadow-sm border-b">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div className="text-center">
-              <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Contact EVolution Medium Speed Vehicles</h1>
+              <h1 className="text-3xl lg:text-4xl font-bold text-ev-dark mb-4">Contact EVolution Utility Task Vehicles</h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Ready to experience medium speed vehicle technology? Get in touch with our team for sales, service, and support. 
-                We're here to help you find the perfect medium speed vehicle solution.
+                Ready to experience utility task vehicle capability? Get in touch with our team for sales, service, and support. 
+                We're here to help you find the perfect utility vehicle with cargo bed for your work needs.
               </p>
             </div>
           </div>
@@ -358,8 +358,8 @@ export default function Contact() {
                     <Mail className="w-5 h-5 text-ev-blue" />
                     <div>
                       <div className="font-semibold">Email</div>
-                      <a href="mailto:info@evolutionmsv.com" className="text-gray-600 hover:text-ev-blue">
-                        info@evolutionmsv.com
+                      <a href="mailto:info@evolutionutv.com" className="text-gray-600 hover:text-ev-blue">
+                        info@evolutionutv.com
                       </a>
                     </div>
                   </div>

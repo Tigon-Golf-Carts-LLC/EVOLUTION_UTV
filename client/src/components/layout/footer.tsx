@@ -12,13 +12,13 @@ export function Footer() {
             <h3 className="text-xl font-bold mb-4 text-ev-orange flex items-center">
               <img 
                 src={evolutionLogo} 
-                alt="EVOLUTION PTV" 
+                alt="EVOLUTION UTV" 
                 className="h-8 w-auto mr-3"
               />
-              EVOLUTION PTV
+              EVOLUTION UTV
             </h3>
             <p className="text-gray-300 mb-4">
-              Leading provider of premium EVOLUTION personal transportation vehicles for sustainable urban mobility across the United States.
+              Leading provider of premium EVOLUTION utility task vehicles with box beds and flat beds for farm, ranch, and business operations across the United States.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors" aria-label="Facebook">
@@ -69,7 +69,7 @@ export function Footer() {
                 <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">Service & Support</a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">About EVOLUTION PTV</a>
+                <a href="#" className="text-gray-300 hover:text-ev-orange transition-colors">About EVOLUTION UTV</a>
               </li>
               <li>
                 <Link href="/contact">
@@ -167,7 +167,7 @@ export function Footer() {
               </div>
               <div className="text-gray-300 text-sm flex items-center">
                 <Mail className="w-3 h-3 mr-2" />
-                info@evolutionptv.com
+                info@evolutionutv.com
               </div>
             </div>
           </div>
@@ -176,8 +176,8 @@ export function Footer() {
         <div className="border-t border-gray-700 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center text-gray-300">
             <div className="mb-4 md:mb-0">
-              <p>&copy; 2024 EVOLUTION Personal Transportation Vehicles. All rights reserved.</p>
-              <p className="text-sm">Authorized dealer for premium personal transportation vehicles nationwide. EPA and DOT certified PTV vehicles.</p>
+              <p>&copy; 2024 EVOLUTION Utility Task Vehicles. All rights reserved.</p>
+              <p className="text-sm">Authorized dealer for premium utility task vehicles nationwide. EPA and DOT certified electric utility vehicles with cargo beds.</p>
             </div>
             <div className="flex flex-wrap gap-4 text-sm">
               <Link href="/privacy-policy">

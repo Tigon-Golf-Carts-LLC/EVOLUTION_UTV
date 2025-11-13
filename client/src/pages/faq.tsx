@@ -5,40 +5,40 @@ export default function FAQ() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "name": "Frequently Asked Questions - EVolution PTV",
-    "description": "Comprehensive FAQ about Evolution Personal Transportation Vehicles including range, charging, maintenance, safety, and customization.",
+    "name": "Frequently Asked Questions - EVolution UTV",
+    "description": "Comprehensive FAQ about Evolution Utility Task Vehicles including range, charging, maintenance, safety, cargo capacity, and customization.",
     "url": "/faq",
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "What is an EVolution Personal Transportation Vehicle (PTV)?",
+        "name": "What is an EVolution Utility Task Vehicle (UTV)?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "An EVolution PTV is an eco-friendly electric vehicle designed for personal transportation. These vehicles are perfect for local roads and community use."
+          "text": "An EVolution UTV is a fully electric utility vehicle designed for work and utility applications. These vehicles feature box beds or flat beds for hauling cargo, equipment, and materials."
         }
       },
       {
         "@type": "Question", 
-        "name": "How fast can EVolution PTVs go?",
+        "name": "How fast can EVolution UTVs go?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "These vehicles typically reach speeds of 20–25mph, making them ideal for neighborhood and community road use."
+          "text": "These vehicles typically reach speeds up to 45mph, making them ideal for property work, farm operations, and light utility transportation."
         }
       },
       {
         "@type": "Question",
-        "name": "Are EVolution PTVs street legal?",
+        "name": "Are EVolution UTVs street legal?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "EVolution PTVs are street legal on many local and community roads, providing safe and legal transportation for your daily needs."
+          "text": "EVolution UTVs can be street legal on many local roads when properly equipped, providing versatile transportation for utility work."
         }
       },
       {
         "@type": "Question",
-        "name": "How far can a PTV travel on a charge?",
+        "name": "How far can a UTV travel on a charge?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ranges vary by model—up to 60 miles per charge depending on terrain, load, and driving conditions."
+          "text": "Ranges vary by model—up to 60 miles per charge depending on terrain, load, cargo weight, and driving conditions."
         }
       },
       {
@@ -52,94 +52,94 @@ export default function FAQ() {
     ],
     "isPartOf": {
       "@type": "WebSite",
-      "name": "EVolution PTV",
-      "url": "https://evolutionptv.com"
+      "name": "EVolution UTV",
+      "url": "https://evolutionutv.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "EVolution Personal Transportation Vehicles"
+      "name": "EVolution Utility Task Vehicles"
     }
   };
 
   const faqData = [
     {
-      question: "What is an Evolution Personal Transportation Vehicle (PTV)?",
-      answer: "An Evolution PTV is a fully electric vehicle designed for local roads and communities. These vehicles are built for neighborhood use with street-legal certification for areas where posted speed limits are 45mph or lower."
+      question: "What is an Evolution Utility Task Vehicle (UTV)?",
+      answer: "An Evolution UTV is a fully electric utility vehicle designed for work and utility applications. These vehicles feature box beds or flat beds for hauling cargo, equipment, and materials, perfect for farms, ranches, businesses, and property maintenance."
     },
     {
-      question: "Are Evolution NEVs street-legal?",
-      answer: "Most Evolution NEVs come equipped with all required safety features to be street-legal in areas where the posted speed limit is 35mph or lower, including headlights, taillights, turn signals, mirrors, seat belts, and VIN numbers."
+      question: "Are Evolution UTVs street-legal?",
+      answer: "Most Evolution UTVs can be equipped with all required safety features to be street-legal in areas where the posted speed limit is 45mph or lower, including headlights, taillights, turn signals, mirrors, seat belts, and VIN numbers."
     },
     {
       question: "How far can I drive on a full charge?",
-      answer: "Depending on your battery pack, Evolution NEVs often offer a range between 25 to 75 miles per charge. Range varies based on model, battery type, terrain, load, and driving conditions."
+      answer: "Depending on your battery pack and cargo load, Evolution UTVs often offer a range between 25 to 75 miles per charge. Range varies based on model, battery type, terrain, load weight, and driving conditions."
     },
     {
-      question: "How long does it take to charge an Evolution NEV?",
+      question: "How long does it take to charge an Evolution UTV?",
       answer: "Charging typically takes about 6-8 hours using a standard household outlet. Some models feature smart chargers for faster and more reliable charging with automatic shutoff when complete."
     },
     {
-      question: "What sets Evolution NEVs apart from competitors?",
-      answer: "Key features include standard lithium-ion batteries, street-legal safety equipment, advanced technology like digital dashboards and Bluetooth connectivity, extensive customization options, and zero-emission operation."
+      question: "What sets Evolution UTVs apart from competitors?",
+      answer: "Key features include standard lithium-ion batteries, utility-focused box or flat bed designs, powerful hauling capacity, advanced technology like digital dashboards and Bluetooth connectivity, extensive customization options, and zero-emission operation."
     },
     {
-      question: "Can I customize my Evolution NEV?",
-      answer: "Yes! Customization options include paint colors, seat materials, wheel types, storage accessories, and technology upgrades like sound systems, touchscreens, and lighting packages."
+      question: "Can I customize my Evolution UTV?",
+      answer: "Yes! Customization options include paint colors, bed configurations (box bed or flat bed), wheel types, cargo accessories, work lights, towing hitches, and technology upgrades."
     },
     {
-      question: "What terrains can Evolution NEVs handle?",
-      answer: "Standard models are ideal for paved roads and flat terrain. However, Evolution offers lifted models with off-road tires and enhanced suspension for rough terrain, hills, and outdoor environments."
+      question: "What terrains can Evolution UTVs handle?",
+      answer: "Standard models are ideal for paved roads and flat terrain. However, Evolution offers lifted models with off-road tires and enhanced suspension for rough terrain, hills, farms, and outdoor work environments."
     },
     {
-      question: "Are Evolution NEVs reliable?",
-      answer: "Evolution NEVs are recognized for their reliability and durability, featuring high-quality materials, advanced safety measures, and thorough quality control during manufacturing."
+      question: "Are Evolution UTVs reliable?",
+      answer: "Evolution UTVs are recognized for their reliability and durability, featuring high-quality materials, robust cargo beds, advanced safety measures, and thorough quality control during manufacturing."
     },
     {
-      question: "What kind of maintenance do Evolution NEVs require?",
-      answer: "Maintenance is minimal compared to gas-powered vehicles. Key tasks include battery care, brake checks, regular cleaning, tire maintenance, and occasional software updates for digital controls."
+      question: "What kind of maintenance do Evolution UTVs require?",
+      answer: "Maintenance is minimal compared to gas-powered UTVs. Key tasks include battery care, brake checks, regular cleaning, tire maintenance, bed inspection, and occasional software updates for digital controls."
     },
     {
-      question: "Are Evolution NEVs environmentally friendly?",
-      answer: "Yes—Evolution NEVs are zero-emissions vehicles that produce no exhaust pollution. They're a preferred choice in environmentally conscious communities, resorts, and urban areas."
+      question: "Are Evolution UTVs environmentally friendly?",
+      answer: "Yes—Evolution UTVs are zero-emissions vehicles that produce no exhaust pollution. They're a preferred choice for eco-conscious farms, ranches, businesses, and work operations."
     },
     {
-      question: "What safety features do Evolution NEVs offer?",
-      answer: "Safety features include seat belts, hydraulic disc brakes, DOT-approved windshields, LED lighting systems, rearview cameras, turn signals, mirrors, and VIN identification numbers."
+      question: "What safety features do Evolution UTVs offer?",
+      answer: "Safety features include seat belts, hydraulic disc brakes, DOT-approved windshields, LED lighting systems, work lights, turn signals, mirrors, roll bars, and VIN identification numbers."
     },
     {
-      question: "Is there a warranty for Evolution NEVs?",
-      answer: "Evolution NEVs come with comprehensive multi-year warranties covering the frame, batteries, electronics, and major components. Warranty terms vary by model and dealer location."
+      question: "Is there a warranty for Evolution UTVs?",
+      answer: "Evolution UTVs come with comprehensive multi-year warranties covering the frame, cargo bed, batteries, electronics, and major components. Warranty terms vary by model and dealer location."
     },
     {
-      question: "Can I transfer my Evolution NEV warranty to a new owner?",
-      answer: "Evolution NEV warranties are typically non-transferable to maintain quality control and customer service standards. Contact your dealer for specific warranty policy details."
+      question: "Can I transfer my Evolution UTV warranty to a new owner?",
+      answer: "Evolution UTV warranties are typically non-transferable to maintain quality control and customer service standards. Contact your dealer for specific warranty policy details."
     },
     {
-      question: "How do I contact Evolution NEV customer service?",
-      answer: "Customer support is available via phone at 1-844-844-6638, email at info@evolutionmsv.com, and through our website contact form. Support hours are Monday-Friday 8AM-8PM EST."
+      question: "How do I contact Evolution UTV customer service?",
+      answer: "Customer support is available via phone at 1-844-844-6638, email at info@evolutionutv.com, and through our website contact form. Support hours are Monday-Friday 8AM-8PM EST."
     },
     {
-      question: "Are Evolution NEVs suitable for golfing?",
-      answer: "Yes, Evolution offers both neighborhood street-legal models and golf course-ready versions. Golf models feature specialized accessories and course-appropriate specifications."
+      question: "Are Evolution UTVs suitable for farm and ranch work?",
+      answer: "Yes, Evolution UTVs are specifically designed for utility work with box beds and flat beds. They're perfect for farms, ranches, property maintenance, and hauling equipment and materials."
     },
     {
-      question: "Do Evolution NEVs have modern technology inside?",
-      answer: "Features like digital dashboards, Bluetooth connectivity, touchscreen controls, USB charging ports, and smartphone integration come standard on most models."
+      question: "Do Evolution UTVs have modern technology inside?",
+      answer: "Features like digital dashboards, Bluetooth connectivity, USB charging ports, and smartphone integration come standard on most models for enhanced utility operations."
     },
     {
-      question: "Are Evolution NEVs suitable for family use?",
-      answer: "Absolutely—many models seat 4-6 passengers and offer comfort, safety, and convenience features ideal for family transportation needs in neighborhood environments."
+      question: "What is the cargo capacity of Evolution UTVs?",
+      answer: "Cargo capacity varies by model, with bed options ranging from compact box beds to large flat beds capable of hauling equipment, materials, supplies, and tools for your work needs."
     },
     {
       question: "Can I upgrade the battery?",
       answer: "Battery upgrades are available for extended range and enhanced performance. Contact your authorized dealer for compatible upgrade options and professional installation."
     },
     {
-      question: "Are Evolution NEVs quiet during operation?",
-      answer: "Yes, electric motors operate very quietly, making Evolution NEVs ideal for noise-sensitive environments like residential communities, resorts, and campuses."
+      question: "Are Evolution UTVs quiet during operation?",
+      answer: "Yes, electric motors operate very quietly, making Evolution UTVs ideal for noise-sensitive work environments and operations near residential areas."
     },
     {
-      question: "Where can I buy Evolution NEVs?",
+      question: "Where can I buy Evolution UTVs?",
       answer: "Purchase through our network of authorized dealers across all 50 states or explore options online. Use our dealer locator to find the nearest certified dealer."
     },
     {
@@ -147,15 +147,15 @@ export default function FAQ() {
       answer: "Many authorized dealers offer financing options with terms typically ranging from 12-60 months. Contact your local dealer for specific financing programs and rates."
     },
     {
-      question: "Do Evolution NEVs have good resale value?",
-      answer: "Evolution NEVs consistently maintain strong resale value in the market due to their quality construction, reliability, and growing demand for electric vehicles."
+      question: "Do Evolution UTVs have good resale value?",
+      answer: "Evolution UTVs consistently maintain strong resale value in the market due to their quality construction, utility capabilities, reliability, and growing demand for electric utility vehicles."
     },
     {
-      question: "Can Evolution NEVs be driven at night?",
-      answer: "Yes, all street-legal models come equipped with standard LED headlights, taillights, turn signals, and reflectors for safe nighttime operation."
+      question: "Can Evolution UTVs be driven at night?",
+      answer: "Yes, all models come equipped with standard LED headlights, work lights, taillights, turn signals, and reflectors for safe nighttime work operations."
     },
     {
-      question: "How do I find the manufacturing year of my NEV?",
+      question: "How do I find the manufacturing year of my UTV?",
       answer: "The manufacturing year can be found using the vehicle identification number (VIN) located on the frame. Your dealer can help decode the VIN for specific information."
     },
     {
@@ -171,19 +171,19 @@ export default function FAQ() {
       answer: "Choose from various wheel styles including standard, premium, and off-road options. Tire choices include street, all-terrain, and specialized golf course tires."
     },
     {
-      question: "Are there lifted/off-road Evolution NEV models?",
-      answer: "Yes, Evolution offers lifted models with enhanced ground clearance, off-road tires, and reinforced suspension systems for rough terrain and outdoor adventures."
+      question: "Are there lifted/off-road Evolution UTV models?",
+      answer: "Yes, Evolution offers lifted models with enhanced ground clearance, off-road tires, and reinforced suspension systems for rough terrain and outdoor work operations."
     },
     {
-      question: "Can Evolution NEVs tow or haul cargo?",
-      answer: "Certain models are equipped with towing capabilities and cargo space. Check specific model specifications for towing capacity and payload limits."
+      question: "Can Evolution UTVs tow or haul cargo?",
+      answer: "Yes, all models are equipped with cargo beds and towing capabilities. Check specific model specifications for towing capacity, payload limits, and cargo bed dimensions."
     },
     {
-      question: "Are Evolution NEVs suitable for resort and campus use?",
-      answer: "Definitely—their quiet operation, zero emissions, and versatility make them popular for resorts, campuses, events, businesses, and institutional use."
+      question: "Are Evolution UTVs suitable for resort and campus use?",
+      answer: "Definitely—their quiet operation, zero emissions, utility cargo beds, and versatility make them popular for resorts, campuses, events, businesses, and institutional maintenance work."
     },
     {
-      question: "Do Evolution NEVs come with entertainment systems?",
+      question: "Do Evolution UTVs come with entertainment systems?",
       answer: "Standard Bluetooth audio systems and speakers are available on most models. Upgraded sound systems and entertainment packages are offered as options."
     },
     {
@@ -192,10 +192,10 @@ export default function FAQ() {
     },
     {
       question: "What are the main models available?",
-      answer: "Evolution offers various model lines including Classic, Forester, Carrier, D6 MAX series, Ranger, and Turfman models, each designed for specific uses and passenger capacities."
+      answer: "Evolution offers various UTV model lines including utility models with box beds, flat bed configurations, and different cargo capacities designed for specific work applications."
     },
     {
-      question: "How do I register my Evolution NEV?",
+      question: "How do I register my Evolution UTV?",
       answer: "Registration requirements vary by state and local jurisdiction. Your dealer can provide guidance on registration processes and requirements for your area."
     },
     {
@@ -207,36 +207,36 @@ export default function FAQ() {
       answer: "Genuine spare parts are available through authorized dealers and suppliers. Using genuine parts ensures compatibility, safety, and warranty compliance."
     },
     {
-      question: "Are there any common maintenance issues with Evolution NEVs?",
-      answer: "Evolution NEVs are generally very reliable. Common maintenance items include brake adjustments, battery maintenance, and software updates, all easily addressed by authorized dealers."
+      question: "Are there any common maintenance issues with Evolution UTVs?",
+      answer: "Evolution UTVs are generally very reliable. Common maintenance items include brake adjustments, battery maintenance, bed inspection, and software updates, all easily addressed by authorized dealers."
     },
     {
       question: "How do I troubleshoot electrical problems?",
       answer: "Basic troubleshooting guides are provided in your owner's manual. For complex electrical issues, contact an authorized dealer for professional diagnosis and repair."
     },
     {
-      question: "What if I want to sell my Evolution NEV?",
-      answer: "Evolution NEVs maintain strong resale value. Your dealer may offer trade-in programs, or you can sell privately. Maintain service records to maximize resale value."
+      question: "What if I want to sell my Evolution UTV?",
+      answer: "Evolution UTVs maintain strong resale value. Your dealer may offer trade-in programs, or you can sell privately. Maintain service records to maximize resale value."
     },
     {
-      question: "Can Evolution NEVs be personalized with company branding?",
-      answer: "Yes, many models can be customized for fleet use with company logos, colors, and branding. Contact dealers about commercial customization programs."
+      question: "Can Evolution UTVs be personalized with company branding?",
+      answer: "Yes, many models can be customized for fleet use with company logos, colors, and branding. Contact dealers about commercial and fleet customization programs."
     },
     {
-      question: "Are Evolution NEVs eligible for tax incentives?",
-      answer: "Electric vehicles may qualify for federal, state, or local tax incentives and rebates. Check with your tax advisor and local authorities for current incentive programs."
+      question: "Are Evolution UTVs eligible for tax incentives?",
+      answer: "Electric utility vehicles may qualify for federal, state, or local tax incentives and rebates. Check with your tax advisor and local authorities for current incentive programs."
     },
     {
-      question: "Do Evolution NEVs come with GPS navigation?",
-      answer: "Touchscreen GPS navigation systems are available on select models as standard or optional equipment. Smartphone integration also provides navigation capabilities."
+      question: "Do Evolution UTVs come with GPS navigation?",
+      answer: "GPS navigation systems are available on select models as standard or optional equipment. Smartphone integration also provides navigation capabilities for work operations."
     },
     {
-      question: "Is insurance required for Evolution NEVs?",
+      question: "Is insurance required for Evolution UTVs?",
       answer: "Insurance requirements vary by jurisdiction and intended use. Check with local authorities and insurance providers for specific requirements in your area."
     },
     {
-      question: "Can I use my Evolution NEV in winter?",
-      answer: "Yes, with proper maintenance and battery care, Evolution NEVs can operate in winter conditions. Cold weather may reduce range, so plan accordingly."
+      question: "Can I use my Evolution UTV in winter?",
+      answer: "Yes, with proper maintenance and battery care, Evolution UTVs can operate in winter conditions. Cold weather may reduce range, so plan accordingly for work operations."
     },
     {
       question: "Are manuals available in other languages?",
@@ -251,8 +251,8 @@ export default function FAQ() {
       answer: "Typical financing terms range from 12-60 months with competitive rates. Down payment requirements and terms vary by dealer, credit qualification, and loan amount."
     },
     {
-      question: "Can I test drive an Evolution NEV?",
-      answer: "Most authorized dealers offer test drives to help you experience the vehicle's performance, comfort, and features before purchasing. Contact your local dealer to schedule."
+      question: "Can I test drive an Evolution UTV?",
+      answer: "Most authorized dealers offer test drives to help you experience the vehicle's performance, cargo capacity, utility features, and comfort before purchasing. Contact your local dealer to schedule."
     },
     {
       question: "Where can I learn about new releases and updates?",
@@ -267,10 +267,10 @@ export default function FAQ() {
   return (
     <>
       <SEOHead 
-        title="Frequently Asked Questions - EVolution NEV"
-        description="Comprehensive FAQ about Evolution Neighborhood Electric Vehicles including range, charging, maintenance, safety, customization, and dealer information."
+        title="Frequently Asked Questions - EVolution UTV"
+        description="Comprehensive FAQ about Evolution Utility Task Vehicles including range, charging, maintenance, safety, cargo capacity, customization, and dealer information."
         canonical="/faq"
-        keywords="Evolution NEV FAQ, electric vehicle questions, neighborhood vehicle answers, NEV maintenance, NEV charging, street legal electric cars"
+        keywords="Evolution UTV FAQ, electric utility vehicle questions, UTV maintenance, UTV charging, utility task vehicle answers, cargo bed vehicles"
         structuredData={structuredData}
       />
       
@@ -280,7 +280,7 @@ export default function FAQ() {
             <div className="text-center mb-12">
               <h1 className="text-4xl font-bold text-ev-dark mb-4">Frequently Asked Questions</h1>
               <p className="text-xl text-gray-600">
-                Get answers to common questions about Evolution Neighborhood Electric Vehicles, including performance, maintenance, safety, and purchasing information.
+                Get answers to common questions about Evolution Utility Task Vehicles, including performance, cargo capacity, maintenance, safety, and purchasing information.
               </p>
             </div>
 
@@ -291,7 +291,7 @@ export default function FAQ() {
                   <div>
                     <h3 className="font-semibold text-ev-blue mb-2">Vehicle Basics</h3>
                     <ul className="space-y-1 text-gray-700">
-                      <li>• What is an Evolution NEV?</li>
+                      <li>• What is an Evolution UTV?</li>
                       <li>• Street legal requirements</li>
                       <li>• Range and charging</li>
                       <li>• Safety features</li>
@@ -300,10 +300,10 @@ export default function FAQ() {
                   <div>
                     <h3 className="font-semibold text-ev-blue mb-2">Ownership</h3>
                     <ul className="space-y-1 text-gray-700">
+                      <li>• Cargo capacity</li>
                       <li>• Maintenance requirements</li>
                       <li>• Warranty coverage</li>
                       <li>• Registration process</li>
-                      <li>• Insurance needs</li>
                     </ul>
                   </div>
                   <div>
@@ -345,7 +345,7 @@ export default function FAQ() {
                 </div>
                 <div className="text-center">
                   <h4 className="font-semibold text-ev-dark mb-2">Email Support</h4>
-                  <p className="text-ev-blue font-semibold">info@evolutionmsv.com</p>
+                  <p className="text-ev-blue font-semibold">info@evolutionutv.com</p>
                   <p className="text-sm text-gray-600">24/7 Response</p>
                 </div>
                 <div className="text-center">

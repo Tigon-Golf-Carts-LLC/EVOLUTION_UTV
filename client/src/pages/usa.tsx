@@ -38,8 +38,8 @@ export default function USA() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "EVolution Personal Transportation Vehicles USA",
-    "description": "Nationwide electric vehicle dealer network across all 50 US states",
+    "name": "EVolution Utility Task Vehicles USA",
+    "description": "Nationwide utility task vehicle dealer network across all 50 US states",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "US"
@@ -50,7 +50,7 @@ export default function USA() {
     },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Electric Vehicle Models",
+      "name": "Utility Task Vehicle Models",
       "itemListElement": featuredVehicles.map(vehicle => ({
         "@type": "Offer",
         "itemOffered": {
@@ -65,9 +65,9 @@ export default function USA() {
   return (
     <>
       <SEOHead
-        title="EVolution Personal Transportation Vehicles USA | Nationwide PTV Dealer Network"
-        description="Discover EVolution's nationwide personal transportation vehicle network across all 50 US states. Find authorized dealers, service centers, and premium PTVs nationwide."
-        keywords="USA personal transportation vehicle dealers, nationwide PTV network, electric cars America, EVolution USA dealers"
+        title="EVolution Utility Task Vehicles USA | Nationwide UTV Dealer Network"
+        description="Discover EVolution's nationwide utility task vehicle network across all 50 US states. Find authorized dealers, service centers, and premium UTVs with cargo beds for work nationwide."
+        keywords="USA utility task vehicle dealers, nationwide UTV network, electric utility vehicles America, EVolution USA dealers"
         structuredData={structuredData}
         canonical="/usa"
       />
@@ -79,10 +79,10 @@ export default function USA() {
             <div className="text-center">
               <div className="flex items-center justify-center mb-6">
                 <Flag className="w-12 h-12 mr-4" />
-                <h1 className="text-4xl lg:text-6xl font-bold">EVolution Neighborhood Electric Vehicles USA</h1>
+                <h1 className="text-4xl lg:text-6xl font-bold">EVolution Utility Task Vehicles USA</h1>
               </div>
               <p className="text-xl lg:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
-                Leading America's neighborhood electric vehicle revolution with premium EVolution NEVs 
+                Leading America's utility task vehicle revolution with premium EVolution UTVs featuring cargo beds
                 available coast to coast across all 50 states.
               </p>
             </div>
@@ -129,8 +129,8 @@ export default function USA() {
                 Why EVolution Leads America's Electric Future
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                From coast to coast, EVolution is transforming American transportation with 
-                sustainable, reliable, and affordable electric mobility solutions.
+                From coast to coast, EVolution is transforming American utility work with 
+                sustainable, reliable, and affordable electric UTVs designed for cargo hauling and work tasks.
               </p>
             </div>
 
@@ -142,7 +142,7 @@ export default function USA() {
                   </div>
                   <h3 className="text-xl font-bold text-ev-dark mb-4">Environmental Leadership</h3>
                   <p className="text-gray-600">
-                    Zero emissions technology helping America achieve carbon neutrality goals 
+                    Zero emissions utility task vehicles helping America achieve carbon neutrality goals 
                     while preserving our natural landscapes for future generations.
                   </p>
                 </CardContent>
@@ -233,10 +233,10 @@ export default function USA() {
           <div className="mb-16">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-ev-dark mb-4">
-                Premium Electric Vehicles Available Nationwide
+                Premium Utility Task Vehicles Available Nationwide
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Discover our complete lineup of neighborhood electric vehicles, 
+                Discover our complete lineup of utility task vehicles with cargo beds, 
                 available at authorized dealers across all 50 states.
               </p>
             </div>
@@ -302,10 +302,10 @@ export default function USA() {
 
           {/* CTA Section */}
           <div className="bg-ev-dark rounded-xl p-12 text-center">
-            <h2 className="text-3xl font-bold mb-4 text-white">Join America's Electric Revolution</h2>
+            <h2 className="text-3xl font-bold mb-4 text-white">Join America's Electric Utility Vehicle Revolution</h2>
             <p className="text-xl mb-8 text-gray-300 max-w-3xl mx-auto">
-              Ready to experience the future of transportation? Find your local EVolution neighborhood electric vehicle dealer 
-              and discover why thousands of Americans have chosen electric mobility.
+              Ready to experience the future of utility work? Find your local EVolution utility task vehicle dealer 
+              and discover why thousands of Americans have chosen electric UTVs for hauling and work tasks.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/dealerships">

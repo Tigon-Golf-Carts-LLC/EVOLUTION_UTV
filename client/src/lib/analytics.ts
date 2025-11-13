@@ -1,4 +1,4 @@
-// EVolution MSV Analytics Utilities
+// EVolution UTV Analytics Utilities
 // Google Tag Manager and Google Analytics integration
 
 declare global {
@@ -154,7 +154,7 @@ export const trackDealerSearch = (state: string, city?: string) => {
   }
 };
 
-// External link tracking (to tigongolfcarts.com)
+// External link tracking (to financing partners)
 export const trackExternalLink = (url: string, vehicleName: string) => {
   if (typeof window === 'undefined') return;
 
@@ -166,7 +166,7 @@ export const trackExternalLink = (url: string, vehicleName: string) => {
       custom_parameters: {
         link_url: url,
         vehicle_name: vehicleName,
-        destination: 'tigongolfcarts.com'
+        destination: 'financing_partner'
       }
     });
   }
@@ -177,7 +177,7 @@ export const trackExternalLink = (url: string, vehicleName: string) => {
       event: 'external_link_click',
       link_url: url,
       vehicle_name: vehicleName,
-      destination: 'tigongolfcarts.com',
+      destination: 'financing_partner',
       timestamp: new Date().toISOString()
     });
   }
