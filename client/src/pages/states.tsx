@@ -39,8 +39,8 @@ export default function States() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "EVolution Electric Vehicle Dealers by State",
-    "description": "Find EVolution electric vehicle dealers in all 50 US states",
+    "name": "EVolution Utility Task Vehicle Dealers by State",
+    "description": "Find EVolution utility task vehicle dealers with cargo beds in all 50 US states",
     "numberOfItems": sortedStates.length,
     "itemListElement": sortedStates.map((state, index) => ({
       "@type": "ListItem",
