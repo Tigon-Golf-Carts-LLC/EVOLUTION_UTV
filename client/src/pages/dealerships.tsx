@@ -225,7 +225,7 @@ export default function Dealerships() {
                           }}
                         >
                           <Phone className="w-4 h-4 mr-2" />
-                          Call
+                          {dealership.phone}
                         </Button>
                       </div>
                     </div>
