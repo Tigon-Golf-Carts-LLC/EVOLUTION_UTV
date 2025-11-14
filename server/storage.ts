@@ -67,12 +67,12 @@ export class MemStorage implements IStorage {
           },
           features: {
             brakes: "Hydraulic disc brakes",
-            seating: "Single operator seat",
+            seating: "2-passenger bench seat",
             lights: "LED work lighting",
             warranty: "2-year limited warranty"
           },
           capacity: {
-            passengers: "1",
+            passengers: "2",
             payload: "800 lbs"
           }
         }
@@ -106,12 +106,12 @@ export class MemStorage implements IStorage {
           },
           features: {
             brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "Professional operator seat",
+            seating: "2-passenger professional seating",
             lights: "LED work lighting package",
             warranty: "3-year limited warranty"
           },
           capacity: {
-            passengers: "1",
+            passengers: "2",
             payload: "1,200 lbs"
           }
         }
@@ -145,12 +145,12 @@ export class MemStorage implements IStorage {
           },
           features: {
             brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "Commercial operator seat",
+            seating: "2-passenger commercial seating",
             lights: "LED commercial lighting",
             warranty: "3-year commercial warranty"
           },
           capacity: {
-            passengers: "1",
+            passengers: "2",
             payload: "1,500 lbs"
           }
         }

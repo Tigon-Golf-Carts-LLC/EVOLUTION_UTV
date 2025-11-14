@@ -58,8 +58,8 @@ export default function Home() {
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "EVolution Electric Vehicle Models",
-      "numberOfItems": 33,
+      "name": "EVolution Turfman Series Utility Vehicles",
+      "numberOfItems": 3,
       "itemListElement": featuredVehicles?.map(vehicle => ({
         "@type": "Offer",
         "itemOffered": {
@@ -76,7 +76,7 @@ export default function Home() {
     "currenciesAccepted": "USD",
     "paymentAccepted": ["Cash", "Credit Card", "Check", "Financing"],
     "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-17:00",
-    "priceRange": "$6,695 - $17,995",
+    "priceRange": "$6,795 - $9,995",
     "foundingDate": "2020",
     "numberOfEmployees": "50-100",
     "naics": "441228"

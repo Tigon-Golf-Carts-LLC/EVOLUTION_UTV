@@ -65,9 +65,9 @@ export default function Inventory() {
   return (
     <>
       <SEOHead
-        title="Utility Task Vehicle Inventory | EVolution UTV - Browse All Models"
-        description="Browse our complete inventory of EVolution utility task vehicles with box beds and flat beds. Find the perfect electric UTV for your farm, ranch, or business with detailed specifications and pricing."
-        keywords="utility task vehicle inventory, UTV models, electric utility vehicle catalog, cargo bed vehicles for sale, box bed UTVs, farm utility vehicles"
+        title="Turfman Series Utility Task Vehicles | EVolution UTV Inventory"
+        description="Browse our Turfman 200, 800, and 1000 utility task vehicle models. Professional-grade turf maintenance and utility vehicles with electric power for farms, golf courses, and commercial operations."
+        keywords="Turfman utility vehicles, turf maintenance vehicles, electric utility task vehicles, professional turf care, golf course vehicles, farm utility vehicles"
         structuredData={structuredData}
         canonical="/inventory"
       />
@@ -80,10 +80,10 @@ export default function Inventory() {
               <div>
                 <h1 className="text-3xl font-bold text-ev-dark flex items-center">
                   <Car className="mr-3" />
-                  Utility Task Vehicle Inventory
+                  Turfman Series - Professional Utility Task Vehicles
                 </h1>
                 <p className="text-gray-600 mt-2">
-                  Discover our complete collection of premium EVolution utility task vehicles with cargo beds
+                  Discover our complete Turfman lineup: professional turf maintenance and utility vehicles for golf courses, farms, and commercial operations
                 </p>
               </div>
               <Badge variant="secondary" className="text-lg px-4 py-2">
