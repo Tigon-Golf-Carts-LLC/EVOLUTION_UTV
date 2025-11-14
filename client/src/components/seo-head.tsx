@@ -23,7 +23,7 @@ export function SEOHead({
 }: SEOHeadProps) {
   const siteUrl = "https://evolutionutv.com";
   const fullCanonical = canonical ? `${siteUrl}${canonical}` : siteUrl;
-  const evolutionLogo = "/images/EVOLUTIONNEV_1754933377350.png";
+  const evolutionLogo = "/attached_assets/EVOLUTIONUTV.COM_1763131720910.png";
   const defaultOgImage = `${siteUrl}${evolutionLogo}`;
   const fullOgImage = ogImage ? (ogImage.startsWith("http") ? ogImage : `${siteUrl}${ogImage}`) : defaultOgImage;
 

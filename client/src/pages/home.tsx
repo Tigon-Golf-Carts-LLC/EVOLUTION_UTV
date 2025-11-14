@@ -27,7 +27,7 @@ export default function Home() {
     "name": "EVolution Utility Task Vehicles",
     "alternateName": "EVolution UTV",
     "url": "https://evolutionutv.com",
-    "logo": "https://evolutionutv.com/attached_assets/EVOLUTIONMSV_1755000830377.png",
+    "logo": "https://evolutionutv.com/attached_assets/EVOLUTIONUTV.COM_1763131720910.png",
     "description": "Premier dealership network specializing in utility task vehicles (UTV) with box beds and flat beds for work applications. Offering eco-friendly electric utility vehicles across all 50 US states.",
     "slogan": "Premium Utility Task Vehicles for Farm, Ranch, and Business Operations",
     "address": {

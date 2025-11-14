@@ -11,7 +11,7 @@ import {
   NavigationMenuTrigger 
 } from "@/components/ui/navigation-menu";
 import { Menu, ChevronDown, Car, MapPin, Phone } from "lucide-react";
-const evolutionLogo = "/attached_assets/EVolution Personal Transportation Vehicles_1756217245416.png?v=" + Date.now();
+const evolutionLogo = "/attached_assets/EVOLUTIONUTV.COM_1763131720910.png?v=" + Date.now();
 
 export function Header() {
   const [location] = useLocation();
