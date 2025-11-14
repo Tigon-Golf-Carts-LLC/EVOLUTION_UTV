@@ -407,9 +407,11 @@ export class MemStorage implements IStorage {
     const vehicle: Vehicle = { 
       ...insertVehicle, 
       id,
-      externalUrl: null,
-      features: (Array.isArray(insertVehicle.features) ? insertVehicle.features : (insertVehicle.features ? [insertVehicle.features] : [])) as string[],
-      specifications: insertVehicle.specifications ?? defaultSpecs
+      externalUrl: insertVehicle.externalUrl ?? null,
+      features: insertVehicle.features ?? null,
+      specifications: insertVehicle.specifications ?? null,
+      isAvailable: insertVehicle.isAvailable ?? null,
+      isFeatured: insertVehicle.isFeatured ?? null
     };
     this.vehicles.set(id, vehicle);
     return vehicle;

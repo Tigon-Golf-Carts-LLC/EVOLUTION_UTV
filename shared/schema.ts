@@ -92,6 +92,7 @@ export const insertVehicleSchema = createInsertSchema(vehicles).pick({
   imageUrl: true,
   category: true,
   series: true,
+  externalUrl: true,
   isAvailable: true,
   isFeatured: true,
   specifications: true,
