@@ -42,6 +42,7 @@ export const vehicles = pgTable("vehicles", {
       lights: string;
       assembly?: string;
       warranty: string;
+      seatbelts?: string;
     };
     capacity: {
       passengers: string;

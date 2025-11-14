@@ -498,6 +498,10 @@ export default function VehicleDetail() {
                   <span className="font-semibold">{vehicle.specifications?.features?.seating || "Premium seating"}</span>
                 </div>
                 <div className="flex justify-between">
+                  <span className="text-gray-600">Seat Belts</span>
+                  <span className="font-semibold text-ev-blue">{vehicle.specifications?.features?.seatbelts || "✓ Yes"}</span>
+                </div>
+                <div className="flex justify-between">
                   <span className="text-gray-600">Street Legal</span>
                   <span className="font-semibold text-ev-blue">✓ Yes</span>
                 </div>
