@@ -217,16 +217,13 @@ export default function Dealerships() {
                             Directions
                           </Button>
                         )}
-                        <Button 
-                          size="sm"
-                          className="flex-1 bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
-                          onClick={() => {
-                            window.location.href = `tel:${dealership.phone}`;
-                          }}
+                        <a 
+                          href={`tel:${dealership.phone}`}
+                          className="flex-1 inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ring-offset-background h-9 px-3 bg-white text-ev-blue hover:text-ev-orange border border-ev-blue"
                         >
                           <Phone className="w-4 h-4 mr-2" />
                           {dealership.phone}
-                        </Button>
+                        </a>
                       </div>
                     </div>
                   </CardContent>
