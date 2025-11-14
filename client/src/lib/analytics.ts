@@ -23,7 +23,7 @@ export const trackPageView = (pagePath: string, pageTitle?: string) => {
 
   // Google Analytics 4 page view
   if (window.gtag) {
-    window.gtag('config', 'G-B0H0DKCEFE', {
+    window.gtag('config', 'G-3H7LWDZ5RR', {
       page_path: pagePath,
       page_title: pageTitle || document.title
     });

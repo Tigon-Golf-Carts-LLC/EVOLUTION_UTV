@@ -35,16 +35,16 @@ export function SEOHead({
         new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
         j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-        })(window,document,'script','dataLayer','GTM-55D5R33Q');`}
+        })(window,document,'script','dataLayer','GTM-MBNNMV7L');`}
       </script>
 
       {/* Google Analytics */}
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-90WXB905MF"></script>
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-3H7LWDZ5RR"></script>
       <script>
         {`window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-        gtag('config', 'G-90WXB905MF');`}
+        gtag('config', 'G-3H7LWDZ5RR');`}
       </script>
 
       <title>{title}</title>
