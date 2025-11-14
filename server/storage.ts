@@ -69,7 +69,7 @@ export class MemStorage implements IStorage {
             brakes: "Hydraulic disc brakes",
             seating: "2-passenger bench seat",
             lights: "LED work lighting",
-            warranty: "2-year limited warranty"
+            warranty: "8-year limited warranty"
           },
           capacity: {
             passengers: "2",
@@ -108,7 +108,7 @@ export class MemStorage implements IStorage {
             brakes: "Heavy-duty hydraulic disc brakes",
             seating: "2-passenger professional seating",
             lights: "LED work lighting package",
-            warranty: "3-year limited warranty"
+            warranty: "8-year limited warranty"
           },
           capacity: {
             passengers: "2",
@@ -147,7 +147,7 @@ export class MemStorage implements IStorage {
             brakes: "Heavy-duty hydraulic disc brakes",
             seating: "2-passenger commercial seating",
             lights: "LED commercial lighting",
-            warranty: "3-year commercial warranty"
+            warranty: "8-year limited warranty"
           },
           capacity: {
             passengers: "2",
