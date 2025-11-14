@@ -8,7 +8,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { FAQ_DATA } from "@/lib/constants";
 import { Leaf, DollarSign, Shield, MapPin, Car, Phone, Search } from "lucide-react";
-const heroBackgroundImage = "/attached_assets/EVolution® Utility Task Vehicles (1)_1763132272695.jpg";
+const heroBackgroundImage = "/attached_assets/EVolution® Utility Task Vehicles (1)_1763132438586.jpg";
 
 export default function Home() {
   const { data: featuredVehicles, isLoading: vehiclesLoading } = useQuery<Vehicle[]>({
