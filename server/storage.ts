@@ -37,764 +37,9 @@ export class MemStorage implements IStorage {
   private initializeData() {
     // Initialize vehicles with real EVolution data
     const vehicleData: Vehicle[] = [
-      // CLASSIC Series
+      // TURFMAN Series - Only 3 Models
       {
         id: "1",
-        name: "EVOLUTION® CLASSIC 2 PLUS",
-        model: "CLASSIC 2 PLUS",
-        slug: "evolution-classic-2-plus",
-        description: "Discover the EVOLUTION® CLASSIC 2 PLUS lineup and its unique features. Premium electric vehicle with advanced technology and safety features.",
-        price: 6695,
-        range: "25-30 miles",
-        features: ["48V Lithium Battery", "9-inch Touchscreen", "Street Legal", "4-Wheel Hydraulic Brakes"],
-        imageUrl: "/images/vehicles/EVOLUTION CLASSIC 2 PLUS.jpg",
-        category: "2-seater",
-        series: "CLASSIC",
-        externalUrl: "https://tigongolfcarts.com/evolution/classic/2-plus/",
-        isAvailable: true,
-        isFeatured: true,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "6.3kW AC Motor",
-            controller: "400A Evolution AC Controller", 
-            topSpeed: "25 mph",
-            charger: "25A charger"
-          },
-          dimensions: {
-            length: "103 inches",
-            width: "55 inches", 
-            height: "74 inches",
-            chassis: "powder coated steel"
-          },
-          features: {
-            touchscreen: "9-inch Bluetooth",
-            brakes: "4-wheel hydraulic brakes",
-            suspension: "Independent with four arms",
-            windshield: "Clear foldable, DOT certified",
-            seating: "Luxury 2-tone seats",
-            lights: "LED headlights",
-            assembly: "Dealership based",
-            warranty: "8-year warranty"
-          },
-          capacity: {
-            passengers: "2",
-            groundClearance: "6 inches"
-          }
-        }
-      },
-      {
-        id: "2",
-        name: "EVOLUTION® CLASSIC 2 PRO",
-        model: "CLASSIC 2 PRO", 
-        slug: "evolution-classic-2-pro",
-        description: "Discover the EVOLUTION® CLASSIC 2 PRO lineup and its unique features. Enhanced performance with professional-grade components.",
-        price: 6995,
-        range: "30-35 miles",
-        features: ["Enhanced Performance", "Professional Grade", "Premium Features", "Advanced Safety"],
-        imageUrl: "/images/vehicles/EVOLUTION CLASSIC 2 PRO.jpg",
-        category: "2-seater",
-        series: "CLASSIC",
-        externalUrl: "https://tigongolfcarts.com/evolution/classic/2-pro/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "103 inches",
-            width: "55 inches",
-            height: "74 inches"
-          },
-          features: {
-            brakes: "4-wheel hydraulic disc brakes",
-            seating: "Premium leather seats",
-            lights: "LED lighting package",
-            warranty: "8-year warranty"
-          },
-          capacity: {
-            passengers: "2"
-          }
-        }
-      },
-      {
-        id: "3",
-        name: "EVOLUTION® CLASSIC 4 PLUS",
-        model: "CLASSIC 4 PLUS",
-        slug: "evolution-classic-4-plus", 
-        description: "Discover the EVOLUTION® CLASSIC 4 PLUS lineup and its unique features. Four-passenger comfort with premium amenities.",
-        price: 6995,
-        range: "25-30 miles",
-        features: ["4-Passenger Seating", "Premium Comfort", "Advanced Features", "Family Friendly"],
-        imageUrl: "/images/vehicles/EVOLUTION CLASSIC 4 PLUS.jpg",
-        category: "4-seater",
-        series: "CLASSIC",
-        externalUrl: "https://tigongolfcarts.com/evolution/classic/4-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "6.3kW AC Motor", 
-            controller: "400A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "74 inches"
-          },
-          features: {
-            brakes: "4-wheel hydraulic brakes",
-            seating: "4-passenger luxury seating",
-            lights: "LED headlights and taillights",
-            warranty: "8-year warranty"
-          },
-          capacity: {
-            passengers: "4"
-          }
-        }
-      },
-      {
-        id: "4",
-        name: "EVOLUTION® CLASSIC 4 PRO",
-        model: "CLASSIC 4 PRO",
-        slug: "evolution-classic-4-pro",
-        description: "Discover the EVOLUTION® CLASSIC 4 PRO lineup and its unique features. Professional-grade four-passenger electric vehicle.",
-        price: 6995,
-        range: "30-35 miles", 
-        features: ["Professional Grade", "4-Passenger", "Enhanced Performance", "Premium Features"],
-        imageUrl: "/images/vehicles/EVOLUTION CLASSIC 4 PRO.jpg",
-        category: "4-seater",
-        series: "CLASSIC",
-        externalUrl: "https://tigongolfcarts.com/evolution/classic/4-pro/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches", 
-            height: "74 inches"
-          },
-          features: {
-            brakes: "4-wheel hydraulic disc brakes",
-            seating: "4-passenger premium seating",
-            lights: "LED lighting package",
-            warranty: "8-year warranty"
-          },
-          capacity: {
-            passengers: "4"
-          }
-        }
-      },
-      // D5 MAVERICK Series
-      {
-        id: "5",
-        name: "EVOLUTION® D5 MAVERICK 2+2",
-        model: "D5 MAVERICK 2+2",
-        slug: "evolution-d5-maverick-22",
-        description: "Discover the EVOLUTION® D5 MAVERICK 2+2 lineup and its unique features. Flexible seating with rugged capabilities.",
-        price: 7995,
-        range: "30-45 miles",
-        features: ["Flexible Seating", "All-Terrain", "Rugged Design", "Versatile Use"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 MAVERICK 2+2.jpg",
-        category: "4-seater",
-        series: "MAVERICK",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/2-plus-2/",
-        isAvailable: true,
-        isFeatured: true,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "6.3kW AC Motor",
-            controller: "400A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Hydraulic disc brakes",
-            seating: "2+2 flexible seating",
-            lights: "LED headlights & taillights",
-            warranty: "2-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,000 lbs",
-            cargoSpace: "Rear storage compartment",
-            groundClearance: "6 inches"
-          }
-        }
-      },
-      {
-        id: "6", 
-        name: "EVOLUTION® D5 MAVERICK 4",
-        model: "D5 MAVERICK 4",
-        slug: "evolution-d5-maverick-4",
-        description: "Discover the EVOLUTION® D5 MAVERICK 4 lineup and its unique features. Four-passenger all-terrain capability.",
-        price: 8995,
-        range: "30-45 miles",
-        features: ["4-Passenger", "All-Terrain Tires", "Rugged Performance", "Premium Design"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 MAVERICK 4.jpg",
-        category: "4-seater",
-        series: "MAVERICK",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/4/",
-        isAvailable: true,
-        isFeatured: true,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "6.3kW AC Motor",
-            controller: "400A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            touchscreen: "9-inch multi-functional touchscreen",
-            brakes: "Hydraulic disc brakes",
-            seating: "4 passengers with two-tone luxury seats",
-            lights: "LED lighting",
-            warranty: "2-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,000 lbs",
-            cargoSpace: "Rear storage trunk",
-            groundClearance: "6 inches"
-          }
-        }
-      },
-      // CARRIER Series
-      {
-        id: "7",
-        name: "EVOLUTION® CARRIER 6 PLUS",
-        model: "CARRIER 6 PLUS",
-        slug: "evolution-carrier-6-plus",
-        description: "Discover the EVOLUTION® CARRIER 6 PLUS lineup and its unique features. Six-passenger capacity with premium features.",
-        price: 9595,
-        range: "25-35 miles",
-        features: ["6-Passenger", "Premium Features", "Extended Capacity", "Comfort Focused"],
-        imageUrl: "/images/vehicles/EVOLUTION CARRIER 6 PLUS.jpg",
-        category: "6-seater",
-        series: "CARRIER",
-        externalUrl: "https://tigongolfcarts.com/evolution/carrier/6-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "6.3kW AC Motor",
-            controller: "400A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "143 inches",
-            width: "55 inches",
-            height: "74 inches"
-          },
-          features: {
-            brakes: "4-wheel hydraulic brakes",
-            seating: "6-passenger premium seating",
-            lights: "LED lighting package",
-            warranty: "8-year warranty"
-          },
-          capacity: {
-            passengers: "6"
-          }
-        }
-      },
-      {
-        id: "8",
-        name: "EVOLUTION® CARRIER 8 PLUS", 
-        model: "CARRIER 8 PLUS",
-        slug: "evolution-carrier-8-plus",
-        description: "Discover the EVOLUTION® CARRIER 8 PLUS lineup and its unique features. Maximum passenger capacity with comfort.",
-        price: 13995,
-        range: "25-30 miles",
-        features: ["8-Passenger", "Maximum Capacity", "Group Transport", "Premium Comfort"],
-        imageUrl: "/images/vehicles/EVOLUTION CARRIER 8 PLUS.jpg",
-        category: "8-seater",
-        series: "CARRIER",
-        externalUrl: "https://tigongolfcarts.com/evolution/carrier/8-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "6.3kW AC Motor",
-            controller: "400A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "163 inches",
-            width: "55 inches",
-            height: "74 inches"
-          },
-          features: {
-            brakes: "4-wheel hydraulic brakes",
-            seating: "8-passenger premium seating", 
-            lights: "LED lighting package",
-            warranty: "8-year warranty"
-          },
-          capacity: {
-            passengers: "8"
-          }
-        }
-      },
-      // Additional MAVERICK Models
-      {
-        id: "9",
-        name: "EVOLUTION® D5 MAVERICK 2+2 PLUS",
-        model: "D5 MAVERICK 2+2 PLUS",
-        slug: "evolution-d5-maverick-22-plus",
-        description: "Discover the EVOLUTION® D5 MAVERICK 2+2 PLUS lineup and its unique features. Enhanced flexible seating with premium upgrades.",
-        price: 8995,
-        range: "30-45 miles",
-        features: ["Premium Features", "Enhanced Seating", "All-Terrain Plus", "Advanced Safety"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 MAVERICK 2+2 PLUS.jpg",
-        category: "4-seater",
-        series: "MAVERICK",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/2-plus-2-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Premium hydraulic disc brakes",
-            seating: "2+2 premium flexible seating",
-            lights: "LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,200 lbs",
-            cargoSpace: "Enhanced cargo compartment"
-          }
-        }
-      },
-      {
-        id: "10",
-        name: "EVOLUTION® D5 MAVERICK 4 PLUS",
-        model: "D5 MAVERICK 4 PLUS",
-        slug: "evolution-d5-maverick-4-plus",
-        description: "Discover the EVOLUTION® D5 MAVERICK 4 PLUS lineup and its unique features. Premium four-passenger all-terrain vehicle.",
-        price: 9995,
-        range: "30-45 miles",
-        features: ["4-Passenger", "Premium Package", "All-Terrain Plus", "Enhanced Performance"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 MAVERICK 4 PLUS.jpg",
-        category: "4-seater",
-        series: "MAVERICK",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/4-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Premium hydraulic disc brakes",
-            seating: "4-passenger premium seating",
-            lights: "LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,200 lbs"
-          }
-        }
-      },
-      {
-        id: "11",
-        name: "EVOLUTION® D5 MAVERICK 6",
-        model: "D5 MAVERICK 6",
-        slug: "evolution-d5-maverick-6",
-        description: "Discover the EVOLUTION® D5 MAVERICK 6 lineup and its unique features. Six-passenger utility vehicle for larger groups.",
-        price: 10995,
-        range: "25-35 miles",
-        features: ["6-Passenger", "Extended Capacity", "All-Terrain", "Group Transport"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 MAVERICK 6.jpg",
-        category: "6-seater",
-        series: "MAVERICK",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/6/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "6.3kW AC Motor",
-            controller: "400A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "143 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Hydraulic disc brakes",
-            seating: "6-passenger utility seating",
-            lights: "LED lighting",
-            warranty: "2-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,500 lbs"
-          }
-        }
-      },
-      // D-MAX Series
-      {
-        id: "12",
-        name: "EVOLUTION® D6 MAX GT4",
-        model: "D6 MAX GT4",
-        slug: "evolution-d-max-gt4",
-        description: "Discover the EVOLUTION® D-MAX GT4 lineup and its unique features. Performance-oriented four-passenger utility vehicle.",
-        price: 13595,
-        range: "30-40 miles",
-        features: ["Performance Design", "4-Passenger", "GT Package", "Enhanced Power"],
-        imageUrl: "/images/vehicles/EVOLUTION D-MAX GT4.jpg",
-        category: "4-seater",
-        series: "D-MAX",
-        externalUrl: "https://tigongolfcarts.com/evolution/d-max/gt4/",
-        isAvailable: true,
-        isFeatured: true,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "9kW AC Motor",
-            controller: "600A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "120 inches",
-            width: "58 inches",
-            height: "80 inches"
-          },
-          features: {
-            brakes: "Performance hydraulic disc brakes",
-            seating: "4-passenger GT seating",
-            lights: "Premium LED lighting",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,300 lbs"
-          }
-        }
-      },
-      {
-        id: "13",
-        name: "EVOLUTION® FORESTER 4 PLUS",
-        model: "FORESTER 4 PLUS",
-        slug: "evolution-forester-4-plus",
-        description: "Discover the EVOLUTION® FORESTER 4 PLUS lineup and its unique features. Premium four-passenger forestry and outdoor vehicle.",
-        price: 6995,
-        range: "35-50 miles",
-        features: ["Outdoor Design", "4-Passenger", "All-Terrain", "Forestry Package"],
-        imageUrl: "/images/vehicles/EVOLUTION FORESTER 4 PLUS.jpg",
-        category: "4-seater",
-        series: "FORESTER",
-        externalUrl: "https://tigongolfcarts.com/evolution/forester/4-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "125 inches",
-            width: "60 inches",
-            height: "85 inches"
-          },
-          features: {
-            brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "4-passenger outdoor seating",
-            lights: "LED off-road lighting",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,400 lbs",
-            groundClearance: "8 inches"
-          }
-        }
-      },
-
-      {
-        id: "16",
-        name: "EVOLUTION® D5 MAVERICK 4+2 PLUS",
-        model: "D5 MAVERICK 4+2 PLUS",
-        slug: "evolution-d5-maverick-42-plus",
-        description: "Discover the EVOLUTION® D5 MAVERICK 4+2 PLUS lineup and its unique features. Six-passenger flexible seating configuration.",
-        price: 11995,
-        range: "25-35 miles",
-        features: ["4+2 Seating", "Flexible Configuration", "Plus Package", "Enhanced Features"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 MAVERICK 4+2 PLUS.jpg",
-        category: "6-seater",
-        series: "MAVERICK",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/4-plus-2-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "140 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Hydraulic disc brakes",
-            seating: "4+2 flexible seating",
-            lights: "LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,400 lbs"
-          }
-        }
-      },
-      {
-        id: "17",
-        name: "EVOLUTION® D5 MAVERICK 6 PLUS",
-        model: "D5 MAVERICK 6 PLUS", 
-        slug: "evolution-d5-maverick-6-plus",
-        description: "Discover the EVOLUTION® D5 MAVERICK 6 PLUS lineup and its unique features. Premium six-passenger utility vehicle.",
-        price: 11995,
-        range: "25-35 miles",
-        features: ["6-Passenger", "Plus Package", "Premium Features", "Enhanced Comfort"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 MAVERICK 6 PLUS.jpg",
-        category: "6-seater",
-        series: "MAVERICK",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-maverick/6-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "143 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Premium hydraulic disc brakes",
-            seating: "6-passenger premium seating",
-            lights: "LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,500 lbs"
-          }
-        }
-      },
-      // RANGER Series
-      {
-        id: "18",
-        name: "EVOLUTION® D5 RANGER 2+2",
-        model: "D5 RANGER 2+2",
-        slug: "evolution-d5-ranger-22",
-        description: "Discover the EVOLUTION® D5 RANGER 2+2 lineup and its unique features. Ranger series with flexible 2+2 seating.",
-        price: 7695,
-        range: "30-45 miles",
-        features: ["2+2 Seating", "Ranger Design", "Versatile Use", "All-Terrain"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 RANGER 2+2.jpg",
-        category: "4-seater",
-        series: "RANGER",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Hydraulic disc brakes",
-            seating: "2+2 ranger seating",
-            lights: "LED lighting",
-            warranty: "2-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,200 lbs"
-          }
-        }
-      },
-      {
-        id: "19",
-        name: "EVOLUTION® D5 RANGER 2+2 PLUS",
-        model: "D5 RANGER 2+2 PLUS",
-        slug: "evolution-d5-ranger-22-plus",
-        description: "Discover the EVOLUTION® D5 RANGER 2+2 PLUS lineup and its unique features. Enhanced ranger with premium features.",
-        price: 8695,
-        range: "30-45 miles",
-        features: ["2+2 Plus Seating", "Enhanced Ranger", "Premium Features", "All-Terrain Plus"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 RANGER 2+2 PLUS.jpg",
-        category: "4-seater",
-        series: "RANGER",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Premium hydraulic disc brakes",
-            seating: "2+2 premium ranger seating",
-            lights: "LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,200 lbs"
-          }
-        }
-      },
-      {
-        id: "20",
-        name: "EVOLUTION® D5 RANGER 4",
-        model: "D5 RANGER 4",
-        slug: "evolution-d5-ranger-4",
-        description: "Discover the EVOLUTION® D5 RANGER 4 lineup and its unique features. Four-passenger ranger utility vehicle.",
-        price: 8695,
-        range: "30-45 miles",
-        features: ["4-Passenger", "Ranger Design", "Utility Performance", "All-Terrain"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 RANGER 4.jpg",
-        category: "4-seater",
-        series: "RANGER",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/4/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Hydraulic disc brakes",
-            seating: "4-passenger ranger seating",
-            lights: "LED lighting",
-            warranty: "2-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,200 lbs"
-          }
-        }
-      },
-      {
-        id: "21",
-        name: "EVOLUTION® FORESTER 6 PLUS",
-        model: "FORESTER 6 PLUS",
-        slug: "evolution-forester-6-plus",
-        description: "Discover the EVOLUTION® FORESTER 6 PLUS lineup and its unique features. Premium six-passenger forestry vehicle.",
-        price: 9995,
-        range: "30-45 miles",
-        features: ["6-Passenger", "Forestry Design", "Plus Package", "Outdoor Ready"],
-        imageUrl: "/images/vehicles/EVOLUTION FORESTER 6 PLUS.jpg",
-        category: "6-seater",
-        series: "FORESTER",
-        externalUrl: "https://tigongolfcarts.com/evolution/forester/6-plus/",
-        isAvailable: true,
-        isFeatured: true,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "150 inches",
-            width: "60 inches",
-            height: "85 inches"
-          },
-          features: {
-            brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "6-passenger forestry seating",
-            lights: "LED off-road lighting",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,600 lbs",
-            groundClearance: "8 inches"
-          }
-        }
-      },
-      // TURFMAN Series
-      {
-        id: "22",
         name: "EVOLUTION® TURFMAN 200",
         model: "TURFMAN 200",
         slug: "evolution-turfman-200",
@@ -807,7 +52,7 @@ export class MemStorage implements IStorage {
         series: "TURFMAN",
         externalUrl: "https://tigongolfcarts.com/evolution/turfman/200/",
         isAvailable: true,
-        isFeatured: false,
+        isFeatured: true,
         specifications: {
           power: {
             battery: "48V Lithium",
@@ -833,7 +78,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "23",
+        id: "2",
         name: "EVOLUTION® TURFMAN 800",
         model: "TURFMAN 800",
         slug: "evolution-turfman-800",
@@ -872,7 +117,7 @@ export class MemStorage implements IStorage {
         }
       },
       {
-        id: "24",
+        id: "3",
         name: "EVOLUTION® TURFMAN 1000",
         model: "TURFMAN 1000",
         slug: "evolution-turfman-1000",
@@ -885,7 +130,7 @@ export class MemStorage implements IStorage {
         series: "TURFMAN",
         externalUrl: "https://tigongolfcarts.com/evolution/turfman/1000/",
         isAvailable: true,
-        isFeatured: false,
+        isFeatured: true,
         specifications: {
           power: {
             battery: "48V Lithium",
@@ -907,445 +152,6 @@ export class MemStorage implements IStorage {
           capacity: {
             passengers: "1",
             payload: "1,500 lbs"
-          }
-        }
-      },
-      // D3 Series
-      {
-        id: "14",
-        name: "EVOLUTION® D3 STANDARD",
-        model: "D3 STANDARD",
-        slug: "evolution-d3-standard",
-        description: "Discover the EVOLUTION® D3 STANDARD lineup and its unique features. Standard two-passenger vehicle with reliable performance.",
-        price: 14995,
-        range: "25-35 miles",
-        features: ["Standard Package", "Reliable Performance", "2-Passenger", "All-Purpose"],
-        imageUrl: "/images/vehicles/EVOLUTION D3 STANDARD.png",
-        category: "2-seater",
-        series: "D3",
-        externalUrl: "https://tigongolfcarts.com/evolution/d3/standard/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "115 inches",
-            width: "55 inches",
-            height: "78 inches"
-          },
-          features: {
-            brakes: "Hydraulic disc brakes",
-            seating: "Standard utility seating",
-            lights: "LED lighting",
-            warranty: "2-year limited warranty"
-          },
-          capacity: {
-            passengers: "2",
-            payload: "1,000 lbs"
-          }
-        }
-      },
-      {
-        id: "15",
-        name: "EVOLUTION® D3 LIFTED",
-        model: "D3 LIFTED",
-        slug: "evolution-d3-lifted",
-        description: "Discover the EVOLUTION® D3 LIFTED lineup and its unique features. Lifted two-passenger vehicle for enhanced ground clearance.",
-        price: 17995,
-        range: "25-35 miles",
-        features: ["Lifted Design", "Enhanced Clearance", "Off-Road Capability", "2-Passenger"],
-        imageUrl: "/images/vehicles/EVOLUTION D3 LIFTED.png",
-        category: "2-seater",
-        series: "D3",
-        externalUrl: "https://tigongolfcarts.com/evolution/d3/lifted/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "115 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "Lifted utility seating",
-            lights: "LED off-road lighting",
-            warranty: "2-year limited warranty"
-          },
-          capacity: {
-            passengers: "2",
-            payload: "1,000 lbs",
-            groundClearance: "10 inches"
-          }
-        }
-      },
-      // Missing RANGER Models
-      {
-        id: "25",
-        name: "EVOLUTION® D5 RANGER 4 PLUS",
-        model: "D5 RANGER 4 PLUS",
-        slug: "evolution-d5-ranger-4-plus",
-        description: "Discover the EVOLUTION® D5 RANGER 4 PLUS lineup and its unique features. Premium four-passenger ranger vehicle.",
-        price: 9595,
-        range: "30-45 miles",
-        features: ["4-Passenger", "Plus Package", "Ranger Design", "Premium Features"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 RANGER 4 PLUS.jpg",
-        category: "4-seater",
-        series: "RANGER",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/4-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "118 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Premium hydraulic disc brakes",
-            seating: "4-passenger premium ranger seating",
-            lights: "LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,200 lbs"
-          }
-        }
-      },
-      {
-        id: "26",
-        name: "EVOLUTION® D5 RANGER 4+2 PLUS",
-        model: "D5 RANGER 4+2 PLUS",
-        slug: "evolution-d5-ranger-42-plus",
-        description: "Discover the EVOLUTION® D5 RANGER 4+2 PLUS lineup and its unique features. Six-passenger ranger with flexible seating.",
-        price: 11595,
-        range: "25-35 miles",
-        features: ["4+2 Seating", "Flexible Configuration", "Ranger Plus", "Enhanced Features"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 RANGER 4 + 2 PLUS (9).jpg",
-        category: "6-seater",
-        series: "RANGER",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/4-plus-2-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "140 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Premium hydraulic disc brakes",
-            seating: "4+2 flexible ranger seating",
-            lights: "LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,400 lbs"
-          }
-        }
-      },
-      {
-        id: "27",
-        name: "EVOLUTION® D5 RANGER 6",
-        model: "D5 RANGER 6",
-        slug: "evolution-d5-ranger-6",
-        description: "Discover the EVOLUTION® D5 RANGER 6 lineup and its unique features. Six-passenger ranger utility vehicle.",
-        price: 10595,
-        range: "25-35 miles",
-        features: ["6-Passenger", "Ranger Design", "Extended Capacity", "Utility Performance"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 RANGER 6.jpg",
-        category: "6-seater",
-        series: "RANGER",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/6/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "143 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Hydraulic disc brakes",
-            seating: "6-passenger ranger seating",
-            lights: "LED lighting",
-            warranty: "2-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,500 lbs"
-          }
-        }
-      },
-      {
-        id: "28",
-        name: "EVOLUTION® D5 RANGER 6 PLUS",
-        model: "D5 RANGER 6 PLUS",
-        slug: "evolution-d5-ranger-6-plus",
-        description: "Discover the EVOLUTION® D5 RANGER 6 PLUS lineup and its unique features. Premium six-passenger ranger vehicle.",
-        price: 11595,
-        range: "25-35 miles",
-        features: ["6-Passenger", "Plus Package", "Premium Ranger", "Enhanced Comfort"],
-        imageUrl: "/images/vehicles/EVOLUTION D5 RANGER 6 PLUS.jpg",
-        category: "6-seater",
-        series: "RANGER",
-        externalUrl: "https://tigongolfcarts.com/evolution/d5-ranger/6-plus/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "7.5kW AC Motor",
-            controller: "500A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "143 inches",
-            width: "55 inches",
-            height: "83 inches"
-          },
-          features: {
-            brakes: "Premium hydraulic disc brakes",
-            seating: "6-passenger premium ranger seating",
-            lights: "LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,500 lbs"
-          }
-        }
-      },
-      // D6 MAX Series
-      {
-        id: "29",
-        name: "EVOLUTION® D6 MAX GT6",
-        model: "D6 MAX GT6",
-        slug: "evolution-d6-max-gt6",
-        description: "Discover the EVOLUTION® D6 MAX GT6 lineup and its unique features. High-performance six-passenger utility vehicle.",
-        price: 15595,
-        range: "25-35 miles",
-        features: ["GT Performance", "6-Passenger", "Max Series", "Premium Power"],
-        imageUrl: "/images/vehicles/EVOLUTION D-MAX GT6.jpg",
-        category: "6-seater",
-        series: "D6-MAX",
-        externalUrl: "https://tigongolfcarts.com/evolution/d-max/gt6/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "10kW AC Motor",
-            controller: "700A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "145 inches",
-            width: "60 inches",
-            height: "80 inches"
-          },
-          features: {
-            brakes: "Performance hydraulic disc brakes",
-            seating: "6-passenger GT performance seating",
-            lights: "Premium LED lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,500 lbs"
-          }
-        }
-      },
-      {
-        id: "30",
-        name: "EVOLUTION® D6 MAX XT4",
-        model: "D6 MAX XT4",
-        slug: "evolution-d6-max-xt4",
-        description: "Discover the EVOLUTION® D6 MAX XT4 lineup and its unique features. Extreme terrain four-passenger vehicle.",
-        price: 15595,
-        range: "25-35 miles",
-        features: ["Extreme Terrain", "4-Passenger", "Max Series", "Off-Road Performance"],
-        imageUrl: "/images/vehicles/EVOLUTION D-MAX XT4.jpg",
-        category: "4x4-awd",
-        series: "D6-MAX",
-        externalUrl: "https://tigongolfcarts.com/evolution/d-max/xt4/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "10kW AC Motor",
-            controller: "700A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "120 inches",
-            width: "62 inches",
-            height: "85 inches"
-          },
-          features: {
-            brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "4-passenger extreme terrain seating",
-            lights: "LED off-road lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,300 lbs",
-            groundClearance: "10 inches"
-          }
-        }
-      },
-      {
-        id: "31",
-        name: "EVOLUTION® D6 MAX XT6",
-        model: "D6 MAX XT6",
-        slug: "evolution-d6-max-xt6",
-        description: "Discover the EVOLUTION® D6 MAX XT6 lineup and its unique features. Extreme terrain six-passenger vehicle.",
-        price: 17595,
-        range: "25-35 miles",
-        features: ["Extreme Terrain", "6-Passenger", "Max Series", "Maximum Off-Road"],
-        imageUrl: "/images/vehicles/EVOLUTION D-MAX XT6.jpg",
-        category: "4x4-awd",
-        series: "D6-MAX",
-        externalUrl: "https://tigongolfcarts.com/evolution/d-max/xt6/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "10kW AC Motor",
-            controller: "700A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "145 inches",
-            width: "62 inches",
-            height: "85 inches"
-          },
-          features: {
-            brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "6-passenger extreme terrain seating",
-            lights: "LED off-road lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,500 lbs",
-            groundClearance: "10 inches"
-          }
-        }
-      },
-      // Duplicate XT4 for 4-seater category (also appears in 4x4-awd)
-      {
-        id: "32",
-        name: "EVOLUTION® D6 MAX XT4",
-        model: "D6 MAX XT4",
-        slug: "evolution-d6-max-xt4-4seater",
-        description: "Discover the EVOLUTION® D6 MAX XT4 lineup and its unique features. Extreme terrain four-passenger vehicle.",
-        price: 15595,
-        range: "25-35 miles",
-        features: ["Extreme Terrain", "4-Passenger", "Max Series", "Off-Road Performance"],
-        imageUrl: "/images/vehicles/EVOLUTION D-MAX XT4.jpg",
-        category: "4-seater",
-        series: "D6-MAX",
-        externalUrl: "https://tigongolfcarts.com/evolution/d-max/xt4/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "10kW AC Motor",
-            controller: "700A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "120 inches",
-            width: "62 inches",
-            height: "85 inches"
-          },
-          features: {
-            brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "4-passenger extreme terrain seating",
-            lights: "LED off-road lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "4",
-            payload: "1,300 lbs",
-            groundClearance: "10 inches"
-          }
-        }
-      },
-      // Duplicate XT6 for 6-seater category (also appears in 4x4-awd)
-      {
-        id: "33",
-        name: "EVOLUTION® D6 MAX XT6",
-        model: "D6 MAX XT6",
-        slug: "evolution-d6-max-xt6-6seater",
-        description: "Discover the EVOLUTION® D6 MAX XT6 lineup and its unique features. Extreme terrain six-passenger vehicle.",
-        price: 17595,
-        range: "25-35 miles",
-        features: ["Extreme Terrain", "6-Passenger", "Max Series", "Maximum Off-Road"],
-        imageUrl: "/images/vehicles/EVOLUTION D-MAX XT6.jpg",
-        category: "6-seater",
-        series: "D6-MAX",
-        externalUrl: "https://tigongolfcarts.com/evolution/d-max/xt6/",
-        isAvailable: true,
-        isFeatured: false,
-        specifications: {
-          power: {
-            battery: "48V Lithium",
-            motor: "10kW AC Motor",
-            controller: "700A Evolution AC Controller",
-            topSpeed: "25 mph"
-          },
-          dimensions: {
-            length: "145 inches",
-            width: "62 inches",
-            height: "85 inches"
-          },
-          features: {
-            brakes: "Heavy-duty hydraulic disc brakes",
-            seating: "6-passenger extreme terrain seating",
-            lights: "LED off-road lighting package",
-            warranty: "3-year limited warranty"
-          },
-          capacity: {
-            passengers: "6",
-            payload: "1,500 lbs",
-            groundClearance: "10 inches"
           }
         }
       }
@@ -1446,6 +252,7 @@ export class MemStorage implements IStorage {
         zipCode: "18350",
         phone: "1-844-844-6638",
         email: "pocono@evolutionmsv.com",
+        membershipId: null,
         latitude: "41.1156",
         longitude: "-75.4274",
       },
@@ -1458,6 +265,7 @@ export class MemStorage implements IStorage {
         zipCode: "08230",
         phone: "1-844-844-6638",
         email: "oceanview@evolutionmsv.com",
+        membershipId: null,
         latitude: "39.2001",
         longitude: "-74.6718",
       },
@@ -1470,6 +278,7 @@ export class MemStorage implements IStorage {
         zipCode: "19440",
         phone: "1-844-844-6638",
         email: "hatfield@evolutionmsv.com",
+        membershipId: null,
         latitude: "40.2737",
         longitude: "-75.2968",
       },
@@ -1483,6 +292,7 @@ export class MemStorage implements IStorage {
         zipCode: "27601",
         phone: "1-844-844-6638",
         email: "raleigh@evolutionmsv.com",
+        membershipId: null,
         latitude: "35.7796",
         longitude: "-78.6382",
       },
@@ -1495,6 +305,7 @@ export class MemStorage implements IStorage {
         zipCode: "34461",
         phone: "1-844-844-6638",
         email: "lecanto@evolutionmsv.com",
+        membershipId: null,
         latitude: "28.8589",
         longitude: "-82.4923",
       },
@@ -1507,6 +318,7 @@ export class MemStorage implements IStorage {
         zipCode: "08753",
         phone: "1-844-844-6638",
         email: "oceancounty@evolutionmsv.com",
+        membershipId: null,
         latitude: "39.9537",
         longitude: "-74.1979",
       },
@@ -1519,6 +331,7 @@ export class MemStorage implements IStorage {
         zipCode: "08401",
         phone: "1-844-844-6638",
         email: "atlantic@evolutionmsv.com",
+        membershipId: null,
         latitude: "39.3643",
         longitude: "-74.4229",
       },
@@ -1531,6 +344,7 @@ export class MemStorage implements IStorage {
         zipCode: "19401",
         phone: "1-844-844-6638",
         email: "montgomery@evolutionmsv.com",
+        membershipId: null,
         latitude: "40.1217",
         longitude: "-75.3399",
       },
@@ -1543,6 +357,7 @@ export class MemStorage implements IStorage {
         zipCode: "18503",
         phone: "1-844-844-6638",
         email: "lackawanna@evolutionmsv.com",
+        membershipId: null,
         latitude: "41.4090",
         longitude: "-75.6624",
       },
@@ -1555,6 +370,7 @@ export class MemStorage implements IStorage {
         zipCode: "19101",
         phone: "1-844-844-6638",
         email: "tristate@evolutionmsv.com",
+        membershipId: null,
         latitude: "39.9526",
         longitude: "-75.1652",
       }
@@ -1582,16 +398,18 @@ export class MemStorage implements IStorage {
 
   async createVehicle(insertVehicle: InsertVehicle): Promise<Vehicle> {
     const id = randomUUID();
+    const defaultSpecs = {
+      power: { battery: "", motor: "", controller: "", topSpeed: "" },
+      dimensions: { length: "", width: "", height: "" },
+      features: { brakes: "", seating: "", lights: "", warranty: "" },
+      capacity: { passengers: "" }
+    };
     const vehicle: Vehicle = { 
       ...insertVehicle, 
       id,
-      features: Array.isArray(insertVehicle.features) ? insertVehicle.features : (insertVehicle.features ? [insertVehicle.features] : []),
-      specifications: insertVehicle.specifications || {
-        power: { battery: "", motor: "", controller: "", topSpeed: "", charger: "" },
-        dimensions: { length: "", width: "", height: "", chassis: "" },
-        features: { brakes: "", seating: "", lights: "", warranty: "", touchscreen: "", suspension: "", windshield: "", assembly: "" },
-        capacity: { passengers: "", payload: "", cargoSpace: "", groundClearance: "" }
-      }
+      externalUrl: null,
+      features: (Array.isArray(insertVehicle.features) ? insertVehicle.features : (insertVehicle.features ? [insertVehicle.features] : [])) as string[],
+      specifications: insertVehicle.specifications ?? defaultSpecs
     };
     this.vehicles.set(id, vehicle);
     return vehicle;
@@ -1617,6 +435,7 @@ export class MemStorage implements IStorage {
     const dealership: Dealership = { 
       ...insertDealership, 
       id,
+      membershipId: insertDealership.membershipId ?? null,
       zipCode: null,
       latitude: null,
       longitude: null
