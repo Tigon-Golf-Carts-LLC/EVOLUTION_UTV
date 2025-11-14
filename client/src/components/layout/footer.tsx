@@ -84,28 +84,18 @@ export function Footer() {
             <h4 className="text-lg font-semibold mb-4">Popular Vehicles</h4>
             <ul className="space-y-2">
               <li>
-                <Link href="/inventory/evolution-d-max-gt4">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX GT4</div>
+                <Link href="/inventory/evolution-turfman-200">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">TURFMAN 200</div>
                 </Link>
               </li>
               <li>
-                <Link href="/inventory/evolution-d6-max-gt6">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX GT6</div>
+                <Link href="/inventory/evolution-turfman-800">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">TURFMAN 800</div>
                 </Link>
               </li>
               <li>
-                <Link href="/inventory/evolution-d6-max-xt4">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX XT4</div>
-                </Link>
-              </li>
-              <li>
-                <Link href="/inventory/evolution-d6-max-xt6">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">D6 MAX XT6</div>
-                </Link>
-              </li>
-              <li>
-                <Link href="/inventory?search=d6%20max">
-                  <div className="text-gray-300 hover:text-ev-orange transition-colors">All D6 MAX Models</div>
+                <Link href="/inventory/evolution-turfman-1000">
+                  <div className="text-gray-300 hover:text-ev-orange transition-colors">TURFMAN 1000</div>
                 </Link>
               </li>
               <li>
