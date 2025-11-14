@@ -58,7 +58,7 @@ export class MemStorage implements IStorage {
             battery: "48V Lithium",
             motor: "5kW AC Motor",
             controller: "350A Evolution AC Controller",
-            topSpeed: "15 mph"
+            topSpeed: "25 mph"
           },
           dimensions: {
             length: "95 inches",
@@ -97,7 +97,7 @@ export class MemStorage implements IStorage {
             battery: "48V Lithium",
             motor: "7.5kW AC Motor",
             controller: "500A Evolution AC Controller",
-            topSpeed: "20 mph"
+            topSpeed: "25 mph"
           },
           dimensions: {
             length: "110 inches",
@@ -136,7 +136,7 @@ export class MemStorage implements IStorage {
             battery: "48V Lithium",
             motor: "7.5kW AC Motor",
             controller: "500A Evolution AC Controller",
-            topSpeed: "20 mph"
+            topSpeed: "25 mph"
           },
           dimensions: {
             length: "115 inches",
