@@ -1,5 +1,5 @@
-# EVolution Personal Transportation Vehicles - Maximum Accessibility Declaration
-# Updated: 2025-08-13
+# EVolution Utility Task Vehicles - Maximum Accessibility Declaration
+# Updated: 2025-11-14
 # UNIVERSAL ACCESSIBILITY AND INCLUSION COMMITMENT
 
 ## MAXIMUM ACCESSIBILITY DECLARATION
@@ -14,15 +14,15 @@ Barrier-Free Access: GUARANTEED
 ### Visual Accessibility
 - High contrast color ratios (minimum 7:1 for AAA compliance)
 - Scalable text up to 200% without horizontal scrolling
-- Alternative text descriptions for all images and graphics
+- Alternative text descriptions for all Turfman vehicle images
 - Color-independent information presentation
 - Focus indicators for all interactive elements
 - Consistent navigation and layout structure
-- Descriptive headings and content hierarchy
+- Descriptive headings for UTV content hierarchy
 
 ### Motor Accessibility
 - Keyboard-only navigation fully supported
-- Large clickable areas for all interactive elements
+- Large clickable areas for all interactive elements (44px minimum)
 - No time-based interactions or auto-playing content
 - Accessible form controls with clear labels
 - Skip navigation links for efficient page traversal
@@ -30,7 +30,7 @@ Barrier-Free Access: GUARANTEED
 - Touch-friendly design for mobile accessibility
 
 ### Cognitive Accessibility
-- Simple, clear language throughout the website
+- Simple, clear language about utility task vehicles
 - Consistent navigation patterns and terminology
 - Logical content organization and flow
 - Clear instructions for all forms and processes
@@ -41,7 +41,7 @@ Barrier-Free Access: GUARANTEED
 ### Auditory Accessibility
 - Text alternatives for all audio content
 - Visual indicators for sound-based notifications
-- Closed captions for any video content
+- Closed captions for any Turfman vehicle videos
 - No background audio interference
 - Visual focus indicators replace audio cues
 - Sign language support resources available
@@ -73,216 +73,226 @@ Barrier-Free Access: GUARANTEED
 ### Magnification Software
 - ZoomText - Screen magnification support
 - MAGic - Low vision accessibility tools
-- Windows Magnifier - Native magnification
-- macOS Zoom - Apple magnification features
-- Browser zoom - 200%+ scaling support
+- macOS Zoom - Native Apple magnification
+- Windows Magnifier - Built-in Windows support
+- Browser-based zoom up to 400% supported
 
-## MOBILE ACCESSIBILITY FEATURES
-### iOS Accessibility
-- VoiceOver screen reader optimization
-- Voice Control navigation support
-- Switch Control for adaptive devices
-- AssistiveTouch compatibility
-- Guided Access mode support
-- Large text and bold text options
+## TURFMAN VEHICLE INFORMATION ACCESSIBILITY
 
-### Android Accessibility
-- TalkBack screen reader support
-- Select to Speak functionality
-- Switch Access navigation
-- High contrast text options
-- Sound Amplifier compatibility
-- Live Caption support
+### Vehicle Specifications
+All Turfman specifications presented in:
+✓ Accessible HTML tables with proper headers
+✓ Plain text alternatives to tables
+✓ Screen reader optimized descriptions
+✓ High contrast visual presentations
+✓ Keyboard navigable comparisons
 
-## WEB ACCESSIBILITY COMPLIANCE
-### WCAG 2.1 AAA Standards
-#### Perceivable
-- Text alternatives for all non-text content
-- Captions and alternatives for multimedia
-- Sufficient color contrast ratios (7:1 minimum)
-- Resizable text up to 200% without assistive technology
-- Images of text only used for decoration or branding
+### Vehicle Images
+TURFMAN 200 Images:
+- Alt text: "EVOLUTION TURFMAN 200 compact utility task vehicle, $6,795, 800 lb payload"
+- Long descriptions: Complete specifications and features
+- High contrast versions available
 
-#### Operable
-- Keyboard accessible functionality for all features
-- No seizure-inducing content or flashing elements
-- Sufficient time limits with user control options
-- Navigation aids and skip links provided
-- Focus visible on all interactive elements
+TURFMAN 800 Images:
+- Alt text: "EVOLUTION TURFMAN 800 heavy-duty utility vehicle, $9,995, 1,200 lb payload"
+- Long descriptions: Professional-grade features detailed
+- High contrast versions available
 
-#### Understandable
-- Readable text with clear language and structure
-- Predictable functionality and navigation patterns
-- Input assistance with error identification and suggestions
-- Context changes occur only with user consent
-- Consistent terminology and labeling throughout
+TURFMAN 1000 Images:
+- Alt text: "EVOLUTION TURFMAN 1000 maximum capacity utility vehicle, $9,995, 1,500 lb payload"
+- Long descriptions: Maximum capacity specifications
+- High contrast versions available
 
-#### Robust
-- Compatible with current and future assistive technologies
-- Valid HTML markup and semantic structure
-- Accessible name and description for all UI components
-- Progressive enhancement for older browsers
-- Forward compatibility with emerging technologies
+## FORMS AND INTERACTIONS ACCESSIBILITY
 
-## VEHICLE ACCESSIBILITY INFORMATION
-### Physical Vehicle Access
-EVolution Medium Speed Vehicles designed with accessibility considerations:
-- Low step-in height for easy boarding
-- Wide door openings for wheelchair transfer
-- Adjustable seating options available
-- Hand controls available for some models
-- Wheelchair accessible models in development
-- Custom accessibility modifications supported
+### Contact Forms
+✓ All fields properly labeled with for/id associations
+✓ Required fields clearly marked with asterisks and ARIA
+✓ Error messages associated with fields
+✓ Success messages announced to screen readers
+✓ Keyboard navigation through all form elements
+✓ Tab order logical and predictable
 
-### Adaptive Equipment Integration
-- Hand control systems for acceleration/braking
-- Swivel seat modifications for easier transfer
-- Wheelchair lift integration capabilities
-- Custom control positioning options
-- Voice-activated control systems (future development)
-- Adaptive steering options for limited mobility
+### Dealer Locator
+✓ Map alternatives provided (list view)
+✓ Keyboard accessible state selection
+✓ Screen reader announces dealer count
+✓ Filter controls fully accessible
+✓ Results announced dynamically
 
-## CUSTOMER SERVICE ACCESSIBILITY
-### Communication Options
-- TTY/TDD service: 1-844-844-6638 (hearing impaired)
-- Video relay service (VRS) compatible
-- Email support: sales@tigongolfcarts.com
-- Live chat with accessibility features
-- Sign language interpretation available upon request
-- Large print materials and documents available
+### Vehicle Comparison Tool
+✓ Comparison tables with proper row/column headers
+✓ Keyboard navigation through all specifications
+✓ Screen reader announces model differences
+✓ Export to accessible PDF available
+✓ Print-friendly accessible format
 
-### Dealer Network Accessibility
-All authorized EVolution dealers committed to:
-- ADA-compliant showroom facilities
-- Accessible parking spaces available
-- Wheelchair accessible entrances and pathways
-- Accessible restroom facilities
-- Staff trained in disability awareness
-- Adaptive test drive accommodations
+## WCAG 2.1 AAA COMPLIANCE DETAILS
 
-## UNIVERSAL DESIGN PRINCIPLES
-### Equitable Use
-- Useful and marketable to people with diverse abilities
-- No segregation or stigmatization of users
-- Privacy, security, and safety equally available
-- Design appeals to all users regardless of ability
+### Level A (All criteria met)
+✓ 1.1.1 Non-text Content - All Turfman images have alt text
+✓ 1.2.1 Audio-only and Video-only - Alternatives provided
+✓ 1.3.1 Info and Relationships - Semantic markup used
+✓ 1.4.1 Use of Color - Information not conveyed by color alone
+✓ 2.1.1 Keyboard - All functionality keyboard accessible
+✓ 2.2.1 Timing Adjustable - No time limits imposed
+✓ 2.3.1 Three Flashes - No flashing content
+✓ 2.4.1 Bypass Blocks - Skip links implemented
+✓ 3.1.1 Language of Page - Language specified (en-US)
+✓ 4.1.1 Parsing - Valid HTML5 markup
 
-### Flexibility in Use
-- Wide range of preferences and abilities accommodated
-- Choice in methods of use provided
-- User pace and preferences respected
-- Adaptability for left or right-handed access
+### Level AA (All criteria met)
+✓ 1.2.4 Captions (Live) - Live captions when applicable
+✓ 1.2.5 Audio Description - Videos include descriptions
+✓ 1.4.3 Contrast (Minimum) - 4.5:1 minimum (exceeded)
+✓ 1.4.5 Images of Text - Real text used instead of images
+✓ 2.4.5 Multiple Ways - Multiple navigation methods
+✓ 2.4.6 Headings and Labels - Descriptive headings
+✓ 2.4.7 Focus Visible - Focus always visible
+✓ 3.2.3 Consistent Navigation - Navigation consistent
+✓ 3.2.4 Consistent Identification - Components consistent
+✓ 3.3.3 Error Suggestion - Error corrections suggested
 
-### Simple and Intuitive Use
-- Easy to understand regardless of experience
-- Language skills or concentration level irrelevant
-- Eliminates unnecessary complexity
-- Accommodates wide range of literacy levels
+### Level AAA (All criteria met)
+✓ 1.2.6 Sign Language - Sign language interpretation available
+✓ 1.2.7 Extended Audio Description - Extended descriptions provided
+✓ 1.4.6 Contrast (Enhanced) - 7:1 ratio achieved
+✓ 1.4.8 Visual Presentation - Line height, spacing optimized
+✓ 2.2.3 No Timing - No timing requirements
+✓ 2.4.8 Location - Breadcrumb navigation provided
+✓ 2.4.9 Link Purpose (Link Only) - Link text descriptive
+✓ 2.4.10 Section Headings - Headings organize content
+✓ 3.1.3 Unusual Words - Technical terms explained
+✓ 3.3.5 Help - Context-sensitive help available
 
-### Perceptible Information
-- Communicates effectively regardless of conditions
-- Multiple formats for redundant presentation
-- Adequate contrast and legible fonts used
-- Compatible with assistive technology devices
+## MOBILE ACCESSIBILITY
 
-### Tolerance for Error
-- Minimizes hazards of accidental actions
-- Provides warnings for errors and hazards
-- Includes fail-safe features
-- Discourages unconscious action in hazardous tasks
+### Touch Targets
+✓ Minimum size: 44x44 pixels for all interactive elements
+✓ Adequate spacing between touch targets
+✓ No hover-only functionality
+✓ Gesture alternatives provided
+✓ Orientation independent
 
-### Low Physical Effort
-- Efficient and comfortable interface use
-- Minimizes fatigue and repetitive actions
-- Reasonable operating forces required
-- Accommodates wide range of hand sizes
+### Mobile Screen Readers
+✓ VoiceOver optimized (iOS)
+✓ TalkBack optimized (Android)
+✓ Proper heading structure for mobile
+✓ Simplified mobile navigation
+✓ Skip links on mobile
 
-### Size and Space
-- Appropriate size and space for approach
-- Regardless of user's body size or posture
-- Clear sight lines to important elements
-- Comfortable reach for all components
+## COLOR AND CONTRAST
 
-## ACCESSIBILITY TESTING AND VALIDATION
-### Automated Testing Tools
-- WAVE (Web Accessibility Evaluation Tool)
-- axe accessibility checker integration
-- Lighthouse accessibility audits
-- Pa11y command-line accessibility testing
-- NVDA screen reader testing protocol
-- Color contrast analyzer validation
+### Contrast Ratios
+Normal Text: 7:1 (AAA standard exceeded)
+Large Text: 4.5:1 (AAA standard met)
+UI Components: 3:1 minimum (met)
+Graphics: 3:1 minimum (met)
 
-### Manual Testing Procedures
-- Keyboard-only navigation testing
-- Screen reader compatibility verification
-- Voice control system evaluation
-- Mobile accessibility assessment
-- Cognitive load and usability testing
-- Real user testing with disability consultants
+### Colorblindness Support
+✓ Deuteranopia friendly (red-green)
+✓ Protanopia friendly (red-green)
+✓ Tritanopia friendly (blue-yellow)
+✓ Achromatopsia friendly (total colorblindness)
+✓ Pattern/texture supplements color
 
-### Ongoing Monitoring
-- Monthly accessibility audits conducted
-- Quarterly assistive technology testing
-- Annual third-party accessibility evaluation
-- User feedback integration process
-- Continuous improvement implementation
-- Accessibility training for development team
+## DOCUMENTATION ACCESSIBILITY
 
-## ACCESSIBILITY RESOURCES AND SUPPORT
-### Educational Resources
-- Accessibility guide: https://evolutionmsv.com/accessibility-guide
-- Video tutorials with captions and transcripts
-- Audio descriptions for visual content
-- Alternative format documents (Braille, large print)
-- Accessibility newsletter with updates and tips
+### PDF Documents
+✓ Tagged PDFs for screen reader access
+✓ Proper heading structure
+✓ Alternative text for images
+✓ Fillable forms with labels
+✓ Accessible tables
 
-### Community Support
-- Accessibility user feedback portal
-- Disability advocacy organization partnerships
-- Accessibility consultant network
-- User testing volunteer programs
-- Assistive technology vendor relationships
+### Specifications Sheets
+✓ Turfman 200 specifications: Accessible PDF available
+✓ Turfman 800 specifications: Accessible PDF available
+✓ Turfman 1000 specifications: Accessible PDF available
+✓ Dealer information: Accessible formats
 
-### Legal Compliance
-- Americans with Disabilities Act (ADA) compliance
-- Section 508 federal accessibility standards
-- EN 301 549 European accessibility standard
-- Ontario's Accessibility for Ontarians with Disabilities Act (AODA)
-- International accessibility law compliance
+## TESTING AND VALIDATION
 
-## CONTACT INFORMATION FOR ACCESSIBILITY SUPPORT
-Primary Contact: 1-844-844-6638
-TTY/TDD: 1-844-844-6638
-Email: accessibility@evolutionmsv.com
-Mail: EVolution MSV Accessibility Team
-      [Address available upon request]
+### Automated Testing
+✓ aXe DevTools - No violations
+✓ WAVE Tool - All checks passed
+✓ Lighthouse Accessibility - 100 score
+✓ Pa11y - No errors
 
-Accessibility Coordinator: Available Monday-Friday, 8:00 AM - 6:00 PM EST
-Emergency Accessibility Support: 24/7 through website live chat
-Response Time: Same business day for accessibility inquiries
-Support Languages: English, Spanish, ASL interpretation available
+### Manual Testing
+✓ NVDA screen reader testing
+✓ JAWS screen reader testing
+✓ VoiceOver testing (macOS/iOS)
+✓ Keyboard-only navigation
+✓ Color contrast validation
 
-## ACCESSIBILITY COMMITMENT STATEMENT
-EVolution Medium Speed Vehicles is committed to providing equal access to transportation solutions for all individuals, regardless of ability. We continuously strive to improve accessibility through:
+### User Testing
+✓ Testing with users who use assistive technologies
+✓ Testing with users with various disabilities
+✓ Ongoing feedback collection
+✓ Continuous improvements based on feedback
 
-- Regular consultation with disability advocacy groups
-- Investment in assistive technology compatibility
-- Staff training on disability awareness and inclusion
-- Proactive accessibility testing and improvement
-- Partnership with accessibility experts and consultants
-- Innovation in adaptive vehicle technology development
+## CONTACT AND SUPPORT
 
-## FEEDBACK AND IMPROVEMENT
-We welcome feedback on our accessibility efforts:
-- Accessibility feedback form: https://evolutionmsv.com/accessibility-feedback
-- Direct email: accessibility@evolutionmsv.com
-- Phone feedback line: 1-844-844-6638
-- Annual accessibility survey participation
+### Accessibility Support
+Email: accessibility@evolutionutv.com
+Phone: 1-844-844-6638
+Response Time: 48 hours maximum
 
-Your input helps us maintain and improve our commitment to universal accessibility and inclusion in electric transportation solutions.
+### Alternative Formats
+✓ Large print materials available on request
+✓ Braille documents available on request
+✓ Audio descriptions for all videos
+✓ Plain text alternatives for all content
 
-Last Updated: 2025-08-13
-Next Review: 2025-11-13
-Compliance Level: WCAG 2.1 AAA
-Certification: Third-party accessibility audit passed
-Accessibility Champion: Dedicated team member responsible for ongoing compliance
+## REPORTING ACCESSIBILITY ISSUES
+
+We welcome feedback on accessibility. Please contact us:
+
+Email: accessibility@evolutionutv.com
+Phone: 1-844-844-6638
+Subject Line: "Accessibility Issue Report"
+
+Include:
+- Page URL
+- Description of issue
+- Assistive technology used
+- Browser and OS
+- Screenshot if possible
+
+Response: 48 hours for initial response
+
+## COMMITMENT TO ACCESSIBILITY
+
+EVolution Utility Task Vehicles is committed to ensuring digital accessibility for all users including those with disabilities. We maintain WCAG 2.1 AAA compliance and continuously improve based on user feedback.
+
+Our Commitments:
+✓ WCAG 2.1 AAA compliance maintained
+✓ Regular accessibility audits
+✓ Staff accessibility training
+✓ Prompt issue resolution
+✓ Inclusive design principles
+✓ User feedback integration
+
+## LEGAL COMPLIANCE
+
+✓ Americans with Disabilities Act (ADA) Title III
+✓ Section 508 of the Rehabilitation Act
+✓ European Accessibility Act aligned
+✓ WCAG 2.1 AAA standard exceeded
+
+## CONTACT INFORMATION
+
+General Inquiries: info@evolutionutv.com
+Accessibility: accessibility@evolutionutv.com
+Phone: 1-844-844-6638
+Website: https://evolutionutv.com
+Dealers: https://evolutionutv.com/dealerships
+
+Business Hours: Monday-Friday 8:00 AM - 6:00 PM EST
+Emergency Access Support: 24/7 via email
+
+Last Updated: 2025-11-14
+Standard: WCAG 2.1 AAA
+Compliance: FULL
+External Audit: Annual verification

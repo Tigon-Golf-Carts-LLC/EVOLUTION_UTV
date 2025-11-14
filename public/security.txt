@@ -1,20 +1,20 @@
-# Security Policy for EVolution Personal Transportation Vehicles
-Contact: mailto:security@evolutionptv.com
-Expires: 2026-08-13T20:04:00.000Z
-Encryption: https://evolutionptv.com/.well-known/pgp-key.txt
-Acknowledgments: https://evolutionptv.com/security-acknowledgments
-Policy: https://evolutionptv.com/security-policy
-Hiring: https://evolutionptv.com/careers
+# Security Policy for EVolution Utility Task Vehicles
+Contact: mailto:security@evolutionutv.com
+Expires: 2026-11-14T20:04:00.000Z
+Encryption: https://evolutionutv.com/.well-known/pgp-key.txt
+Acknowledgments: https://evolutionutv.com/security-acknowledgments
+Policy: https://evolutionutv.com/security-policy
+Hiring: https://evolutionutv.com/careers
 
 # Preferred Languages
 Preferred-Languages: en
 
 # Canonical URL
-Canonical: https://evolutionptv.com/.well-known/security.txt
+Canonical: https://evolutionutv.com/.well-known/security.txt
 
 # SECURITY CONTACT INFORMATION
-Primary Security Contact: security@evolutionptv.com
-Secondary Contact: admin@evolutionptv.com
+Primary Security Contact: security@evolutionutv.com
+Secondary Contact: admin@evolutionutv.com
 Emergency Contact: 1-844-844-6638 (24/7 availability)
 Business Contact: sales@tigongolfcarts.com
 
@@ -22,7 +22,7 @@ Business Contact: sales@tigongolfcarts.com
 We welcome security researchers and ethical hackers to report vulnerabilities.
 Please follow responsible disclosure practices:
 
-1. Report vulnerabilities to security@evolutionptv.com
+1. Report vulnerabilities to security@evolutionutv.com
 2. Allow reasonable time for investigation and remediation
 3. Do not access, modify, or delete user data without permission
 4. Do not perform destructive testing or DoS attacks
@@ -30,18 +30,17 @@ Please follow responsible disclosure practices:
 
 # SCOPE OF SECURITY PROGRAM
 In Scope:
-- evolutionptv.com (main website)
-- All subdomains (*.evolutionptv.com)  
+- evolutionutv.com (main website)
+- All subdomains (*.evolutionutv.com)  
 - API endpoints (/api/*)
 - Customer data and privacy
-- Payment processing systems
 - Database security
 - Server infrastructure
 - Third-party integrations
 
 Out of Scope:
 - Social engineering attacks
-- Physical security of facilities
+- Physical security of TIGON dealer facilities
 - Denial of service (DoS/DDoS) attacks
 - Spam or phishing campaigns
 - Issues requiring physical access
@@ -63,7 +62,6 @@ Data Protection:
 - Database encryption at rest
 - Secure session management
 - Regular security audits and penetration testing
-- PCI DSS compliance for payment processing
 - GDPR and CCPA privacy compliance
 - Regular data backup and disaster recovery
 
@@ -86,19 +84,18 @@ SSL/TLS Certificates:
 - Automatic renewal and monitoring
 
 PGP Public Key:
-Available at: https://evolutionptv.com/.well-known/pgp-key.txt
-Fingerprint: [PGP Key Fingerprint Available Upon Request]
+Available at: https://evolutionutv.com/.well-known/pgp-key.txt
 Use for encrypted communication with security team
 
 # SECURITY ACKNOWLEDGMENTS
 We recognize and appreciate security researchers who help improve our security:
 
-Hall of Fame: https://evolutionptv.com/security-hall-of-fame
+Hall of Fame: https://evolutionutv.com/security-hall-of-fame
 Recognition Program: Public acknowledgment for verified reports
 Responsible Disclosure: Credits for following proper disclosure
 
 # INCIDENT RESPONSE
-Security Incident Hotline: security@evolutionptv.com
+Security Incident Hotline: security@evolutionutv.com
 Response Time: Within 4 hours for critical issues
 Investigation: Thorough analysis and remediation
 Communication: Updates provided throughout process
@@ -114,7 +111,6 @@ Incident Classifications:
 Regulatory Compliance:
 - GDPR (General Data Protection Regulation)
 - CCPA (California Consumer Privacy Act)
-- PCI DSS (Payment Card Industry Data Security Standard)
 - SOC 2 Type II (System and Organization Controls)
 - ISO 27001 Information Security Management
 
@@ -212,7 +208,7 @@ Development Security:
 
 # MONITORING AND DETECTION
 Security Monitoring:
-- 24/7 security operations center (SOC)
+- 24/7 security operations monitoring
 - Real-time threat detection
 - Automated incident response
 - Log analysis and correlation
@@ -245,10 +241,10 @@ Risk Management:
 - Stakeholder communication
 
 # CONTACT FOR SECURITY MATTERS
-Primary Contact: security@evolutionptv.com
-Phone: 1-844-844-6638 (Security Team Extension)
+Primary Contact: security@evolutionutv.com
+Phone: 1-844-844-6638 (Security Team)
 Emergency: 24/7 availability for critical security issues
-Mail: EVolution MSV Security Team (Address upon request)
+Website: https://evolutionutv.com
 
 Response Commitment:
 - Initial response within 4 hours
@@ -260,7 +256,7 @@ Response Commitment:
 # LEGAL DISCLAIMER
 This security.txt file is provided for informational purposes and to facilitate 
 responsible vulnerability disclosure. It does not create any legal obligations 
-or warranties. EVolution Medium Speed Vehicles reserves the right to take legal 
+or warranties. EVolution Utility Task Vehicles reserves the right to take legal 
 action against malicious activities or violations of our terms of service.
 
 All security research must be conducted in accordance with applicable laws and 
@@ -268,13 +264,13 @@ regulations. Researchers are responsible for ensuring their activities are legal
 and authorized.
 
 # UPDATES AND MAINTENANCE
-File Updated: 2025-08-13
-Next Review: 2025-11-13
+File Updated: 2025-11-14
+Next Review: 2026-02-14 (Quarterly)
 Maintenance Schedule: Quarterly reviews and updates
 Change Log: Available upon request
 Version Control: Maintained with website updates
 
 For the most current security information, please visit:
-https://evolutionptv.com/security-policy
+https://evolutionutv.com/security-policy
 
 Thank you for helping us maintain the security and integrity of our services.

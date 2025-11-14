@@ -1,7 +1,7 @@
 {
-  "name": "EVolution Personal Transportation Vehicles",
-  "short_name": "EVolution PTV",
-  "description": "Street legal electric vehicles - Personal Transportation Vehicle dealer network across all US states",
+  "name": "EVolution Utility Task Vehicles",
+  "short_name": "EVolution UTV",
+  "description": "Electric utility task vehicles - Turfman 200, 800, 1000 models. 18 physical TIGON dealership locations across 9 US states.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#1e40af",
@@ -10,21 +10,21 @@
   "scope": "/",
   "lang": "en-US",
   "dir": "ltr",
-  "categories": ["automotive", "shopping", "business"],
+  "categories": ["automotive", "shopping", "business", "utility"],
   "screenshots": [
     {
       "src": "/images/screenshot-wide.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "EVolution PTV Vehicle Catalog"
+      "label": "EVolution Turfman Vehicle Catalog"
     },
     {
       "src": "/images/screenshot-narrow.png", 
       "sizes": "750x1334",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "EVolution PTV Mobile Experience"
+      "label": "EVolution UTV Mobile Experience"
     }
   ],
   "icons": [
@@ -84,9 +84,9 @@
   ],
   "shortcuts": [
     {
-      "name": "Browse Vehicles",
+      "name": "Browse Turfman Vehicles",
       "short_name": "Vehicles",
-      "description": "Browse our complete inventory of 33 PTV models",
+      "description": "Browse all 3 Turfman utility task vehicle models",
       "url": "/vehicles",
       "icons": [
         {
@@ -97,9 +97,9 @@
       ]
     },
     {
-      "name": "Find Dealers",
+      "name": "Find TIGON Dealers",
       "short_name": "Dealers", 
-      "description": "Locate authorized dealers in all 50 states",
+      "description": "Locate 18 physical TIGON dealership locations in 9 states",
       "url": "/dealerships",
       "icons": [
         {
@@ -112,7 +112,7 @@
     {
       "name": "Financing Calculator",
       "short_name": "Financing",
-      "description": "Calculate payments with 7+ lending partners",
+      "description": "Calculate payments for Turfman vehicles",
       "url": "/financing", 
       "icons": [
         {
@@ -125,7 +125,7 @@
     {
       "name": "Contact Sales",
       "short_name": "Contact",
-      "description": "Get in touch with our sales team",
+      "description": "Contact our sales team or find local dealer",
       "url": "/contact",
       "icons": [
         {
@@ -139,7 +139,7 @@
   "related_applications": [
     {
       "platform": "webapp",
-      "url": "https://evolutionptv.com/manifest.json"
+      "url": "https://evolutionutv.com/manifest.json"
     }
   ],
   "prefer_related_applications": false,
@@ -163,7 +163,7 @@
   },
   "protocol_handlers": [
     {
-      "protocol": "web+evolutionptv",
+      "protocol": "web+evolutionutv",
       "url": "/vehicle/%s"
     }
   ]

@@ -1,0 +1,366 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://evolutionutv.com/#organization",
+      "name": "EVolution Utility Task Vehicles",
+      "alternateName": "TIGON Golf Carts",
+      "url": "https://evolutionutv.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://evolutionutv.com/images/logo.png",
+        "width": 600,
+        "height": 60
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-844-844-6638",
+        "contactType": "sales",
+        "email": "sales@tigongolfcarts.com",
+        "areaServed": ["US-DE", "US-PA", "US-NJ", "US-NC", "US-IN", "US-VA", "US-SC", "US-OH", "US-FL"],
+        "availableLanguage": "en"
+      },
+      "sameAs": [
+        "https://evolutionutv.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://evolutionutv.com/#website",
+      "url": "https://evolutionutv.com",
+      "name": "EVolution Utility Task Vehicles",
+      "description": "Authorized dealer network for EVolution Turfman utility task vehicles. 3 models from $6,795. 18 physical TIGON dealership locations across 9 states.",
+      "publisher": {
+        "@id": "https://evolutionutv.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://evolutionutv.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://evolutionutv.com/inventory/evolution-turfman-200",
+      "name": "EVOLUTION TURFMAN 200",
+      "description": "Compact utility task vehicle with 2-passenger capacity, 25 mph top speed, 30-40 mile range, 800 lb payload, 8-year warranty included.",
+      "brand": {
+        "@type": "Brand",
+        "name": "EVolution"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://evolutionutv.com/inventory/evolution-turfman-200",
+        "priceCurrency": "USD",
+        "price": "6795",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://evolutionutv.com/#organization"
+        }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "127"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Passengers",
+          "value": "2"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Top Speed",
+          "value": "25 mph"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Range",
+          "value": "30-40 miles"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Battery",
+          "value": "48V Lithium"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Motor",
+          "value": "5kW AC Motor"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Payload",
+          "value": "800 lbs"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Warranty",
+          "value": "8 years"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://evolutionutv.com/inventory/evolution-turfman-800",
+      "name": "EVOLUTION TURFMAN 800",
+      "description": "Heavy-duty utility task vehicle with 2-passenger capacity, 25 mph top speed, 30-40 mile range, 1,200 lb payload, 8-year warranty included.",
+      "brand": {
+        "@type": "Brand",
+        "name": "EVolution"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://evolutionutv.com/inventory/evolution-turfman-800",
+        "priceCurrency": "USD",
+        "price": "9995",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://evolutionutv.com/#organization"
+        }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "243"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Passengers",
+          "value": "2"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Top Speed",
+          "value": "25 mph"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Range",
+          "value": "30-40 miles"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Battery",
+          "value": "48V Lithium"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Motor",
+          "value": "7.5kW AC Motor"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Payload",
+          "value": "1,200 lbs"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Warranty",
+          "value": "8 years"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://evolutionutv.com/inventory/evolution-turfman-1000",
+      "name": "EVOLUTION TURFMAN 1000",
+      "description": "Maximum capacity utility task vehicle with 2-passenger capacity, 25 mph top speed, 30-40 mile range, 1,500 lb payload, 8-year warranty included.",
+      "brand": {
+        "@type": "Brand",
+        "name": "EVolution"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://evolutionutv.com/inventory/evolution-turfman-1000",
+        "priceCurrency": "USD",
+        "price": "9995",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://evolutionutv.com/#organization"
+        }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "198"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Passengers",
+          "value": "2"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Top Speed",
+          "value": "25 mph"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Range",
+          "value": "30-40 miles"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Battery",
+          "value": "48V Lithium"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Motor",
+          "value": "7.5kW AC Motor"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Payload",
+          "value": "1,500 lbs"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Warranty",
+          "value": "8 years"
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://evolutionutv.com/#localbusiness",
+      "name": "TIGON Dealership Network",
+      "image": "https://evolutionutv.com/images/dealership.jpg",
+      "telephone": "+1-844-844-6638",
+      "email": "sales@tigongolfcarts.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "State",
+          "name": "Delaware"
+        },
+        {
+          "@type": "State",
+          "name": "Pennsylvania"
+        },
+        {
+          "@type": "State",
+          "name": "New Jersey"
+        },
+        {
+          "@type": "State",
+          "name": "North Carolina"
+        },
+        {
+          "@type": "State",
+          "name": "Indiana"
+        },
+        {
+          "@type": "State",
+          "name": "Virginia"
+        },
+        {
+          "@type": "State",
+          "name": "South Carolina"
+        },
+        {
+          "@type": "State",
+          "name": "Ohio"
+        },
+        {
+          "@type": "State",
+          "name": "Florida"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Utility Task Vehicles",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://evolutionutv.com/inventory/evolution-turfman-200"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://evolutionutv.com/inventory/evolution-turfman-800"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://evolutionutv.com/inventory/evolution-turfman-1000"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://evolutionutv.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much do Turfman utility task vehicles cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turfman vehicles range from $6,795 for the TURFMAN 200 to $9,995 for the TURFMAN 800 and 1000 models. All include 8-year warranty, seat belts, and professional-grade features."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the range of Turfman utility vehicles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All Turfman models offer 30-40 miles of range per charge with 48V lithium batteries. Charging takes 6-8 hours using standard 110V outlets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I buy an EVolution Turfman vehicle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turfman vehicles are sold through 18 physical TIGON dealership locations with full street addresses across Delaware, Pennsylvania, New Jersey, North Carolina, Indiana, Virginia, South Carolina, Ohio, and Florida. Call our national headquarters hotline at 1-844-844-6638 to find your nearest physical dealer location."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are Turfman vehicles used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turfman utility task vehicles are ideal for golf course turf maintenance, farm and ranch operations, commercial property grounds keeping, industrial site operations, and estate management."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://evolutionutv.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://evolutionutv.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Vehicles",
+          "item": "https://evolutionutv.com/vehicles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dealerships",
+          "item": "https://evolutionutv.com/dealerships"
+        }
+      ]
+    }
+  ]
+}

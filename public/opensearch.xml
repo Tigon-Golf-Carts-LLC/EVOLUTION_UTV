@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/" xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>EVolution UTV</ShortName>
+  <Description>Search EVolution Utility Task Vehicles - Turfman 200, 800, 1000 models. Find dealers, specifications, and pricing.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image width="16" height="16" type="image/x-icon">https://evolutionutv.com/favicon.ico</Image>
+  <Image width="64" height="64" type="image/png">https://evolutionutv.com/images/icon-64.png</Image>
+  <Url type="text/html" template="https://evolutionutv.com/search?q={searchTerms}"/>
+  <Url type="application/x-suggestions+json" template="https://evolutionutv.com/api/search-suggestions?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://evolutionutv.com/opensearch.xml"/>
+  <moz:SearchForm>https://evolutionutv.com/search</moz:SearchForm>
+  <Contact>sales@tigongolfcarts.com</Contact>
+  <Tags>utility task vehicle UTV electric turfman evolution dealer</Tags>
+  <LongName>EVolution Utility Task Vehicles - Official Dealer Network</LongName>
+  <Developer>EVolution UTV Development Team</Developer>
+  <Attribution>EVolution Utility Task Vehicles © 2025</Attribution>
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  <Language>en-us</Language>
+  <OutputEncoding>UTF-8</OutputEncoding>
+</OpenSearchDescription>

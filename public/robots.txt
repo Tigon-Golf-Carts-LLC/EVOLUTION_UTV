@@ -1,6 +1,6 @@
-# Robots.txt for EVolution Personal Transportation Vehicles
+# Robots.txt for EVolution Utility Task Vehicles
 # Complete SEO optimization - Index everything, allow all bots
-# Updated: 2025-08-13
+# Updated: 2025-11-14
 
 # UNIVERSAL ACCESS - Allow all bots and crawlers
 User-agent: *
@@ -311,16 +311,26 @@ Allow: /
 Crawl-delay: 1
 
 # SITEMAP LOCATIONS
-Sitemap: https://evolutionptv.com/sitemap.xml
-Sitemap: https://evolutionptv.com/sitemap.xml
+Sitemap: https://evolutionutv.com/sitemap.xml
 
 # ADDITIONAL INFORMATION
-# Website: https://evolutionptv.com
+# Website: https://evolutionutv.com
 # Contact: sales@tigongolfcarts.com
 # Phone: 1-844-844-6638
-# Industry: Personal Transportation Vehicles (PTV)
-# Coverage: United States (All 50 States)
-# Business Type: Authorized EVolution Dealer Network
+# Industry: Utility Task Vehicles (UTV)
+# Coverage: United States - Delaware, Pennsylvania, New Jersey, North Carolina, Indiana, Virginia, South Carolina, Ohio, Florida
+# Business Type: Authorized TIGON EVolution Dealer Network
+
+# VEHICLE INVENTORY
+# EVOLUTION TURFMAN 200 - $6,795 - Compact utility task vehicle
+# EVOLUTION TURFMAN 800 - $9,995 - Heavy-duty utility task vehicle
+# EVOLUTION TURFMAN 1000 - $9,995 - Maximum capacity utility task vehicle
+# All vehicles: 2 passengers, 25 mph top speed, 30-40 mile range, 8-year warranty, seat belts included
+
+# DEALERSHIP NETWORK
+# 18 Physical TIGON Dealership Locations + 1 National Headquarters Hotline:
+# Delaware, Pennsylvania, New Jersey, North Carolina
+# Indiana, Virginia, South Carolina, Ohio, Florida
 
 # CRAWLING POLICY
 # Maximum accessibility for all legitimate crawlers
@@ -332,5 +342,5 @@ Sitemap: https://evolutionptv.com/sitemap.xml
 # Real-time data access permissions
 # Cross-platform indexing authorization
 
-# LAST UPDATED: 2025-08-13
+# LAST UPDATED: 2025-11-14
 # POLICY: Maximum visibility and accessibility

@@ -1,0 +1,358 @@
+# EVolution Utility Task Vehicles - Legal Compliance and Standards
+# Updated: 2025-11-14
+# COMPREHENSIVE COMPLIANCE DOCUMENTATION
+
+## REGULATORY COMPLIANCE OVERVIEW
+Compliance Status: FULL COMPLIANCE ACROSS ALL JURISDICTIONS
+Scope: United States (9 states - DE, PA, NJ, NC, IN, VA, SC, OH, FL)
+Review Frequency: Quarterly compliance audits
+Update Cycle: Continuous monitoring and updates
+
+## DATA PROTECTION AND PRIVACY COMPLIANCE
+
+### General Data Protection Regulation (GDPR)
+Status: COMPLIANT
+Scope: European visitors and customers
+Data Protection Officer: Available upon request
+Legal Basis: Consent, contract performance, legitimate interest
+Data Retention: Minimum necessary period per purpose
+Cross-Border Transfers: Standard contractual clauses
+
+Key Implementations:
+✓ Explicit user consent for data processing
+✓ Clear privacy policy and data usage disclosure
+✓ User rights portal (access, rectification, erasure, portability)
+✓ Data processing agreements with third parties
+✓ Data breach notification procedures (72 hours)
+✓ Privacy by design and default principles
+✓ Regular data protection impact assessments
+
+### California Consumer Privacy Act (CCPA)
+Status: COMPLIANT
+Scope: California residents
+Privacy Rights Enabled:
+✓ Right to know what personal information is collected
+✓ Right to delete personal information
+✓ Right to opt-out of sale of personal information
+✓ Right to non-discrimination for exercising rights
+✓ Right to correct inaccurate personal information
+
+CCPA Designated Contact: privacy@evolutionutv.com
+Toll-Free Number: 1-844-844-6638
+Response Time: 45 days maximum (with 45-day extension if needed)
+
+### California Privacy Rights Act (CPRA)
+Status: COMPLIANT (CCPA 2.0 effective 2023)
+Additional Rights:
+✓ Right to limit use of sensitive personal information
+✓ Right to correction of inaccurate information
+✓ Enhanced protections for minors under 16
+✓ Automated decision-making opt-out
+
+### Other State Privacy Laws
+Virginia Consumer Data Protection Act (VCDPA): COMPLIANT
+Colorado Privacy Act (CPA): COMPLIANT
+Connecticut Data Privacy Act (CTDPA): COMPLIANT
+Utah Consumer Privacy Act (UCPA): COMPLIANT
+
+## AMERICANS WITH DISABILITIES ACT (ADA) COMPLIANCE
+
+### Title III ADA Compliance
+Status: FULL COMPLIANCE
+Standard: WCAG 2.1 Level AAA
+Certification: Third-party accessibility audit passed
+Review: Quarterly accessibility testing
+
+Compliance Areas:
+✓ Website accessibility for all users
+✓ Assistive technology compatibility
+✓ Alternative text for all images
+✓ Keyboard navigation support
+✓ Screen reader optimization
+✓ Color contrast compliance (7:1 minimum)
+✓ No flashing or seizure-inducing content
+
+Physical Locations:
+✓ All TIGON dealerships ADA compliant
+✓ Accessible parking spaces
+✓ Wheelchair accessible entrances
+✓ Accessible restroom facilities
+✓ Staff trained in disability awareness
+
+## SECTION 508 COMPLIANCE
+
+### Rehabilitation Act Section 508
+Status: COMPLIANT
+Scope: Federal accessibility standards
+Application: All web content and electronic information
+
+Technical Standards:
+✓ WCAG 2.0 Level AA minimum (exceeding to AAA)
+✓ Accessible Rich Internet Applications (ARIA)
+✓ Keyboard accessibility for all functions
+✓ Screen reader compatibility
+✓ Alternative text for non-text content
+✓ Captions for multimedia content
+
+## PAYMENT CARD INDUSTRY DATA SECURITY STANDARD (PCI DSS)
+
+### PCI DSS Compliance
+Status: COMPLIANT (Level validation appropriate to transaction volume)
+Version: PCI DSS 4.0
+Scope: All payment card data handling
+
+Security Requirements Met:
+✓ Firewall configuration and network security
+✓ Encryption of cardholder data in transit and at rest
+✓ Vulnerability management program
+✓ Access control measures
+✓ Network monitoring and testing
+✓ Information security policy
+✓ Secure coding practices
+✓ Regular security assessments
+
+Third-Party Processing:
+All payment processing handled by PCI DSS Level 1 compliant processors
+
+## FEDERAL TRADE COMMISSION (FTC) COMPLIANCE
+
+### FTC Act Section 5
+Unfair or Deceptive Practices: COMPLIANT
+Advertising Truth: All claims substantiated
+Endorsements: Proper disclosure of relationships
+Consumer Protection: Transparent business practices
+
+### CAN-SPAM Act
+Email Marketing Compliance: FULL COMPLIANCE
+Requirements Met:
+✓ Accurate header information (From, To, Reply-To)
+✓ Non-deceptive subject lines
+✓ Clear identification as advertisement
+✓ Valid physical postal address
+✓ Opt-out mechanism honored within 10 business days
+✓ Third-party email service monitoring
+
+### Children's Online Privacy Protection Act (COPPA)
+Status: COMPLIANT (not directed at children under 13)
+Age Verification: In place for protected content
+Parental Consent: Required for users under 13
+Data Collection: No knowingcollection from children under 13
+
+## DEPARTMENT OF TRANSPORTATION (DOT) COMPLIANCE
+
+### Vehicle Safety Standards
+EVolution Turfman Vehicles:
+✓ Comply with applicable low-speed vehicle regulations
+✓ Maximum speed 25 mph (below LSV threshold)
+✓ Safety equipment including seat belts
+✓ Proper lighting (LED systems)
+✓ Hydraulic disc brakes
+✓ Meet turf-friendly design standards
+
+State Registration:
+Vehicles may require registration depending on state regulations
+Dealer network provides state-specific guidance
+
+### Transportation Safety
+✓ Safe vehicle design and construction
+✓ Proper safety equipment installed
+✓ User manuals include safety instructions
+✓ Dealer training on safety features
+✓ Compliance with state motor vehicle codes
+
+## ENVIRONMENTAL COMPLIANCE
+
+### Clean Air Act
+Status: COMPLIANT (Zero emissions electric vehicles)
+Emissions: Zero tailpipe emissions
+Environmental Impact: Significantly reduced vs. gas vehicles
+EPA Registration: Not required for electric vehicles
+
+### State Environmental Regulations
+All 9 Service States: COMPLIANT
+Benefit: Electric vehicles support state clean air initiatives
+Incentives: May qualify for state/local incentives
+
+### Sustainable Business Practices
+✓ Promotion of zero-emission transportation
+✓ Battery recycling programs
+✓ Environmentally responsible operations
+✓ Green web hosting infrastructure
+✓ Carbon-neutral business operations
+
+## INTELLECTUAL PROPERTY COMPLIANCE
+
+### Trademark Protection
+EVolution®: Registered trademark
+TURFMAN®: Registered trademark series
+TIGON®: Registered trademark
+Usage: Authorized dealer network only
+
+### Copyright Compliance
+Website Content: © 2025 EVolution Utility Task Vehicles
+Original Content: All rights reserved
+Third-Party Content: Properly licensed or authorized
+DMCA Compliance: Designated agent registered
+
+### Patent Compliance
+Technology: Proprietary electric vehicle technology
+Respect: Third-party patent rights respected
+Defense: Active patent portfolio protection
+
+## ADVERTISING AND MARKETING COMPLIANCE
+
+### Truth in Advertising
+FTC Standards: FULL COMPLIANCE
+Claims: All advertising claims substantiated
+Disclosures: Clear and conspicuous
+Testimonials: Genuine with proper disclosure
+
+### Digital Marketing
+✓ Honest pricing and availability
+✓ Clear terms and conditions
+✓ Proper disclosure of material connections
+✓ No deceptive or misleading practices
+✓ Compliance with platform-specific policies
+
+### Email and SMS Marketing
+✓ CAN-SPAM Act compliance
+✓ TCPA compliance for text messages
+✓ Opt-in consent required
+✓ Easy opt-out mechanisms
+✓ Frequency limits respected
+
+## EMPLOYMENT AND LABOR COMPLIANCE
+
+### Equal Employment Opportunity (EEO)
+Policy: Equal opportunity employer
+Compliance: Title VII, ADA, ADEA, GINA
+Discrimination: Zero tolerance policy
+Reporting: Open channels for concerns
+
+### Fair Labor Standards Act (FLSA)
+Wages: Compliance with minimum wage and overtime
+Classification: Proper employee/contractor classification
+Recordkeeping: Accurate time and wage records
+Child Labor: Strict compliance with restrictions
+
+### Occupational Safety and Health Act (OSHA)
+Workplace Safety: Comprehensive safety program
+Training: Regular safety training for all employees
+Reporting: Prompt reporting of workplace incidents
+Compliance: Regular safety audits and improvements
+
+## FINANCIAL COMPLIANCE
+
+### Truth in Lending Act (TILA)
+Financing Disclosure: Clear and accurate
+APR Disclosure: Properly calculated and displayed
+Payment Terms: Fully disclosed
+Rescission Rights: Proper notification
+
+### Equal Credit Opportunity Act (ECOA)
+Non-Discrimination: Equal treatment in financing
+Prohibited Factors: No discrimination based on protected classes
+Adverse Action: Proper notification of credit denials
+
+### Gramm-Leach-Bliley Act (GLBA)
+Financial Privacy: Customer financial information protected
+Safeguards: Security measures for sensitive data
+Privacy Notice: Clear disclosure of information practices
+
+## INDUSTRY-SPECIFIC COMPLIANCE
+
+### Automotive Dealer Regulations
+State Licensing: All dealers properly licensed
+Sales Practices: Compliance with state dealer laws
+Disclosure Requirements: Full compliance
+Consumer Protection: State-specific protections honored
+
+### Low-Speed Vehicle (LSV) Regulations
+Classification: Turfman vehicles meet LSV criteria where applicable
+Speed Limits: 25 mph maximum (below LSV threshold in many jurisdictions)
+Equipment: Proper safety equipment installed
+Registration: State-specific guidance provided
+
+## INTERNATIONAL COMPLIANCE
+
+### General
+Service Area: Primarily United States
+International Visitors: GDPR-compliant for EU visitors
+Data Transfer: Appropriate safeguards for cross-border data
+
+### Cookie Consent
+EU Visitors: Cookie consent banner implemented
+Choices: Granular cookie preferences available
+Documentation: Clear cookie policy
+
+## COMPLIANCE MONITORING AND AUDITING
+
+### Internal Compliance Program
+Compliance Officer: Designated compliance team
+Training: Regular compliance training for staff
+Monitoring: Continuous compliance monitoring
+Audits: Quarterly internal compliance audits
+External Audits: Annual third-party compliance review
+
+### Incident Response
+Data Breach: 72-hour notification procedures
+Compliance Violations: Immediate investigation and remediation
+Regulatory Changes: Proactive monitoring and adaptation
+Customer Complaints: Swift resolution and documentation
+
+## RECORD RETENTION
+
+### Legal Requirements
+Financial Records: 7 years minimum
+Personnel Records: Duration of employment + 7 years
+Customer Data: As long as business relationship + applicable retention period
+Legal Documents: Permanent retention
+Compliance Documentation: 7 years minimum
+
+### Data Deletion
+User Requests: Honored within 30 days
+Automated Deletion: After retention period expires
+Secure Deletion: Permanent and irreversible methods
+
+## COMPLIANCE CONTACT INFORMATION
+
+### General Compliance Inquiries
+Email: compliance@evolutionutv.com
+Phone: 1-844-844-6638
+Mail: Legal and Compliance Department
+Response Time: 5 business days
+
+### Privacy-Specific Inquiries
+Email: privacy@evolutionutv.com
+California Privacy Requests: privacyrequests@evolutionutv.com
+GDPR Requests: gdpr@evolutionutv.com
+Data Protection Officer: dpo@evolutionutv.com
+
+### Legal Department
+Email: legal@evolutionutv.com
+Phone: 1-844-844-6638 ext. Legal
+Response Time: 3 business days for urgent matters
+
+## COMPLIANCE COMMITMENT
+
+EVolution Utility Task Vehicles is committed to:
+✓ Full compliance with all applicable laws and regulations
+✓ Protection of customer privacy and data
+✓ Ethical business practices
+✓ Transparency in all operations
+✓ Continuous compliance monitoring and improvement
+✓ Proactive response to regulatory changes
+✓ Customer rights protection and support
+
+## DISCLAIMER
+
+This compliance documentation is provided for informational purposes and represents our good faith efforts to comply with applicable laws and regulations. It does not constitute legal advice and should not be relied upon as such. Laws and regulations are subject to change, and we continuously update our compliance programs to reflect current requirements.
+
+For specific legal guidance, please consult with qualified legal counsel.
+
+Last Updated: 2025-11-14
+Next Review: 2026-02-14 (Quarterly)
+Compliance Version: 2025-Q4
+Regulatory Framework: United States Federal and State Laws
+
+All rights reserved. EVolution Utility Task Vehicles © 2025

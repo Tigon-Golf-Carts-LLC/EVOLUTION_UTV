@@ -1,35 +1,35 @@
-# EVolution Personal Transportation Vehicles - Team Information
+# EVolution Utility Task Vehicles - Team Information
 # humanstxt.org
 
 /* TEAM */
-Website Development: EVolution PTV Development Team
-Site: https://evolutionptv.com
+Website Development: EVolution UTV Development Team
+Site: https://evolutionutv.com
 Location: United States
-Contact: development@evolutionptv.com
+Contact: development@evolutionutv.com
 
 Developer: Full-Stack Development Team
 Role: React, TypeScript, Node.js Development
-Contact: developers@evolutionptv.com
+Contact: developers@evolutionutv.com
 Location: United States
 
 SEO Specialist: Digital Marketing Team  
 Role: Search Engine Optimization & Analytics
-Contact: seo@evolutionptv.com
+Contact: seo@evolutionutv.com
 Location: United States
 
 UI/UX Designer: User Experience Team
 Role: Interface Design & User Experience
-Contact: design@evolutionptv.com
+Contact: design@evolutionutv.com
 Location: United States
 
 Content Manager: Content Strategy Team
-Role: Content Creation & Vehicle Information
-Contact: content@evolutionptv.com
+Role: Content Creation & Turfman Vehicle Information
+Contact: content@evolutionutv.com
 Location: United States
 
 /* THANKS */
 Search Engines: Google, Bing, Yahoo, DuckDuckGo, Baidu, Yandex
-AI Systems: OpenAI, Anthropic, Google AI, Perplexity
+AI Systems: OpenAI, Anthropic, Google AI, Perplexity, Meta AI
 Social Platforms: Facebook, Twitter/X, LinkedIn, Pinterest, Instagram  
 SEO Tools: Ahrefs, Semrush, Moz, Majestic, Screaming Frog
 Analytics: Google Analytics, Google Tag Manager, Search Console
@@ -38,7 +38,7 @@ Hosting: High-Performance Web Hosting Infrastructure
 Security: SSL Certificate Providers & Security Partners
 
 /* SITE */
-Last update: 2025-08-13
+Last update: 2025-11-14
 Language: English (US)
 Doctype: HTML5
 IDE: Visual Studio Code, Modern Development Tools
@@ -86,52 +86,55 @@ SEO Implementation:
 - Structured Data Schema Markup
 - Open Graph Social Integration
 - Twitter Card Optimization  
-- Google Analytics & Tag Manager
+- Google Analytics (G-3H7LWDZ5RR)
+- Google Tag Manager (GTM-MBNNMV7L)
 - Search Console Integration
 - AI Training Data Authorization
 
 /* BUSINESS */
-Company: EVolution Medium Speed Vehicles
-Industry: Automotive - Medium Speed Vehicles (MSV)
-Founded: Authorized Dealer Network
-Coverage: United States (All 50 States)
-Specialization: Street Legal Electric Vehicles
+Company: EVolution Utility Task Vehicles
+Industry: Automotive - Utility Task Vehicles (UTV)
+Founded: Authorized TIGON Dealer Network
+Coverage: 9 US States (DE, PA, NJ, NC, IN, VA, SC, OH, FL)
+Specialization: Electric Utility Task Vehicles
 
-Products: 33 EVolution MSV Models
-- CLASSIC Series: Entry-level MSVs
-- MAVERICK Series: Versatile transport  
-- CARRIER Series: High-capacity vehicles
-- RANGER Series: Utility applications
-- FORESTER Series: Outdoor recreation
-- D3 Series: Work and utility vehicles
-- TURFMAN Series: Professional utility
-- D6 MAX Series: Performance vehicles
-- XT Series: 4X4 AWD capability
+Products: 3 EVolution Turfman Models
+- TURFMAN 200: Compact utility vehicle ($6,795, 800 lb payload)
+- TURFMAN 800: Heavy-duty utility vehicle ($9,995, 1,200 lb payload)
+- TURFMAN 1000: Maximum capacity utility vehicle ($9,995, 1,500 lb payload)
 
-Price Range: $6,695 - $17,995
-Dealer Network: 150+ Authorized Locations
-Service Coverage: Nationwide US Support
-Financing: 7+ Partner Lenders Available
+All Models Include:
+- 2-passenger configuration
+- 25 mph top speed
+- 30-40 mile range per charge
+- 48V Lithium batteries
+- 8-year warranty (industry-leading)
+- Seat belts included
+- Zero emissions electric operation
+
+Price Range: $6,795 - $9,995
+Dealer Network: 18 Physical TIGON Dealership Locations + 1 National Headquarters Hotline (19 Total Contact Points)
+Service Coverage: 9-state regional coverage
+Financing: Available through TIGON dealers
 
 Contact Information:
 Phone: 1-844-844-6638
 Email: sales@tigongolfcarts.com
-Website: https://evolutionmsv.com
+Website: https://evolutionutv.com
+Dealer Locator: https://evolutionutv.com/dealerships
 Business Hours: Monday-Friday 8:00 AM - 6:00 PM EST
 
 Geographic Presence:
-- Northeast: New England & Mid-Atlantic
-- Southeast: Gulf Coast & Atlantic States  
-- Midwest: Great Lakes & Plains States
-- Southwest: Desert & Mountain States
-- West: Pacific Coast & Mountain West
+- Mid-Atlantic: Delaware, Pennsylvania, New Jersey
+- Southeast: North Carolina, Virginia, South Carolina, Florida
+- Midwest: Indiana, Ohio
 
 Target Markets:
-- Residential: Neighborhood transportation
-- Commercial: Business campus vehicles
-- Recreational: Golf courses, resorts, parks
-- Utility: Maintenance, security, grounds keeping
-- Tourism: Hotels, attractions, beach areas
+- Golf Courses: Professional turf maintenance (primary market)
+- Commercial: Business campus and property maintenance
+- Agricultural: Farm and ranch operations
+- Industrial: Facility site operations and material transport
+- Estates: Large property grounds management
 
 /* TECHNOLOGY STACK */
 Frontend Framework: React 18 with TypeScript
@@ -147,7 +150,6 @@ Backend Framework: Node.js with Express.js
 Database: PostgreSQL with Drizzle ORM
 Authentication: Session-based with Passport.js
 Email: Nodemailer with SMTP Configuration  
-File Uploads: Multer with Cloud Storage
 Security: Helmet.js, CORS, Rate Limiting
 Monitoring: Error Tracking and Performance Monitoring
 
@@ -158,7 +160,6 @@ Development Tools:
 - Husky for Git Hooks
 - Jest for Unit Testing
 - Playwright for E2E Testing
-- Docker for Containerization
 - GitHub Actions for CI/CD
 
 /* PERFORMANCE METRICS */
@@ -202,56 +203,58 @@ Assistive Technology Support:
 
 /* SUSTAINABILITY */
 Environmental Commitment:
-- Green Web Hosting Infrastructure
-- Carbon-Neutral CDN Services
-- Optimized Code for Energy Efficiency
-- Sustainable Development Practices
-- Supporting Electric Vehicle Adoption
-- Reducing Transportation Emissions
+- Promoting zero-emission utility vehicles
+- Green web hosting infrastructure
+- Carbon-neutral CDN services
+- Optimized code for energy efficiency
+- Sustainable development practices
+- Supporting electric vehicle adoption
+- Reducing transportation emissions
 
 Business Sustainability:
-- Promoting Zero-Emission Transportation
-- Supporting Local Dealer Communities  
-- Investing in Clean Technology
-- Responsible Business Practices
-- Community Environmental Leadership
+- Promoting zero-emission utility transportation
+- Supporting local TIGON dealer communities  
+- Investing in clean technology
+- Responsible business practices
+- Community environmental leadership
+- 8-year warranty reducing vehicle waste
 
 /* CONTACT */
-General Inquiries: info@evolutionmsv.com
+General Inquiries: info@evolutionutv.com
 Sales Team: sales@tigongolfcarts.com
-Technical Support: support@evolutionmsv.com  
-Developer Team: developers@evolutionmsv.com
-Marketing Team: marketing@evolutionmsv.com
-Partnership Inquiries: partnerships@evolutionmsv.com
+Technical Support: support@evolutionutv.com  
+Developer Team: developers@evolutionutv.com
+Marketing Team: marketing@evolutionutv.com
+Partnership Inquiries: partnerships@evolutionutv.com
 
 Phone: 1-844-844-6638
-Address: Available upon request
+Dealer Locator: https://evolutionutv.com/dealerships
 Business Hours: Monday-Friday 8:00 AM - 6:00 PM EST
-Emergency Support: 24/7 through website chat
+Emergency Support: Available via email 24/7
 
 Social Media:
-- Website: https://evolutionmsv.com
+- Website: https://evolutionutv.com
 - Professional inquiries welcome
 - Industry partnerships encouraged
 - Community engagement supported
 
 /* LEGAL */
-Privacy Policy: https://evolutionmsv.com/privacy-policy
-Terms of Service: https://evolutionmsv.com/terms-of-service
-Ethics Policy: https://evolutionmsv.com/ethics-policy
-Accessibility Statement: https://evolutionmsv.com/accessibility
-Security Policy: https://evolutionmsv.com/security
+Privacy Policy: https://evolutionutv.com/privacy-policy
+Terms of Service: https://evolutionutv.com/terms-of-service
+Ethics Policy: https://evolutionutv.com/ethics-policy
+Accessibility Statement: https://evolutionutv.com/accessibility
+Security Policy: https://evolutionutv.com/security
 
 Compliance:
 - GDPR (European Data Protection)
 - CCPA (California Consumer Privacy Act)
 - ADA (Americans with Disabilities Act) 
 - WCAG 2.1 AAA (Web Accessibility Guidelines)
-- DOT (Department of Transportation Standards)
+- Safety and operational standards
 
 /* SPECIAL THANKS */
-EVolution Manufacturing: For creating outstanding MSV products
-Dealer Network Partners: For exceptional customer service
+EVolution Manufacturing: For creating outstanding Turfman utility vehicles
+TIGON Dealer Network: For exceptional customer service and local support
 Technology Partners: For reliable infrastructure and tools
 Customer Community: For feedback and continuous improvement
 Industry Associations: For standards and best practices
@@ -261,11 +264,12 @@ Web Standards Organizations: For accessibility and performance guidelines
 The humans responsible for building this website are passionate about:
 - Creating exceptional user experiences
 - Building accessible and inclusive web applications  
-- Promoting sustainable electric transportation
-- Supporting local business communities
+- Promoting sustainable electric utility transportation
+- Supporting local TIGON dealer business communities
 - Advancing web technology and standards
 - Providing outstanding customer service
 - Environmental responsibility and clean technology
+- Golf course, farm, and commercial operations support
 
-Thank you for visiting EVolution Medium Speed Vehicles!
-Together, we're driving toward a cleaner, more sustainable future.
+Thank you for visiting EVolution Utility Task Vehicles!
+Together, we're driving toward a cleaner, more sustainable future with professional-grade electric utility vehicles.

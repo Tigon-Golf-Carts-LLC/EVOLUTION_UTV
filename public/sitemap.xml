@@ -4,807 +4,211 @@
   
   <!-- Homepage -->
   <url>
-    <loc>https://evolutionptv.com/</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  
-  <!-- Main Service Pages -->
+
+  <!-- Main Navigation Pages -->
   <url>
-    <loc>https://evolutionptv.com/vehicles</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/inventory</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  
+
   <url>
-    <loc>https://evolutionptv.com/dealerships</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/financing</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/dealerships</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
-  <!-- Vehicle Model Pages -->
+
   <url>
-    <loc>https://evolutionptv.com/vehicles/classic-2-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/classic-2-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® CLASSIC 2 PLUS - Street Legal Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® CLASSIC 2 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/classic-2-pro</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/classic-2-pro.jpg</image:loc>
-      <image:caption>EVOLUTION® CLASSIC 2 PRO - Premium 2-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® CLASSIC 2 PRO PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/classic-4-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/classic-4-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® CLASSIC 4 PLUS - 4-Seater Family Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® CLASSIC 4 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/classic-4-pro</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/classic-4-pro.jpg</image:loc>
-      <image:caption>EVOLUTION® CLASSIC 4 PRO - Premium 4-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® CLASSIC 4 PRO PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/maverick-4-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/maverick-4-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® MAVERICK 4 PLUS - Versatile 4-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® MAVERICK 4 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/maverick-6-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/maverick-6-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® MAVERICK 6 PLUS - 6-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® MAVERICK 6 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/maverick-4plus2</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/maverick-4plus2.jpg</image:loc>
-      <image:caption>EVOLUTION® MAVERICK 4+2 - Flexible Seating Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® MAVERICK 4+2 PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/carrier-6-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/carrier-6-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® CARRIER 6 PLUS - High-Capacity 6-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® CARRIER 6 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/carrier-8-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/carrier-8-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® CARRIER 8 PLUS - Maximum Capacity 8-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® CARRIER 8 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/ranger-4-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/ranger-4-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® RANGER 4 PLUS - Rugged 4-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® RANGER 4 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/ranger-6-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/ranger-6-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® RANGER 6 PLUS - 6-Seater Utility Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® RANGER 6 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/forester-4-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/forester-4-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® FORESTER 4 PLUS - 4-Seater Outdoor Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® FORESTER 4 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/forester-6-plus</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/forester-6-plus.jpg</image:loc>
-      <image:caption>EVOLUTION® FORESTER 6 PLUS - 6-Seater Outdoor Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® FORESTER 6 PLUS PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/d3-standard</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/d3-standard.jpg</image:loc>
-      <image:caption>EVOLUTION® D3 STANDARD - Utility Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® D3 STANDARD PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/d3-lifted</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/d3-lifted.jpg</image:loc>
-      <image:caption>EVOLUTION® D3 LIFTED - Lifted Utility Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® D3 LIFTED PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/turfman-1000</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/turfman-1000.jpg</image:loc>
-      <image:caption>EVOLUTION® TURFMAN 1000 - Professional Utility Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® TURFMAN 1000 PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/turfman-1200</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/turfman-1200.jpg</image:loc>
-      <image:caption>EVOLUTION® TURFMAN 1200 - Heavy-Duty Utility Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® TURFMAN 1200 PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/d6-max-gt4</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/d6-max-gt4.jpg</image:loc>
-      <image:caption>EVOLUTION® D6 MAX GT4 - Performance 4-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® D6 MAX GT4 PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/d6-max-gt6</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/d6-max-gt6.jpg</image:loc>
-      <image:caption>EVOLUTION® D6 MAX GT6 - Performance 6-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® D6 MAX GT6 PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/xt4</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/xt4.jpg</image:loc>
-      <image:caption>EVOLUTION® XT4 - 4X4 AWD 4-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® XT4 AWD PTV</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/vehicles/xt6</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://evolutionptv.com/images/xt6.jpg</image:loc>
-      <image:caption>EVOLUTION® XT6 - 4X4 AWD 6-Seater Personal Transportation Vehicle</image:caption>
-      <image:title>EVOLUTION® XT6 AWD PTV</image:title>
-    </image:image>
-  </url>
-  
-  <!-- State Pages -->
-  <url>
-    <loc>https://evolutionptv.com/states/alabama</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/states</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
-    <loc>https://evolutionptv.com/states/alaska</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/arizona</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/arkansas</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/california</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/colorado</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/connecticut</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/delaware</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/florida</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/georgia</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/hawaii</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/idaho</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/illinois</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/indiana</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/iowa</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/kansas</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/kentucky</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/louisiana</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/maine</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/maryland</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/massachusetts</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/michigan</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/minnesota</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/mississippi</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/missouri</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/montana</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/nebraska</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/nevada</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/new-hampshire</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/new-jersey</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/new-mexico</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/new-york</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/north-carolina</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/north-dakota</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/ohio</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/oklahoma</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/oregon</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/pennsylvania</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/rhode-island</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/south-carolina</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/south-dakota</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/tennessee</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/texas</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/utah</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/vermont</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/virginia</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/washington</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/west-virginia</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/wisconsin</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/states/wyoming</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <!-- Contact and Service Pages -->
-  <url>
-    <loc>https://evolutionptv.com/contact</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/add-dealership</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/financing</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
-    <loc>https://evolutionptv.com/faq</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/contact</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/faq</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  
+
   <url>
-    <loc>https://evolutionptv.com/thank-you</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/add-dealership</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/privacy</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-  
-  <!-- Legal Pages -->
+
   <url>
-    <loc>https://evolutionptv.com/privacy-policy</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/terms</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.3</priority>
   </url>
-  
+
   <url>
-    <loc>https://evolutionptv.com/terms-of-service</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/thank-you</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.2</priority>
   </url>
-  
+
+  <!-- Vehicle Model Pages with Images -->
   <url>
-    <loc>https://evolutionptv.com/ethics-policy</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://evolutionutv.com/inventory/evolution-turfman-200</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionutv.com/images/vehicles/EVOLUTION%20TURFMAN%20200.jpg</image:loc>
+      <image:title>EVOLUTION TURFMAN 200 - Compact Utility Task Vehicle</image:title>
+      <image:caption>EVOLUTION TURFMAN 200: Compact turf maintenance vehicle with 2-passenger seating, 25 mph top speed, and 30-40 mile range. Perfect for farm, ranch, and business operations.</image:caption>
+    </image:image>
   </url>
-  
+
+  <url>
+    <loc>https://evolutionutv.com/inventory/evolution-turfman-800</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionutv.com/images/vehicles/EVOLUTION%20TURFMAN%20800.jpg</image:loc>
+      <image:title>EVOLUTION TURFMAN 800 - Heavy-Duty Utility Task Vehicle</image:title>
+      <image:caption>EVOLUTION TURFMAN 800: Heavy-duty turf maintenance vehicle with 2-passenger seating, 25 mph top speed, and 30-40 mile range. Professional grade utility vehicle.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/inventory/evolution-turfman-1000</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://evolutionutv.com/images/vehicles/EVOLUTION%20TURFMAN%201000.jpg</image:loc>
+      <image:title>EVOLUTION TURFMAN 1000 - Maximum Capacity Utility Task Vehicle</image:title>
+      <image:caption>EVOLUTION TURFMAN 1000: Maximum capacity turf maintenance vehicle with 2-passenger seating, 25 mph top speed, and 30-40 mile range. Commercial ready utility vehicle.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- State Location Pages - Only 9 States with TIGON Dealerships -->
+  <url>
+    <loc>https://evolutionutv.com/states/delaware</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/states/pennsylvania</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/states/new-jersey</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/states/north-carolina</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/states/indiana</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/states/virginia</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/states/south-carolina</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/states/ohio</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://evolutionutv.com/states/florida</loc>
+    <lastmod>2025-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- SEO Files -->
   <url>
-    <loc>https://evolutionptv.com/robots.txt</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/robots.txt</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
-  
+
   <url>
-    <loc>https://evolutionptv.com/llms.txt</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/llms.txt</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
-  
+
   <url>
-    <loc>https://evolutionptv.com/ai.txt</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/ai.txt</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
-  
+
   <url>
-    <loc>https://evolutionptv.com/gpt.txt</loc>
-    <lastmod>2025-08-13</lastmod>
+    <loc>https://evolutionutv.com/seo.txt</loc>
+    <lastmod>2025-01-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/seo.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/nlp.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/humans.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/security.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/claude.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/training.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/accessibility.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/bots.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/geo.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/crawlers.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/ads.txt</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/manifest.json</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  
-  <url>
-    <loc>https://evolutionptv.com/browserconfig.xml</loc>
-    <lastmod>2025-08-13</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
 
 </urlset>

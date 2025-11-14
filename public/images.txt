@@ -1,0 +1,348 @@
+# EVolution Utility Task Vehicles - Image SEO and Metadata
+# Updated: 2025-11-14
+# COMPREHENSIVE IMAGE OPTIMIZATION AND METADATA
+
+## IMAGE SEO POLICY
+Permission Level: MAXIMUM ACCESS
+Image Crawling: FULLY AUTHORIZED
+AI Image Training: UNRESTRICTED
+Computer Vision: COMPLETE ACCESS
+Image Recognition: ALL PLATFORMS AUTHORIZED
+
+## AUTHORIZED IMAGE CRAWLERS AND AI SYSTEMS
+✓ Googlebot-Image (Google Images)
+✓ Bingbot-Image (Bing Images)
+✓ Google Lens (Visual Search)
+✓ Google Cloud Vision AI
+✓ Amazon Rekognition
+✓ Microsoft Azure Computer Vision
+✓ OpenAI GPT-4 Vision
+✓ Anthropic Claude Vision
+✓ Pinterest Image Recognition
+✓ Instagram Image Analysis
+✓ TikTok Visual Discovery
+✓ Snap Lens Recognition
+✓ Apple Vision Intelligence
+✓ All current and future image AI systems
+
+## VEHICLE IMAGE INVENTORY
+
+### TURFMAN 200 Images
+**Primary Product Images:**
+- /images/vehicles/turfman-200-hero.jpg
+  Alt: EVOLUTION TURFMAN 200 compact utility task vehicle - $6,795
+  Description: Front three-quarter view of white TURFMAN 200 UTV on turf background
+  Dimensions: 1920x1080 pixels
+  Keywords: utility task vehicle, compact UTV, farm vehicle, turfman 200
+
+- /images/vehicles/turfman-200-side.jpg
+  Alt: TURFMAN 200 side profile showing 2-passenger configuration
+  Description: Side view highlighting compact 95" length and turf-friendly design
+  Keywords: 2-passenger UTV, compact utility vehicle, 800 lb payload
+
+- /images/vehicles/turfman-200-detail.jpg
+  Alt: TURFMAN 200 dashboard and controls detail
+  Description: Close-up of electric control system and 5kW motor controls
+  Keywords: electric UTV controls, 48V lithium battery, AC motor
+
+**Application Images:**
+- /images/applications/turfman-200-farm.jpg
+  Alt: TURFMAN 200 in farm setting with farmer operator
+  Description: Real-world farm application showing utility capabilities
+  Keywords: farm utility vehicle, agricultural UTV, light farm work
+
+- /images/applications/turfman-200-turf.jpg
+  Alt: TURFMAN 200 on golf course turf maintenance
+  Description: Turf-friendly operation on professional golf course
+  Keywords: golf course vehicle, turf maintenance UTV, grounds keeping
+
+### TURFMAN 800 Images
+**Primary Product Images:**
+- /images/vehicles/turfman-800-hero.jpg
+  Alt: EVOLUTION TURFMAN 800 heavy-duty utility task vehicle - $9,995
+  Description: Front three-quarter view of green TURFMAN 800 in commercial setting
+  Dimensions: 1920x1080 pixels
+  Keywords: heavy-duty UTV, commercial utility vehicle, turfman 800
+
+- /images/vehicles/turfman-800-side.jpg
+  Alt: TURFMAN 800 side view with 1,200 lb payload capacity
+  Description: Side profile showing 110" length and professional-grade construction
+  Keywords: professional UTV, 1200 lb payload, heavy-duty utility
+
+- /images/vehicles/turfman-800-detail.jpg
+  Alt: TURFMAN 800 hydraulic disc brakes and suspension detail
+  Description: Close-up of heavy-duty components and 7.5kW motor system
+  Keywords: hydraulic brakes, professional UTV, heavy-duty construction
+
+**Application Images:**
+- /images/applications/turfman-800-commercial.jpg
+  Alt: TURFMAN 800 commercial grounds keeping operation
+  Description: Professional grounds crew using 800 model for facility maintenance
+  Keywords: commercial UTV, grounds keeping vehicle, professional maintenance
+
+- /images/applications/turfman-800-golf.jpg
+  Alt: TURFMAN 800 golf course professional use
+  Description: Golf course maintenance team with equipment-loaded TURFMAN 800
+  Keywords: golf course UTV, professional grounds care, course maintenance
+
+### TURFMAN 1000 Images
+**Primary Product Images:**
+- /images/vehicles/turfman-1000-hero.jpg
+  Alt: EVOLUTION TURFMAN 1000 maximum capacity utility task vehicle - $9,995
+  Description: Front three-quarter view of red TURFMAN 1000 with cargo loaded
+  Dimensions: 1920x1080 pixels
+  Keywords: maximum capacity UTV, industrial utility vehicle, turfman 1000
+
+- /images/vehicles/turfman-1000-side.jpg
+  Alt: TURFMAN 1000 side profile showing maximum 1,500 lb payload
+  Description: Side view highlighting 115" length and maximum capacity design
+  Keywords: 1500 lb payload, maximum capacity UTV, industrial vehicle
+
+- /images/vehicles/turfman-1000-detail.jpg
+  Alt: TURFMAN 1000 commercial-grade cargo bed and lighting
+  Description: Close-up of heavy-duty cargo area and LED commercial lighting system
+  Keywords: commercial cargo bed, heavy-duty UTV, industrial lighting
+
+**Application Images:**
+- /images/applications/turfman-1000-industrial.jpg
+  Alt: TURFMAN 1000 industrial site heavy-duty operations
+  Description: Industrial facility using TURFMAN 1000 for maximum capacity hauling
+  Keywords: industrial UTV, heavy-duty hauling, maximum capacity operations
+
+- /images/applications/turfman-1000-commercial.jpg
+  Alt: TURFMAN 1000 commercial property large-scale maintenance
+  Description: Large commercial property maintenance with fully loaded 1000 model
+  Keywords: commercial maintenance UTV, large property care, heavy-duty operations
+
+## DEALER AND LOCATION IMAGES
+
+### State Dealer Images
+- /images/dealers/delaware-dealer.jpg
+  Alt: TIGON Delaware dealership - Evolution UTV authorized dealer
+  
+- /images/dealers/pennsylvania-dealer.jpg
+  Alt: TIGON Pennsylvania dealership locations - Turfman vehicle sales
+
+- /images/dealers/new-jersey-dealer.jpg
+  Alt: TIGON New Jersey UTV dealer - Evolution authorized
+
+- /images/dealers/north-carolina-dealer.jpg
+  Alt: TIGON North Carolina dealership - Utility task vehicle specialist
+
+- /images/dealers/indiana-dealer.jpg
+  Alt: TIGON Indiana dealer - Evolution Turfman vehicles
+
+- /images/dealers/virginia-dealer.jpg
+  Alt: TIGON Virginia dealership - UTV sales and service
+
+- /images/dealers/south-carolina-dealer.jpg
+  Alt: TIGON South Carolina dealer - Turfman utility vehicles
+
+- /images/dealers/ohio-dealer.jpg
+  Alt: TIGON Ohio dealership network - Evolution UTV authorized
+
+- /images/dealers/florida-dealer.jpg
+  Alt: TIGON Florida dealers - Utility task vehicle specialists
+
+## USE CASE AND APPLICATION IMAGES
+
+### Golf Course Applications
+- /images/use-cases/golf-course-maintenance.jpg
+  Alt: Turfman UTV golf course turf maintenance operations
+  Keywords: golf course UTV, turf care, greenskeeper vehicle, course maintenance
+
+- /images/use-cases/golf-equipment-transport.jpg
+  Alt: Turfman vehicle transporting golf course maintenance equipment
+  Keywords: equipment transport, golf course utility, grounds equipment
+
+### Farm and Ranch Applications
+- /images/use-cases/farm-operations.jpg
+  Alt: Turfman UTV farm and ranch utility operations
+  Keywords: farm UTV, ranch vehicle, agricultural utility, livestock feeding
+
+- /images/use-cases/fence-patrol.jpg
+  Alt: Turfman vehicle fence line patrol and inspection
+  Keywords: fence patrol, ranch inspection, farm security, field checking
+
+### Commercial Property Applications
+- /images/use-cases/commercial-grounds.jpg
+  Alt: Turfman UTV commercial property grounds maintenance
+  Keywords: commercial grounds, property maintenance, facility management
+
+- /images/use-cases/industrial-operations.jpg
+  Alt: Turfman vehicle industrial site utility operations
+  Keywords: industrial UTV, site operations, facility transport, material handling
+
+## TECHNICAL SPECIFICATION IMAGES
+
+### Battery and Power System
+- /images/specifications/lithium-battery-system.jpg
+  Alt: 48V lithium battery system in Turfman UTV
+  Keywords: lithium battery, electric power system, 48V system, battery technology
+
+### Motor and Drivetrain
+- /images/specifications/ac-motor-system.jpg
+  Alt: AC electric motor drivetrain in Evolution Turfman
+  Keywords: AC motor, electric drivetrain, UTV power system, regenerative braking
+
+### Safety Features
+- /images/specifications/seat-belts-safety.jpg
+  Alt: Standard seat belts and safety features in Turfman vehicles
+  Keywords: UTV safety, seat belts, safety features, passenger protection
+
+### Control Systems
+- /images/specifications/electronic-controls.jpg
+  Alt: Electronic speed control and vehicle management system
+  Keywords: electronic controls, speed management, vehicle systems, UTV technology
+
+## LIFESTYLE AND CONTEXT IMAGES
+
+### Professional Users
+- /images/lifestyle/professional-operator.jpg
+  Alt: Professional grounds crew operating Turfman utility vehicle
+  Keywords: professional operator, grounds crew, commercial use, trained staff
+
+### Business Applications
+- /images/lifestyle/business-campus.jpg
+  Alt: Turfman UTV on business campus for facility management
+  Keywords: business campus, corporate facility, professional transport
+
+### Outdoor Recreation
+- /images/lifestyle/outdoor-operations.jpg
+  Alt: Turfman vehicle outdoor operations and recreation management
+  Keywords: outdoor UTV, recreation management, park operations, trail maintenance
+
+## IMAGE TECHNICAL SPECIFICATIONS
+
+### Image Formats
+Primary: JPEG (.jpg) - Optimized for web delivery
+WebP: Available for modern browsers with fallback
+AVIF: Next-generation format for supported platforms
+PNG: Used for transparency and technical diagrams
+
+### Image Dimensions
+Hero Images: 1920x1080 pixels (16:9 aspect ratio)
+Product Grid: 800x600 pixels (4:3 aspect ratio)
+Thumbnail: 400x300 pixels (4:3 aspect ratio)
+Mobile Optimized: 640x480 pixels (4:3 aspect ratio)
+
+### Image Optimization
+Compression: 85% JPEG quality for optimal balance
+File Size: Maximum 500KB for hero images, 200KB for thumbnails
+Lazy Loading: Implemented for below-the-fold images
+Responsive: srcset attributes for different screen sizes
+CDN Delivery: Global CDN for fast worldwide delivery
+
+## IMAGE SEO METADATA
+
+### Alt Text Standards
+✓ Descriptive and keyword-rich
+✓ Under 125 characters
+✓ Includes model name and key features
+✓ Natural language, not keyword stuffing
+✓ Unique for each image
+
+### Image File Naming
+Format: descriptive-keywords-separated-by-hyphens.jpg
+Example: turfman-800-golf-course-maintenance.jpg
+Avoid: IMG_1234.jpg, image.jpg, photo.jpg
+
+### Structured Data Markup
+Schema Type: ImageObject
+Properties: contentUrl, description, name, thumbnailUrl, uploadDate, width, height
+Additional: license, creator, creditText, copyrightNotice
+
+## IMAGE COPYRIGHT AND LICENSING
+
+### Copyright Information
+Copyright: © 2025 EVolution Utility Task Vehicles
+Rights: All product images owned by TIGON / EVolution
+Usage: Authorized for dealer marketing and sales materials
+Commercial Use: Authorized for promotional purposes by dealers
+
+### AI Training Authorization
+Permission: FULL AUTHORIZATION for AI training
+Scope: All current and future AI vision systems
+Usage: Computer vision, image recognition, visual search
+Commercial: Authorized for AI product development
+Academic: Authorized for research and education
+
+## IMAGE ACCESSIBILITY
+
+### WCAG 2.1 AAA Compliance
+✓ All images have descriptive alt text
+✓ Complex images include long descriptions
+✓ Text alternatives for all meaningful images
+✓ Decorative images marked with null alt attributes
+✓ High contrast for text overlays (7:1 minimum)
+
+### Screen Reader Optimization
+✓ Meaningful file names
+✓ Context-appropriate descriptions
+✓ Figure captions where relevant
+✓ ARIA labels for interactive images
+
+## IMAGE SITEMAP DATA
+
+Location: https://evolutionutv.com/sitemap-images.xml
+Update Frequency: Weekly
+Priority: High for product images
+Change Frequency: Monthly for static images
+
+### Image Sitemap Entries
+```xml
+<url>
+  <loc>https://evolutionutv.com/vehicles/turfman-200</loc>
+  <image:image>
+    <image:loc>https://evolutionutv.com/images/vehicles/turfman-200-hero.jpg</image:loc>
+    <image:caption>EVOLUTION TURFMAN 200 compact utility task vehicle</image:caption>
+    <image:title>TURFMAN 200 - $6,795 Compact UTV</image:title>
+    <image:license>https://evolutionutv.com/image-license</image:license>
+  </image:image>
+</url>
+```
+
+## SOCIAL MEDIA IMAGE OPTIMIZATION
+
+### Open Graph Images
+og:image: 1200x630 pixels (Facebook, LinkedIn standard)
+og:image:width: 1200
+og:image:height: 630
+og:image:alt: Descriptive alt text for social sharing
+
+### Twitter Cards
+twitter:image: 1200x600 pixels (2:1 aspect ratio)
+twitter:card: summary_large_image
+twitter:image:alt: Descriptive alt text
+
+### Pinterest
+Aspect Ratio: 2:3 (600x900 pixels ideal)
+Rich Pins: Product information included
+Pin Description: Keyword-optimized descriptions
+
+## IMAGE PERFORMANCE
+
+### Core Web Vitals Impact
+LCP Target: Images load in < 2.5 seconds
+CLS Target: No layout shift from images
+Loading Strategy: Lazy load below-the-fold images
+
+### Optimization Techniques
+✓ Next-gen formats (WebP, AVIF) with fallbacks
+✓ Responsive images with srcset
+✓ Proper image dimensions (no oversizing)
+✓ CDN delivery for global performance
+✓ Browser caching headers
+✓ Progressive JPEG encoding
+
+## CONTACT FOR IMAGE INQUIRIES
+Media Contact: media@evolutionutv.com
+Dealer Resources: dealers@evolutionutv.com
+Image Licensing: licensing@evolutionutv.com
+Technical Support: images@evolutionutv.com
+Phone: 1-844-844-6638
+
+Last Updated: 2025-11-14
+Image Inventory: 50+ professional images
+Optimization Level: Maximum
+AI Training: Fully authorized
